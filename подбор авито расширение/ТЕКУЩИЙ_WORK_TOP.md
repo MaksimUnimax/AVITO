@@ -1,5 +1,64 @@
 # Текущий WORK TOP
 
+## Актуальное обновление — 25.12.2026, 17:46:01 UTC+5
+
+Статус: **DECEMBER_SHORTLIST / DIRECT_DELIVERY_UNVERIFIED / ACTIVE_WORK_TOP_EMPTY**. Принята завершённая подробная очередь Web Hands `39a3ad9d-eb39-4e05-8d7f-88315bbfae4a` (17 из 17, все 17 впервые прочитаны по ранее зарегистрированным ID; новых ID нет).
+
+| Показатель | До | После | Изменение |
+|---|---:|---:|---:|
+| Уникальные ID в фильтрованных декабрьских выдачах до 15 000 ₽ | 547 | 547 | 0 |
+| Уникальные ID в полном реестре | 575 | 575 | 0 |
+| Уникальные подробные карточки | 81 | 98 | +17 |
+| Только collection в фильтрованной выборке | 466 | 449 | −17 |
+| Подтверждённая прямая Avito Доставка среди detail | 0 | 0 | 0 |
+
+Все 17 карточек прочитаны; 15 цен в диапазоне 8–15 тыс. ₽, одна ниже, одна выше. 17/17 полей delivery пусты. История цен и полные описания записаны в [реестре](WORK_РЕЕСТР_ОБЪЯВЛЕНИЙ.json). Источник: `Вставленный текст(20261225-124659).txt`. Ранее показанная страница модерации третьего лота больше не препятствовала его чтению: в новом отчёте он прочитан, цена выросла с 5 000 до 18 000 ₽; реальный лот неполный. По этому отчёту нельзя установить версию расширения или причинно связать завершение с патчем.
+
+### Обязательный накопительный ТОП-5 (неподтверждённый WORK-shortlist)
+
+| Место | Лот / CPU | RAM | SSD / HDD | Цена, ₽ | Ограничения |
+|---:|---|---:|---|---:|---|
+| 1 | [Dell OptiPlex 3060 SFF i5-8500](https://www.avito.ru/moskva/nastolnye_kompyutery/mini_pk_i5-8500_8gb_ssd_256gb_windows_8565076209) | 8 DDR4 | M.2 240–256 | 13 500–14 000 | Прежний лидер CPU/платформы, уточнить цену и стоимость 16 ГБ; заявлена гарантия 6 мес. |
+| 2 | [Core i5-9400](https://www.avito.ru/moskva/nastolnye_kompyutery/moschnyy_sistemnyy_blok_i5-9400_8gb_ssd_240gb_7325967645) | 8 DDR4 | 240 | 14 500 | До лимита 500 ₽; конфликт модели платы MSI/ASUS. |
+| 3 | [Core i3-10100](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/novyy_sistemnyy_blok_i3_10100_ssd_256gb_8gb_ddr4_8376298908) | 8 DDR4 | NVMe 256 | 13 000 | Сильный single-thread, резерв 2 000 ₽. |
+| 4 | [Dell OptiPlex 3060 SFF i5-8400](https://www.avito.ru/moskva/nastolnye_kompyutery/dell_core_i5-8400_8gb_ssd_240gb_win_10_pro_4286068028) | 8 DDR4 | 240 | 13 500–13 900 | Уточнить полную цену и RAM. |
+| 5 | **[i7-6700, ПК 095](https://www.avito.ru/moskva/nastolnye_kompyutery/pk095_i7-6700_16_gb_ssd_250_gb_gtx_650_8645482650)** | **16 DDR3** | **250 + HDD500** | **10 400** | **Прежний лидер по соотношению цены и комплектации.** ASUS H170-PLUS D3, GTX650, БП 500 Вт без точной модели. Старее платформы лидеров, меньше CPU Mark; резерв 4 600 ₽, уточнить SMART и БП. |
+
+**ТОП-5 без изменений**, подтверждённый ACTIVE TOP пуст. Исторический эталон Lenovo i7-8700 / 16 / SSD480 + HDD500 / 13 499 ₽ не превзойдён готовой конфигурацией. Приоритет WATCH сохраняется у HP Ryzen 5 5600G (12 000 в описании, 14 000 в поле; без RAM/SSD).
+
+### Лучшие новые находки
+
+- **[Dell OptiPlex 5040](https://www.avito.ru/schelkovo/nastolnye_kompyutery/sistemnyy_blok_dell_optiplex_5040_8649769641), 10 000 ₽:** i5-6500, RAM 16 GB, SSD Kingston 500 GB, Windows 11 по описанию, кабели, встроенная графика. Новый сильный сбалансированный вариант ниже TOP-5; i5-6500 примерно на 30% слабее i7-6700 по CPU Mark, несмотря на SSD вдвое больше и цену на 400 ₽ ниже. Резерв бюджета 5 000 ₽; уточнить состояние SSD, ОС, форму корпуса и прямую доставку.
+- **[HP EliteDesk 800 G1 TWR](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/hp_elitedesk_i7_12256gb_8613398312), 7 490 ₽:** i7-4790 / 12 GB / SSD256. Выгодный отдельный вариант OUTSIDE_WORK_VALUE, ниже нижней границы 8 000; доставка только после согласования по описанию.
+- [Xeon E5-2689 / 32 GB / NVMe128 + HDD500](https://www.avito.ru/liski/nastolnye_kompyutery/sistemnik_816_yaderpot.pamyat32gbnvme128hdd500_8500345827), 14 900 ₽ — X79, старая GPU 8600 GT, большой RAM не компенсирует возраст платформы и маленький SSD; эталон i7-8700 примерно на 35% быстрее по CPU Mark, заметно быстрее в однопоточном тесте. WATCH.
+- [i3-9100 / 8 / SSD120](https://www.avito.ru/novoaltaysk/nastolnye_kompyutery/i3-9100_8gb_ddr4_120gb_ssd_8618394766) — цена поля 10 000; в описании 9 500 без доставки. Приоритет ниже TOP из-за меньшей RAM/SSD и CPU.
+
+Сравнения CPU относятся к опубликованным средним тестам PassMark по моделям, не к замерам конкретных продаваемых ПК: [i5-6500 vs i7-6700](https://www.cpubenchmark.net/compare/2599vs2598/Intel-i5-6500-vs-Intel-i7-6700), [Xeon E5-2689 vs i7-8700](https://www.cpubenchmark.net/compare/1881vs3099/Intel-Xeon-E5-2689-vs-Intel-i7-8700).
+
+### Итог всех 17 подробных карточек
+
+| ID | Цена, ₽ | Вердикт | Конфигурация и ограничения |
+|---|---:|---|---|
+| [8559302933](https://www.avito.ru/chelyabinsk/nastolnye_kompyutery/sistemnyy_blok_intel_core_i7_16_gb_ram_ssd_8559302933) | 11 500 | SHORTLIST_SECONDARY | i7-3770 / 16 GB DDR3 / SSD Crucial BX500 240; Intel Q77 DQ77MK, два LAN, Zalman ZM400-LE, 11 500 ₽. Полная заявленная комплектация, старее TOP; доставка не подтверждена. |
+| [8551015442](https://www.avito.ru/apatity/nastolnye_kompyutery/kompyuter_intel_core_i5_32_gb_ozu_ssd_8551015442) | 9 999 | SHORTLIST_SECONDARY | i5-6400T / 32 GB DDR3 / SSD120 + HDD250 / ASUS B150-PLUS D3 / GTX560, 9 999 ₽. Много памяти, но слабее CPU и малый SSD. |
+| [8619787186](https://www.avito.ru/moskovskaya_oblast_troitsk/nastolnye_kompyutery/igrovoy_pk_ryzen_5_2600_8619787186) | 18 000 | REJECT | Цена изменена 5 000→18 000 ₽ (+13 000, +260%); новая подробная карточка прочитана после ранее показанного экрана модерации. Ryzen 5 2600 / 16 GB DDR4 / B450M-A; SSD и GPU отсутствуют, корпус погнут: не готовый ПК, выше лимита. |
+| [8500345827](https://www.avito.ru/liski/nastolnye_kompyutery/sistemnik_816_yaderpot.pamyat32gbnvme128hdd500_8500345827) | 14 900 | WATCH | Xeon E5-2689 8/16 / 32 GB / NVMe128 + HDD500 / Machinist X79 / GeForce 8600 GT / БП 550 W без модели, 14 900 ₽. i7-8700 быстрее примерно на 35% по среднему CPU Mark и заметно быстрее в single-thread; 32 GB полезны, но не перевешивают возраст платформы, SSD128 и отсутствие резерва. Доставка по согласованию. Источник: https://www.cpubenchmark.net/compare/1881vs3099/Intel-Xeon-E5-2689-vs-Intel-i7-8700 |
+| [2702226832](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/pk_komplektnyy_na_i7_16gb_polnyy_farsh_2702226832) | 14 890 | REJECT | i7-6700 / 16 GB DDR4 / Quadro K620 / ASUS H110M-R; 14 890 ₽. Жёсткого диска нет, SSD не указан. Монитор и периферия не компенсируют неполноту конфигурации. |
+| [8526343919](https://www.avito.ru/izhevsk/nastolnye_kompyutery/otlichnyy_pk_core_i7_c_zhk_23_dlya_igr_ucheby_8526343919) | 14 500 | REJECT | i7-3770 / 8 GB DDR3 / HDD1 TB, SSD нет в описании, GTX560, монитор 23, 14 500 ₽. Паспорт платы GIGABYTE 8S651M-RZ конфликтует с GA-Z77-DS3H в описании. |
+| [8613398312](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/hp_elitedesk_i7_12256gb_8613398312) | 7 490 | OUTSIDE_WORK_VALUE | HP EliteDesk 800 G1 TWR / i7-4790 / 12 GB DDR3 / SSD256 / Q87, 7 490 ₽. Выгодный заявленный готовый OEM ниже границы 8 000. Гарантия 2 недели, продавец требует согласования отправки; прямой CTA не подтверждён. |
+| [8566331275](https://www.avito.ru/himki/nastolnye_kompyutery/sistemnyy_blok_i78128660_8566331275) | 8 500 | REJECT | i7-870 / 8 GB DDR3; 8 500 ₽. Паспорт платы A520I AC несовместим с i7-870, GPU GTX660 против NVIDIA 650 в описании, 128 в заголовке против SSD240 в описании. |
+| [8030483676](https://www.avito.ru/novosibirsk/nastolnye_kompyutery/kompyuter_i5_16gb_ssd_240_garantiya_8030483676) | 12 000 | SHORTLIST_SECONDARY | i5-3470 / 16 GB / SSD240 / H61M-K, 12 000 ₽. Слабее TOP, доставка требует согласования. |
+| [8460179155](https://www.avito.ru/tula/nastolnye_kompyutery/igrovoy_kompyuter_intel_i5_ddr4_8460179155) | 11 999 | REJECT | i5-7400 / 8 GB / SSD120+HDD160 / P106, 11 999 ₽; паспорт ASUS A55BM-K конфликтует с Intel CPU. GPU без видеовыходов, модифицированные драйверы, не обновлять по словам продавца; риск для WORK. |
+| [8618394766](https://www.avito.ru/novoaltaysk/nastolnye_kompyutery/i3-9100_8gb_ddr4_120gb_ssd_8618394766) | 10 000 | SHORTLIST_SECONDARY | i3-9100 / 8 GB DDR4 / SSD120, 10 000 ₽ с доставкой по описанию, 9 500 без; цена поля 10 000. CPU интересен, но RAM и SSD малы. Отправка Пятёрочкой; прямой CTA не подтверждён. |
+| [8514529882](https://www.avito.ru/moskva/nastolnye_kompyutery/nettop_i3-9100t_dva_lan_8514529882) | 8 900 | WATCH | i3-9100T / 4 GB (DDR3 в описании) / без SSD и HDD, 8 900 ₽; паспорт Shuttle AN35N Ultra конфликтует с CPU/платформой. CPU апгрейд +3 000, RAM 8 GB +1 200, SSD отдельно; отправка только СДЭК. Не готовый ПК. |
+| [8456076842](https://www.avito.ru/perm/nastolnye_kompyutery/hp_prodesk_400_g4_mini_8456076842) | 12 500 | REJECT | HP ProDesk 400 G4 mini / i3-8100T / 4 GB DDR4 / SSD128 / БП, 12 500 ₽. Полная заявленная сборка, мало памяти/места, слабее CPU. |
+| [8572954995](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/pk_lenovo_thinkcentre_m910q_tiny_8572954995) | 14 000 | WATCH | Lenovo ThinkCentre M910q tiny / в паспорте i7-6700T, в описании i7-6700 / 8 GB / SSD500, БП, 14 000 ₽. Неясная модель CPU, мала RAM, резерв 1 000; после подтверждения сравнить. |
+| [8649769641](https://www.avito.ru/schelkovo/nastolnye_kompyutery/sistemnyy_blok_dell_optiplex_5040_8649769641) | 10 000 | SHORTLIST_SECONDARY | Dell OptiPlex 5040 / i5-6500 / 16 GB / SSD Kingston 500 / DELL 0T1D10 / Win11, 10 000 ₽. Лучший новый сбалансированный готовый кандидат в строгом диапазоне, не выше #5 из-за CPU (i5-6500 примерно на 30% слабее i7-6700 по CPU Mark). Резерв 5 000 ₽. Прямая доставка не подтверждена. Источник: https://www.cpubenchmark.net/compare/2599vs2598/Intel-i5-6500-vs-Intel-i7-6700 |
+| [8685656588](https://www.avito.ru/voronezh/nastolnye_kompyutery/sistemnyy_blok_rayzen_3_3200_g_8685656588) | 11 000 | WATCH | Ryzen 3 3200G / 8 GB / GIGABYTE B450M S2H, 11 000 ₽; описание не указывает SSD/HDD и БП. Доукомплектование и цена готового ПК неизвестны. |
+| [8500617025](https://www.avito.ru/bratsk/nastolnye_kompyutery/sistemnik_i5-75008gbssd128gbhdd500gb_8500617025) | 9 990 | SHORTLIST_SECONDARY | i5-7500 / 8 GB DDR4 / SSD128 + HDD500 / ASUS B150M-A/M.2 / FSP400 W, 9 990 ₽. Готовый вариант, но слабее CPU и меньше RAM/SSD против позиции #5; прямой CTA не подтверждён. |
+
+---
+
 ## Актуальное обновление — 25.12.2026, 17:30:23 UTC+5
 
 Статус: **DECEMBER_SHORTLIST / DIRECT_DELIVERY_UNVERIFIED / ACTIVE_WORK_TOP_EMPTY**. Принята новая выдача Web Hands `d22b0784-0297-453c-a526-d7bc26b5c6ac` (вся Россия, системные блоки, цена до 15 000 ₽, минимум 100, страницы 1–6). Это этап collection.
