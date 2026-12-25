@@ -1,5 +1,30 @@
 # Текущий WORK TOP
 
+## Актуальный накопительный ТОП-10 WORK — 25.12.2026
+
+По прямому указанию пользователя ТОП-5 расширен до ТОП-10. Ранжирование по всем накопленным данным: 575 уникальных ID, 547 ID фильтрованных выдач, 98 подробных карточек, 14 отчётов. Новых исходных данных после отчёта `39a3ad9d-eb39-4e05-8d7f-88315bbfae4a` не поступало; это изменение формата и пересчёт по уже полученным карточкам.
+
+Статус: **DECEMBER_SHORTLIST / DIRECT_DELIVERY_UNVERIFIED / ACTIVE_WORK_TOP_EMPTY**. Не считать подтверждёнными ACTIVE. Диапазон 8 000–15 000 ₽, CPU → RAM → SSD/NVMe → платформа/надёжность/апгрейд → GPU, с учётом полной цены. Рейтинг основан на сохранённых detail, не на новом live-revalidation.
+
+| Место | Лот / CPU | RAM | SSD / HDD | Цена, ₽ | Ограничения |
+|---:|---|---:|---|---:|---|
+| 1 | [Dell OptiPlex 3060 SFF i5-8500](https://www.avito.ru/moskva/nastolnye_kompyutery/mini_pk_i5-8500_8gb_ssd_256gb_windows_8565076209) | 8 DDR4 | M.2 240–256 | 13 500–14 000 | Прежний лидер CPU/платформы, уточнить цену и стоимость 16 ГБ; заявлена гарантия 6 мес. |
+| 2 | [Core i5-9400](https://www.avito.ru/moskva/nastolnye_kompyutery/moschnyy_sistemnyy_blok_i5-9400_8gb_ssd_240gb_7325967645) | 8 DDR4 | 240 | 14 500 | До лимита 500 ₽; конфликт модели платы MSI/ASUS. |
+| 3 | [Core i3-10100](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/novyy_sistemnyy_blok_i3_10100_ssd_256gb_8gb_ddr4_8376298908) | 8 DDR4 | NVMe 256 | 13 000 | Сильный single-thread, резерв 2 000 ₽. |
+| 4 | [Dell OptiPlex 3060 SFF i5-8400](https://www.avito.ru/moskva/nastolnye_kompyutery/dell_core_i5-8400_8gb_ssd_240gb_win_10_pro_4286068028) | 8 DDR4 | 240 | 13 500–13 900 | Уточнить полную цену и RAM. |
+| 5 | **[i7-6700, ПК 095](https://www.avito.ru/moskva/nastolnye_kompyutery/pk095_i7-6700_16_gb_ssd_250_gb_gtx_650_8645482650)** | **16 DDR3** | **250 + HDD500** | **10 400** | **Прежний лидер по соотношению цены и комплектации.** ASUS H170-PLUS D3, GTX650, БП 500 Вт без точной модели. Старее платформы лидеров, меньше CPU Mark; резерв 4 600 ₽, уточнить SMART и БП. |
+| 6 | [HP 290 G1 MT i7-7700](https://www.avito.ru/moskva/nastolnye_kompyutery/moschnyy_pk_i7-7700_8gb_ssd_windows_8591229913) | 8 DDR4 | 240 | 14 000 | 4/8, описание ошибочно указывает 4/4; заявлены 6 мес. гарантии. Остаток 1 000 ₽ на всё; дороже i7-6700 на 3 600 ₽. |
+| 7 | [Dell OptiPlex 5060 i5-8500T](https://www.avito.ru/yuzhno-sahalinsk/nastolnye_kompyutery/dell_optiplex_5060_8415504948) | 8 | NVMe 256 | 14 000 | Брендовый мини, БП 90 Вт; T-версия слабее полноразмерного i5-8500; невыгоден при равной цене, уточнить 16 ГБ. |
+| **8** | **[Dell OptiPlex 5040 i5-6500](https://www.avito.ru/schelkovo/nastolnye_kompyutery/sistemnyy_blok_dell_optiplex_5040_8649769641)** | **16 ГБ** | **SSD 500** | **10 000** | Новый вход в общий ТОП-10: тот же CPU и RAM, что Lenovo M910s, SSD 500 вместо 256 ГБ, цена ниже на 500 ₽; доставка не подтверждена. |
+| 9 | [Lenovo M910s i5-6500](https://www.avito.ru/moskva/nastolnye_kompyutery/lenovo_m910s_8684949108) | 16 DDR4 | 256 | 10 500 | Готовый OEM, менее сильный CPU. |
+| 10 | [HP 280 G2 MT i5-6600K](https://www.avito.ru/moskva/nastolnye_kompyutery/ofisnyy_kompyuter_hp_280_g2_mt_business_i5-6600k_8587785334) | 8 DDR4 | 480 + HDD1ТБ | 8 999 | Подтвердить оба диска и модель платы. |
+
+**Изменение:** позиции 1–7 сохранены; Dell OptiPlex 5040 i5-6500 / 16 / SSD500 за 10 000 ₽ занял №8, поскольку при одинаковом процессоре и объёме RAM у него почти вдвое больше SSD и цена ниже на 500 ₽, чем у Lenovo M910s. Lenovo сдвинут на №9, HP i5-6600K — на №10. Прежняя десятая позиция в расширенном рейтинге (Ryzen 3 2200G / 16 / SSD240+HDD500 за 12 900 ₽) остается в реестре вне ТОП-10. Ни один другой новый лот не превосходит состав десяти с учётом CPU, RAM, накопителей, цены, готовности и конфликтов характеристик. Эталон i7-8700 не изменён.
+
+Отдельные списки новых кандидатов в актуальных ответах больше не показываются. Исторические записи сохранены ниже без изменения.
+
+---
+
 ## Актуальное обновление — 25.12.2026, 17:46:01 UTC+5
 
 Статус: **DECEMBER_SHORTLIST / DIRECT_DELIVERY_UNVERIFIED / ACTIVE_WORK_TOP_EMPTY**. Принята завершённая подробная очередь Web Hands `39a3ad9d-eb39-4e05-8d7f-88315bbfae4a` (17 из 17, все 17 впервые прочитаны по ранее зарегистрированным ID; новых ID нет).
