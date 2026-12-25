@@ -1,5 +1,80 @@
 # Текущий WORK TOP
 
+## Актуальное обновление — 25.12.2026, 15:16:41 UTC+5
+
+Статус: **DECEMBER_SHORTLIST / DIRECT_DELIVERY_UNVERIFIED / ACTIVE_WORK_TOP_EMPTY**. Принята подробная очередь 16 карточек Web Hands `21dd63be-36a5-49b7-8ff4-5f4cbb3f4d64` (все 16 прочитаны, все уже входили в предыдущую выдачу, новых listing ID нет).
+
+| Показатель | До | После |
+|---|---:|---:|
+| Уникальные ID в фильтрованных декабрьских выдачах до 15 000 ₽ | 413 | 413 |
+| Уникальные ID в полном реестре | 441 | 441 |
+| Уникальные подробные карточки | 65 | 81 |
+| Только collection в фильтрованной выборке | 348 | 332 |
+| Подтверждённая прямая Avito Доставка среди detail | 0 | 0 |
+
+Выполнена вся очередь из 16 ID прошлого отчёта. Ни у одного не заполнено поле delivery; тексты о доставке не равнозначны подтверждению прямого CTA. Все цены — фактические данные отчёта, противоречия приведены отдельно. История и полные описания сохранены в [реестре](WORK_РЕЕСТР_ОБЪЯВЛЕНИЙ.json).
+
+### Накопительный ТОП-5 (неподтверждённый WORK-shortlist)
+
+| Место | Лот / CPU | RAM | SSD / HDD | Цена, ₽ | Ограничения |
+|---:|---|---:|---|---:|---|
+| 1 | [Dell OptiPlex 3060 SFF i5-8500](https://www.avito.ru/moskva/nastolnye_kompyutery/mini_pk_i5-8500_8gb_ssd_256gb_windows_8565076209) | 8 DDR4 | M.2 240–256 | 13 500–14 000 | Прежний лидер CPU/платформы, уточнить цену и стоимость 16 ГБ; заявлена гарантия 6 мес. |
+| 2 | [Core i5-9400](https://www.avito.ru/moskva/nastolnye_kompyutery/moschnyy_sistemnyy_blok_i5-9400_8gb_ssd_240gb_7325967645) | 8 DDR4 | 240 | 14 500 | До лимита 500 ₽; конфликт модели платы MSI/ASUS. |
+| 3 | [Core i3-10100](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/novyy_sistemnyy_blok_i3_10100_ssd_256gb_8gb_ddr4_8376298908) | 8 DDR4 | NVMe 256 | 13 000 | Сильный single-thread, резерв 2 000 ₽. |
+| 4 | [Dell OptiPlex 3060 SFF i5-8400](https://www.avito.ru/moskva/nastolnye_kompyutery/dell_core_i5-8400_8gb_ssd_240gb_win_10_pro_4286068028) | 8 DDR4 | 240 | 13 500–13 900 | Уточнить полную цену и RAM. |
+| 5 | **[i7-6700, ПК 095](https://www.avito.ru/moskva/nastolnye_kompyutery/pk095_i7-6700_16_gb_ssd_250_gb_gtx_650_8645482650)** | **16 DDR3** | **250 + HDD500** | **10 400** | **Лучший новый готовый вариант по соотношению цены и комплектации.** ASUS H170-PLUS D3, GTX650, БП 500 Вт без точной модели. Старее платформы лидеров, меньше CPU Mark; резерв 4 600 ₽, уточнить SMART и БП. |
+
+**ТОП-5 готовых системников не изменился.** Ни одна новая полная конфигурация не превосходит прежних пяти по установленным WORK-критериям. Позиции 6–13 и старые кандидаты сохранены в предыдущих записях. Постоянный эталон не меняем; ACTIVE TOP пуст.
+
+### 🔥 WORK — потенциально выше эталона по CPU: Ryzen 5 5600G
+
+[Комплект HP Ryzen 5 5600G](https://www.avito.ru/novosibirsk/nastolnye_kompyutery/igrovoy_komplektryzen_5_5600g_mat_bp_korpus_8529632623), ID 8529632623 — новый приоритет №1 в WATCH (выше i5-10400 по CPU), не готовый системник.
+
+- Цена в карточке 14 000 ₽, в описании 12 000 ₽; не подменять одной ценой другую. Остаток бюджета 1 000 или 3 000 ₽, соответственно, на RAM, SSD и возможную доставку.
+- В описании HP 8906 SMVB, БП HP DPS-400AB-17 A 400 Вт 80+ Gold, корпус, Wi-Fi/Bluetooth; RAM и SSD отсутствуют. Отдельная видеокарта не нужна для базового вывода изображения, если CPU действительно 5600G. Паспорт указывает другую плату — HP IPISB-CH; необходимо подтверждение модели. HP документирует 8906 Erica6 (B550A, AM4, два DDR4 слота, до 32 ГБ) и поддержку Ryzen 5 5600G.
+- Уточнить полную цену комплекта, наличие охлаждения, реальный CPU/плату и работу системы, итог с 16 ГБ и SSD хотя бы 256 ГБ, direct-доставку. Не делать допущение о цене запчастей.
+
+| CPU | CPU Mark | Single Thread | Ядра/потоки |
+|---|---:|---:|---:|
+| Эталон Core i7-8700 | 12 731 | 2 624 | 6/12 |
+| Ryzen 5 5600G | 19 612 | 3 178 | 6/12 |
+| Разница | +54,0% | +21,1% | одинаково |
+
+Срез PassMark от 23.12.2026, средние по моделям, не тест конкретных продаваемых ПК. Это реальный шанс превзойти исторический эталон по производительности, но полный бюджет и состояние не подтверждены. Источники: [сравнение PassMark](https://www.cpubenchmark.net/compare/3099vs4325/Intel-i7-8700-vs-AMD-Ryzen-5-5600G), [HP Erica6 — SSID 8906](https://support.hp.com/ie-en/document/c07093984).
+
+### Другие новые находки
+
+- [HP ProDesk 600 G2 i5-6500 8/256 за 6 990 ₽](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_8256gb_8548213623) — дешевый вариант вне строгого диапазона 8–15 тыс. ₽, отдельно OUTSIDE_WORK_VALUE. Наличие 9 шт. и двухнедельная гарантия заявлены по описанию, прямая доставка не подтверждена. Не включать в ACTIVE.
+- [Ryzen 3 3200G 8/120 за 10 700 ₽](https://www.avito.ru/moskva/nastolnye_kompyutery/sistemnyy_blok_ryzen_3_3200g8gbssd_8652875701) — AM4, A520M K V2, цена «с учетом доставки» по словам продавца; проверить точную ревизию/BIOS, SSD и переход на 16 ГБ. Производитель указывает поддержку 3000 G-series на ревизии 1.2 ([GIGABYTE](https://www.gigabyte.com/Motherboard/A520M-K-V2-rev-12/sp)), фактическая ревизия неизвестна.
+- [Ryzen 3 (PRO) 3200G / 8 / SSD256 за 12 000 ₽](https://www.avito.ru/moskva/nastolnye_kompyutery/ofisnyy_pk_windows_11_pro_office_8442959757) — более вместительный SSD, уточнить CPU и цену 16 ГБ.
+- [i3-8100 + HP 22w, 8/SSD120+HDD1ТБ за 12 000 ₽](https://www.avito.ru/moskva/nastolnye_kompyutery/pk_s_monitorom_hp_22w_i3-8100_8gb_ssd_1tb_8519355554) — только если нужен монитор; по одному системнику ранее есть более выгодные варианты.
+- [i5-6600 / 32 ГБ / HDD1ТБ 14 900 ₽](https://www.avito.ru/moskva/nastolnye_kompyutery/pk089_i5-6600_32_gb_ozu_hdd_1_tb_8497831638) — нет SSD и конфликт DDR4 с указанной платой D3, которая по [руководству ASUS](https://dlcdnet.asus.com/pub/ASUS/mb/LGA1151/H110M-PLUS_D3/E10761_H110M-PLUS_D3_UM_WEB.pdf#page=6) имеет DDR3; не принимать без проверки.
+
+### Все 16 новых подробных карточек
+
+| ID | Цена в поле, ₽ | Вердикт | Фактическая комплектация / ограничения |
+|---|---:|---|---|
+| [8529632623](https://www.avito.ru/novosibirsk/nastolnye_kompyutery/igrovoy_komplektryzen_5_5600g_mat_bp_korpus_8529632623) | 14 000 | WATCH_PRIORITY | Ryzen 5 5600G, HP 8906 Erica6/B550A по описанию, 400 Вт Gold, корпус, без RAM/SSD; цена 12 000 в описании, 14 000 в поле; паспорт HP IPISB-CH конфликтует; при 12 000 резерв 3 000, при 14 000 резерв 1 000; выяснить фактическую плату, цену 16 ГБ+SSD и доставку. CPU Mark 19 612 против 12 731 эталона, single 3178 против 2624; производительность выше, комплектность не подтверждена. |
+| [8462520478](https://www.avito.ru/lyubertsy/nastolnye_kompyutery/mini_pk_i5-7500_8462520478) | 10 000 | REJECT | i5-7500T в паспорте и характеристиках (заголовок i5-7500), 8 ГБ, HDD500, блок питания; 10 000. Нет SSD; слабее и менее выгоден готовых лидеров. |
+| [8500443739](https://www.avito.ru/cheboksary/nastolnye_kompyutery/sistemnyy_blok_ryzen_3_pro_3200g8gbssd_m2a320m_8500443739) | 12 600 | SHORTLIST_SECONDARY | Ryzen 3 PRO 3200G 8 DDR4 (2×4), M.2 SATA SSD128+HDD500, Gigabyte A320M-S2H; 12 600 самовывоз; доставка с комиссией по договоренности, малый SSD, замена RAM для 16 ГБ. |
+| [8652875701](https://www.avito.ru/moskva/nastolnye_kompyutery/sistemnyy_blok_ryzen_3_3200g8gbssd_8652875701) | 10 700 | SHORTLIST_SECONDARY | Ryzen 3 3200G 8 DDR4 SSD120, Gigabyte A520M K V2, 10 700 с доставкой по заявлению; точную ревизию/BIOS и direct проверить. Интересный AM4, малый SSD и 8 ГБ. |
+| [8519355554](https://www.avito.ru/moskva/nastolnye_kompyutery/pk_s_monitorom_hp_22w_i3-8100_8gb_ssd_1tb_8519355554) | 12 000 | SHORTLIST_SECONDARY | i3-8100 8 DDR4 / SSD120+HDD1ТБ, Gigabyte H310M H, монитор HP 22w, 12 000. Если нужен монитор — интересен, но для системника есть дешевле; direct не подтверждена. |
+| [8465936366](https://www.avito.ru/reutov/nastolnye_kompyutery/igrovoy_pk_gtx_1050ti16gbssd_1tb_8465936366) | 14 025 | REJECT | Заголовок GTX1050Ti/16/SSD1ТБ, паспорт Atom D425/HD3450/ASRock 4Core1600-D800; описание не подтверждает конфигурацию. 14 025. Критический конфликт. |
+| [8671587992](https://www.avito.ru/moskva/nastolnye_kompyutery/sistemnyy_blok_i516gbssdgtx1060_8671587992) | 15 000 | REJECT | i5-4460 / 16 / SSD120 / встроенная HD4600, GTX1060/P106 опциональна, цена 15 000, самовывоз; старая платформа, нет преимущества WORK. |
+| [8471016472](https://www.avito.ru/balashiha/nastolnye_kompyutery/kompaktnyy_pk_hp_prodesk_400_g4_minipc_8471016472) | 12 903 | SHORTLIST_SECONDARY | HP ProDesk 400 G4 Mini i3-8100T / 8 / NVMe256, оригинальный БП, свободный слот 2.5", 12 903. Продавец прямо приглашает заказать Avito Delivery, но видимый CTA не подтвержден; более слабый CPU. |
+| [8554460681](https://www.avito.ru/voronezh/nastolnye_kompyutery/igrovoy_pk_intel_core_i7_8554460681) | 13 000 | REJECT | Xeon E3-1270 v2 / 16 DDR3 / SSD240 / GTX660 за 13 000, не настоящий i7; устаревшая платформа. |
+| [7859667905](https://www.avito.ru/nizhniy_novgorod/nastolnye_kompyutery/igrovye_intel_core_i3_8100_7859667905) | 10 000 | WATCH | i3-8100 / 8 DDR4 / SSD240 за 10 000; паспорт B365M D3H, описание B360M D3H. Равный CPU дешевле уже в рейтинге, доставка обсуждается. |
+| [8673599654](https://www.avito.ru/arzamas/nastolnye_kompyutery/igrovoy_pk_ddr4_gtx1060_ssd_8673599654) | 11 900 | REJECT | Pentium G4600 / 8 / SSD60+HDD465, P106-100, ASUS H110 в описании vs H310 в паспорте, 11 900. Слабый рабочий CPU, конфликт платы. |
+| [8548213623](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_8256gb_8548213623) | 6 990 | OUTSIDE_WORK_VALUE | HP ProDesk 600 G2 i5-6500 / 8 DDR4 / SSD256 за 6 990; 9 штук, гарантия 2 недели по заявлению, доставка требует согласования. Дешевый готовый альтернативный ПК вне диапазона 8–15 тыс.; уточнить цену 16 ГБ и состояние экземпляра. |
+| [8442959757](https://www.avito.ru/moskva/nastolnye_kompyutery/ofisnyy_pk_windows_11_pro_office_8442959757) | 12 000 | SHORTLIST_SECONDARY | Ryzen 3 3200G (PRO в описании) / 8 DDR4 / SSD256 / A320, 12 000. CPU PRO уточнить; доукомплектование до 16 ГБ; не превосходит 16-ГБ Ryzen 3 2200G по готовности. |
+| [8671435230](https://www.avito.ru/tula/nastolnye_kompyutery/horoshiy_igrovoy_i5_gtx_1060_6gb_s_garantiey_8671435230) | 13 500 | REJECT | i5-4440 / 8 DDR3 / HDD500, P106-100; 13 500, SSD120 +1 500, RAM16 +1 500 => 16 500 за 16/120, выше лимита. |
+| [8497831638](https://www.avito.ru/moskva/nastolnye_kompyutery/pk089_i5-6600_32_gb_ozu_hdd_1_tb_8497831638) | 14 900 | WATCH | i5-6600 / 32 ГБ / HDD1ТБ / 14 900. Нет SSD, остаток 100; ASUS H110M-PLUS D3 в описании поддерживает DDR3, а продавец заявляет DDR4, паспорт без D3; уточнить плату и RAM. Высокая RAM не компенсирует цену/CPU/диск. |
+| [8518384972](https://www.avito.ru/samara/nastolnye_kompyutery/igrovoy_pk_rx_570_i5_8518384972) | 10 500 | REJECT | i5-3570 / 8 DDR3 / SSD256 / RX570, 10 500; старая платформа, GPU не критерий WORK. |
+
+Источники: `Вставленный текст(20261225-101826).txt`, отчёт `21dd63be-36a5-49b7-8ff4-5f4cbb3f4d64`. Следующая проверка — в первую очередь стоимость готового HP Ryzen 5 5600G и direct-доставка; после любого нового отчёта снова объединять рейтинг и показывать ТОП-5. Прежний рейтинг/архив сохранены ниже.
+
+---
+
 ## Актуальное обновление — 25.12.2026, 15:09:06 UTC+5
 
 Статус: **DECEMBER_SHORTLIST / DIRECT_DELIVERY_UNVERIFIED / ACTIVE_WORK_TOP_EMPTY**. Принята новая выдача Web Hands `657b68bf-d4f2-4669-9ef7-1ccf75b3fcec` (вся Россия, системные блоки, цена до 15 000 ₽, минимум 100, страницы 1–5). Это этап collection, не detail.
