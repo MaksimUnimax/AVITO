@@ -1,5 +1,66 @@
 # Текущий WORK TOP
 
+## Актуальное обновление — 25.12.2026, 13:28 UTC+5
+
+Статус: **DECEMBER_SHORTLIST / DIRECT_DELIVERY_UNVERIFIED / ACTIVE_WORK_TOP_EMPTY**.
+
+По трём сопоставимым выдачам объединение по listing ID: **180 уникальных объявлений**, **47 уникальных подробных карточек**. Последний проход по всей России, страницы 2–3: просмотрено 100, добавлено 93 новых (47+46), пропущено 7 из истории, дублей внутри прохода 0, пересечений с двумя предшествующими выдачами 0. Цена в выдаче не выше 15 000 ₽; ещё 21 подробная карточка прочитана. Нижний порог 8 000 ₽ относится только к историческим правилам WORK; более дешёвые предложения отмечаем отдельно. Географию и дополнительные фильтры не ограничивали. Это не повтор сентябрьского цикла 3×50; строгий вывод об изменении всего рынка невозможен.
+
+По правилам WORK приоритет CPU → RAM → SSD → платформа → GPU. Ни в одной из 47 подробных карточек поле delivery не заполнено; прямой CTA «Купить с доставкой» не подтверждён даже там, где доставка заявлена продавцом. Поэтому следующий список — кандидаты, а не подтверждённый ACTIVE TOP. Комплектность, работоспособность, доставка и конечная цена требуют проверки.
+
+### Готовые варианты — обновлённый shortlist
+
+| Приоритет | Лот / процессор | RAM | SSD / HDD | Цена, ₽ | Ограничения |
+|---|---|---:|---|---:|---|
+| 1 | [Dell OptiPlex 3060 SFF, i5-8500](https://www.avito.ru/moskva/nastolnye_kompyutery/mini_pk_i5-8500_8gb_ssd_256gb_windows_8565076209) | 8 ГБ DDR4 | M.2 SSD 240–256 ГБ | 13 500–14 000 | Лучший готовый кандидат по CPU; цена в описании противоречива, гарантия 6 мес. заявлена. Уточнить цену, объём SSD, цену расширения RAM до 16 ГБ и доставку. |
+| 2 | [Core i5-9400](https://www.avito.ru/moskva/nastolnye_kompyutery/moschnyy_sistemnyy_blok_i5-9400_8gb_ssd_240gb_7325967645) | 8 ГБ DDR4 | SSD 240 ГБ | 14 500 | 6 ядер, Wi-Fi заявлен; конфликт модели платы MSI/ASUS; остаток лишь 500 ₽. |
+| 3 | [Core i3-10100, ID 8376298908](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/novyy_sistemnyy_blok_i3_10100_ssd_256gb_8gb_ddr4_8376298908) | 8 ГБ DDR4 | NVMe 256 ГБ | 13 000 | Предыдущий лидер, 4/8, хорошая однопоточная производительность; резерв 2 000 ₽. |
+| 4 | [Dell OptiPlex 3060 SFF, i5-8400](https://www.avito.ru/moskva/nastolnye_kompyutery/dell_core_i5-8400_8gb_ssd_240gb_win_10_pro_4286068028) | 8 ГБ DDR4 | SSD 240 ГБ | 13 500–13 900 | Уточнить фактическую цену; заявлена гарантия 6 мес. Менее выгоден, чем вариант i5-8500 при равной цене. |
+| 5 | [Lenovo M910s, i5-6500](https://www.avito.ru/moskva/nastolnye_kompyutery/lenovo_m910s_8684949108) | 16 ГБ DDR4 | SSD 256 ГБ | 10 500 | Предыдущая бюджетная альтернатива: память уже 16 ГБ, резерв 4 500 ₽, более слабый CPU. |
+| 6 | [HP 280 G2 MT, i5-6600K](https://www.avito.ru/moskva/nastolnye_kompyutery/ofisnyy_kompyuter_hp_280_g2_mt_business_i5-6600k_8587785334) | 8 ГБ DDR4 | SSD 480 ГБ + HDD 1 ТБ (по описанию) | 8 999 | Наиболее интересная новая бюджетная конфигурация с накопителями; подтвердить оба диска, плату (два разных номера) и состояние SSD. |
+| 7 | [Ryzen 3 2200G / A320M](https://www.avito.ru/orel/nastolnye_kompyutery/ryzen3_2200g_16gb_ozu_gtx_750_ti_8613504872) | 16 ГБ DDR4 | SSD 240 + HDD 500 ГБ | 12 900 | GTX 750 Ti заявлена; для WORK основное преимущество — 16 ГБ и накопители, а не GPU. |
+| 8 | [Core i3-8100](https://www.avito.ru/moskva/nastolnye_kompyutery/moschnyy_pk_i3-8100_8gb16gb_ssd_7677637732) | 8 ГБ DDR4 | SSD 240 ГБ | 9 900 | Гарантия 6 мес. заявлена; описание неправильно указывает 4/8, фактически 4/4. Уточнить цену 16 ГБ и доставку. |
+| 9 | [HP ProDesk 400 G3, i5-6500](https://www.avito.ru/vologda/nastolnye_kompyutery/intel_core_i5_ddr4-8_gb._ssd-240_8608714812) | 8 → 16 ГБ | SSD 240/256 ГБ | 9 000 → 11 000 | Доплата за 16 ГБ +2 000 указана. В том же объявлении Lenovo M910t i5-7400 8/240 за 11 000 ₽; уточнить доплату, при тех же условиях 16 ГБ = 13 000 ₽. |
+
+Пункты 5–9 — более дешёвые или альтернативные варианты для офиса, не ранжирование по GPU. При полном комплекте цена включает только заявленную цену продавца, не доставку.
+
+### WATCH — кандидаты после доукомплектования
+
+| Лот | Заявлено | Цена | Остаток до 15 000 ₽ | Условие |
+|---|---|---:|---:|---|
+| [ASRock Pegatron Jupiter H410, i5-10400](https://www.avito.ru/lytkarino/nastolnye_kompyutery/pegatron_jupiter_dell_3000_mini_nuc10_3411782165) | 8 ГБ, без SSD | 13 000 | 2 000 | Ближайший по CPU к постоянному эталону. Паспорт объявления противоречит описанию; подтвердить конкретный CPU, RAM, плату, БП, SSD, доставку и итог. |
+| [Lenovo M920s SFF, i5-8500](https://www.avito.ru/moskva_zelenograd/nastolnye_kompyutery/pk_lenovo_m920s_sff_i5-8500_pod_sborku_dostavka_8358517397) | без RAM и SSD | 10 000 | 5 000 | Наиболее перспективная база; 4 DDR4 DIMM, NVMe/SATA, гарантия 30 дней и доставка заявлены. Нужна цена полного комплекта 16/256 и доставки. |
+| [Dell Vostro, i5-8400](https://www.avito.ru/moskva/nastolnye_kompyutery/moschnye_pk_i5-8400_8gb_bez_diska_8523409736) | 8 ГБ, без SSD | 11 500 | 3 500 | Уточнить полную цену 16 ГБ + SSD. |
+| [Lenovo M900, i5-6500](https://www.avito.ru/novorossiysk/nastolnye_kompyutery/kompyuter_lenovo_m900_i5_8gb_ddr4hdd_500gb_8423956231) | 8 ГБ DDR4, HDD 500 | 6 500 | 8 500 | Отдельный бюджетный вариант; требуется SSD, возможно 16 ГБ RAM; доставка заявлена, CTA не подтверждён. |
+
+### Отсев / существенные противоречия
+
+- [i5-12400F / H610M](https://www.avito.ru/habarovsk/nastolnye_kompyutery/i5_12400fgigabyte_h610m_8685302187) за 15 000 ₽ — неполная сборка (нет подтверждённых RAM, SSD, GPU, БП); не готовый системник.
+- [i5-8500 за 14 100 ₽](https://www.avito.ru/moskva/nastolnye_kompyutery/bystryy_pk_i5-8500_8gb_16gb_ssd_240gb_8369340947) — за эту цену в описании 8/240, не 16 ГБ; конфигурация платы/бренда противоречива; уступает первому Dell.
+- [Core i7 / 16 ГБ за 13 900 ₽](https://www.avito.ru/bryansk/nastolnye_kompyutery/sistemnyy_blok_core_i3_i5_i7_na_ssd_s_16gb_pamyati_8300064324) — фактическая заявленная цена i7-6700 25 000 ₽, цена i5-8400 от 25 500 ₽. Исключено.
+- [i3-8100, 8/HDD500 за 9 300 ₽](https://www.avito.ru/moskva/nastolnye_kompyutery/i3-8100_b360m_ddr4_8gb_slim_8641707000) — продавец прямо отказывается от доставки.
+- [HP ProDesk 400 G5](https://www.avito.ru/tula/nastolnye_kompyutery/prodesk_400_g5_mt_8542061284) — 4 ГБ/HDD500, противоречие i3-8100/8100T; [i3-8100 за 5 999 ₽](https://www.avito.ru/dimitrovgrad/nastolnye_kompyutery/sistemnyy_blok_h310_i3-81004gb500gb_8585316579) — 4 ГБ/HDD500, противоречие платы; [HP mini за 3 700 ₽](https://www.avito.ru/perm/nastolnye_kompyutery/kompaktnyy_sistemnyy_blok_hp_prodesk_400_g3_mini_8510279983) — нет RAM, SSD и зарядного устройства.
+- [i7-6700K за 14 990 ₽](https://www.avito.ru/lipetsk/nastolnye_kompyutery/i7_6700k_12gb_ddr4_8468117197) — 12 ГБ, SSD120, старый GPU и указанный продавцом слабый кулер. [i5-760 за 6 800 ₽](https://www.avito.ru/yoshkar-ola/nastolnye_kompyutery/kompyuter_pk_i516gbssd_128gbhdd_500gb_8502515545) и [старые i3/i7 от 7 000 ₽](https://www.avito.ru/nizhniy_novgorod/nastolnye_kompyutery/s_zakrytiya_kompanii_core_i5_i7_-_vklyuchay_i_rabotay_1776220909) — старые платформы, нет преимущества перед лидерами.
+
+### Сравнение с сентябрём
+
+| Конфигурация | Цена, ₽ | CPU Mark / single | RAM / SSD | Статус |
+|---|---:|---|---|---|
+| Исторический постоянный эталон Lenovo i7-8700 | 13 499 | 12 731 / 2 624 | 16 / 480 + HDD500 | Недоступен в текущей проверке |
+| Исторический live #1 Dell Vostro i5-8400 | 10 000 | 9 235 / 2 363 | 16 / 256 | Недоступен |
+| Текущий Dell i5-8500 | 13 500–14 000 | 9 500 / 2 428 | 8 / 240–256 | Shortlist |
+| Текущий i5-9400 | 14 500 | 9 353 / 2 413 | 8 / 240 | Shortlist |
+| Предыдущий декабрьский i3-10100 | 13 000 | 8 472 / 2 586 | 8 / 256 | Shortlist |
+| Текущий WATCH i5-10400 | 13 000 без SSD | 11 953 / 2 556 | 8 / нет | WATCH |
+
+CPU Mark — сравнительные агрегаты PassMark, не тест конкретных продаваемых ПК. i5-8500 относительно исторического i5-8400: +2,9% многопоточного балла, но цена +35–40%, RAM вдвое меньше. Относительно исторического i7-8700: −25,4% CPU Mark; у WATCH i5-10400 −6,1%, но нет SSD и не подтверждена конфигурация. i5-9400 по этому агрегату не превосходит i5-8500. Новые готовые лидеры **не превзошли** сентябрьские по цене/комплектации. Это сравнение наблюдавшихся лотов, не индекс всего рынка.
+
+Источники CPU: [PassMark i5-8500 / i5-9400 / i7-8700](https://www.cpubenchmark.net/compare/3223vs3414vs3099/Intel-i5-8500-vs-Intel-i5-9400-vs-Intel-i7-8700), [i5-10400 / i7-8700](https://www.cpubenchmark.net/compare/3737vs3099/Intel-Core-i5-10400-vs-Intel-Core-i7-8700), [i5-8400 / i3-10100](https://www.cpubenchmark.net/compare/3097vs3717/Intel-Core-i5-8400-vs-Intel-Core-i3-10100).
+
+Отчёты: выдача `bace8e50-f596-4188-8e0a-261defdac6cc` (13:24:25 UTC+5), 21 карточка `93b372d8-508c-4c33-9fe7-572eaa0cc654` (13:28:44 UTC+5). Предыдущие данные и историческая запись сохранены ниже без изменения. Четыре недоступных сентябрьских лота повторно не считаем. Эталон не меняем.
+
+---
+
 ## Фиксация поиска 2026-12-25 (UTC+5)
 
 Статус: **DECEMBER_SHORTLIST / DIRECT_DELIVERY_UNVERIFIED / HISTORICAL_TOP_REVALIDATED_UNAVAILABLE**.
