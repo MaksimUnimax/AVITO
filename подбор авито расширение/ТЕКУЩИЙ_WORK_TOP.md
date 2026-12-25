@@ -1,5 +1,55 @@
 # Текущий WORK TOP
 
+## Актуальное обновление — 25.12.2026, 15:09:06 UTC+5
+
+Статус: **DECEMBER_SHORTLIST / DIRECT_DELIVERY_UNVERIFIED / ACTIVE_WORK_TOP_EMPTY**. Принята новая выдача Web Hands `657b68bf-d4f2-4669-9ef7-1ccf75b3fcec` (вся Россия, системные блоки, цена до 15 000 ₽, минимум 100, страницы 1–5). Это этап collection, не detail.
+
+| Показатель | До | После | Изменение |
+|---|---:|---:|---:|
+| Уникальные ID в фильтрованных декабрьских выдачах до 15 000 ₽ | 304 | 413 | +109 |
+| Уникальные ID в накопительном реестре (включая 28 из нефильтрованного прохода) | 332 | 441 | +109 |
+| Уникальные подробные карточки | 65 | 65 | 0 |
+| Подтверждённая прямая доставка | 0 | 0 | 0 |
+
+Фактическая выдача: просмотрено 267; 109 сохранённых ID; 133 пропуска по истории, 23 исключения по цене, 2 внутренних дубля; сумма 109+133+23+2=267. В полученном файле 109 различных ID, пересечений с накопленным реестром нет. Из новых 109 в строгом диапазоне 8–15 тыс. ₽ — 64, ниже 8 тыс. — 45. Всего 413−65=348 карточек только на стадии collection в фильтрованной выборке; все записи сохранены. Источник: `Вставленный текст(20261225-100937).txt`, [реестр](WORK_РЕЕСТР_ОБЪЯВЛЕНИЙ.json). Порядок выдачи сохранён, предыдущие данные не затёрты.
+
+### Обязательный накопительный ТОП-5 (неподтверждённый WORK-shortlist)
+
+| Место | Лот / CPU | RAM | SSD / HDD | Цена, ₽ | Ограничения |
+|---:|---|---:|---|---:|---|
+| 1 | [Dell OptiPlex 3060 SFF i5-8500](https://www.avito.ru/moskva/nastolnye_kompyutery/mini_pk_i5-8500_8gb_ssd_256gb_windows_8565076209) | 8 DDR4 | M.2 240–256 | 13 500–14 000 | Прежний лидер CPU/платформы, уточнить цену и стоимость 16 ГБ; заявлена гарантия 6 мес. |
+| 2 | [Core i5-9400](https://www.avito.ru/moskva/nastolnye_kompyutery/moschnyy_sistemnyy_blok_i5-9400_8gb_ssd_240gb_7325967645) | 8 DDR4 | 240 | 14 500 | До лимита 500 ₽; конфликт модели платы MSI/ASUS. |
+| 3 | [Core i3-10100](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/novyy_sistemnyy_blok_i3_10100_ssd_256gb_8gb_ddr4_8376298908) | 8 DDR4 | NVMe 256 | 13 000 | Сильный single-thread, резерв 2 000 ₽. |
+| 4 | [Dell OptiPlex 3060 SFF i5-8400](https://www.avito.ru/moskva/nastolnye_kompyutery/dell_core_i5-8400_8gb_ssd_240gb_win_10_pro_4286068028) | 8 DDR4 | 240 | 13 500–13 900 | Уточнить полную цену и RAM. |
+| 5 | **[i7-6700, ПК 095](https://www.avito.ru/moskva/nastolnye_kompyutery/pk095_i7-6700_16_gb_ssd_250_gb_gtx_650_8645482650)** | **16 DDR3** | **250 + HDD500** | **10 400** | **Лучший новый готовый вариант по соотношению цены и комплектации.** ASUS H170-PLUS D3, GTX650, БП 500 Вт без точной модели. Старее платформы лидеров, меньше CPU Mark; резерв 4 600 ₽, уточнить SMART и БП. |
+
+**Изменений мест нет:** новых detail ещё нет, и заголовки не доказывают полный паспорт, конечную цену или direct-доставку. Готовые приоритеты 6–13, WATCH, исторический эталон и предыдущие сравнения остаются в записи ниже; активный подтверждённый TOP пуст. Эталон не превзойдён.
+
+### Очередь проверки — 16 карточек из нового набора
+
+Объявления по заголовкам, не новые места рейтинга. Особое внимание комплекту Ryzen 5 5600G: CPU потенциально интересен, но название говорит о комплекте, а не готовом ПК; цена 14 000 ₽ оставляет 1 000 ₽. HP за 6 990 ₽ — отдельная аномалия вне диапазона, не включать в ACTIVE по этой цене. Проверить CPU/RAM/SSD, полный состав, цену, direct, противоречия и возможность апгрейда.
+
+1. [8529632623](https://www.avito.ru/novosibirsk/nastolnye_kompyutery/igrovoy_komplektryzen_5_5600g_mat_bp_korpus_8529632623) — Ryzen 5 5600G; проверить состав (комплект, может не хватать RAM/SSD), итоговую цену. CPU потенциально интересен относительно эталона.
+2. [8462520478](https://www.avito.ru/lyubertsy/nastolnye_kompyutery/mini_pk_i5-7500_8462520478) — i5-7500 mini 10 000; выяснить RAM/SSD и адаптер.
+3. [8500443739](https://www.avito.ru/cheboksary/nastolnye_kompyutery/sistemnyy_blok_ryzen_3_pro_3200g8gbssd_m2a320m_8500443739) — Ryzen 3 PRO 3200G / 8 / M.2, 12 600; проверить реальную платформу и доплату за 16 ГБ.
+4. [8652875701](https://www.avito.ru/moskva/nastolnye_kompyutery/sistemnyy_blok_ryzen_3_3200g8gbssd_8652875701) — Ryzen 3 3200G / 8 / SSD за 10 700; сравнить с Ryzen 3 PRO и возможностью апгрейда.
+5. [8519355554](https://www.avito.ru/moskva/nastolnye_kompyutery/pk_s_monitorom_hp_22w_i3-8100_8gb_ssd_1tb_8519355554) — i3-8100/8/SSD+1TB и монитор за 12 000; проверить полную комплектацию.
+6. [8465936366](https://www.avito.ru/reutov/nastolnye_kompyutery/igrovoy_pk_gtx_1050ti16gbssd_1tb_8465936366) — 16 ГБ и SSD 1 ТБ, CPU неизвестен; проверить какой CPU и полную стоимость.
+7. [8671587992](https://www.avito.ru/moskva/nastolnye_kompyutery/sistemnyy_blok_i516gbssdgtx1060_8671587992) — i5/16/SSD; точная модель CPU неизвестна, проверить готовность.
+8. [8471016472](https://www.avito.ru/balashiha/nastolnye_kompyutery/kompaktnyy_pk_hp_prodesk_400_g4_minipc_8471016472) — HP ProDesk 400 G4 mini, точный CPU/RAM/SSD неизвестны, потенциально подходящая платформа.
+9. [8554460681](https://www.avito.ru/voronezh/nastolnye_kompyutery/igrovoy_pk_intel_core_i7_8554460681) — i7 за 13 000; проверить поколение, RAM и SSD.
+10. [7859667905](https://www.avito.ru/nizhniy_novgorod/nastolnye_kompyutery/igrovye_intel_core_i3_8100_7859667905) — i3-8100 за 10 000; уточнить комплект RAM/SSD.
+11. [8673599654](https://www.avito.ru/arzamas/nastolnye_kompyutery/igrovoy_pk_ddr4_gtx1060_ssd_8673599654) — DDR4, SSD, 11 900; CPU неизвестен, проверить конфигурацию.
+12. [8548213623](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_8256gb_8548213623) — i5-6500/8/256, 6 990 — аномально дешёвый кандидат, вне строгого диапазона; выяснить комплект и цена 16 ГБ.
+13. [8442959757](https://www.avito.ru/moskva/nastolnye_kompyutery/ofisnyy_pk_windows_11_pro_office_8442959757) — Офисный ПК с Windows 11 Pro, 12 000; уточнить CPU/RAM/SSD (название ОС не подтверждает возраст железа).
+14. [8671435230](https://www.avito.ru/tula/nastolnye_kompyutery/horoshiy_igrovoy_i5_gtx_1060_6gb_s_garantiey_8671435230) — i5, цена 13 500, гарантия заявлена, точная модель и остальные компоненты неизвестны.
+15. [8497831638](https://www.avito.ru/moskva/nastolnye_kompyutery/pk089_i5-6600_32_gb_ozu_hdd_1_tb_8497831638) — 32 ГБ RAM, i5-6600, HDD 1 ТБ — цена 14 900 почти без резерва для SSD; проверить наличие SSD, цену/состояние.
+16. [8518384972](https://www.avito.ru/samara/nastolnye_kompyutery/igrovoy_pk_rx_570_i5_8518384972) — i5 и RX570 за 10 500; уточнить модель CPU/RAM/SSD, GPU не критерий.
+
+Следующее действие: прочитать эти карточки через Web Hands, затем немедленно пересчитать и записать общий рейтинг, показать ТОП-5 согласно [правилам](ПРАВИЛА_ПОИСКА_WORK_ONLY.md). Историю предыдущего прохода сохраняем ниже.
+
+---
+
 ## Актуальное обновление — 25.12.2026, 13:58:29 UTC+5
 
 Статус: **DECEMBER_SHORTLIST / DIRECT_DELIVERY_UNVERIFIED / ACTIVE_WORK_TOP_EMPTY**.
