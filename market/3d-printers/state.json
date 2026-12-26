@@ -1951,17 +1951,58 @@
       "status": "planned",
       "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
       "command_file": "scan-dual-head.txt",
-      "brands": [
-        "BCN3D",
-        "Raise3d",
-        "Snapmaker",
-        "Sovol"
-      ],
+      "brands": [],
       "query": null,
       "start": 1,
       "paginate": false,
-      "verify": "Сверить общероссийскую выдачу, отсутствие прежнего запроса и раздела Bambu Lab, обе цены, выбранные марки и соответствие самих объявлений. Число головок проверить по точной модели."
+      "verify": "Вся Россия, категория 3D-принтеров без прежнего запроса и выбранной марки. Сверить цены 20 000–50 000 ₽, IDEX в словах описания, адрес и состав первой страницы. Проверить модель и число отдельных головок по карточкам.",
+      "description": "IDEX"
     },
-    "remaining": "Отдельно проверить FlashForge Creator и аппараты других марок, включая JGMAKER и Tenlog."
+    "remaining": "После проверки выдачи отдельно искать по моделям BCN3D, Raise3D, Snapmaker, Sovol, FlashForge, JGMAKER и Tenlog без требования упоминания IDEX.",
+    "attempts": [
+      {
+        "status": "failed_before_write",
+        "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+        "command_file": "scan-dual-head.txt",
+        "brands": [
+          "BCN3D",
+          "Raise3d",
+          "Snapmaker",
+          "Sovol"
+        ],
+        "query": null,
+        "start": 1,
+        "paginate": false,
+        "verify": "Сверить общероссийскую выдачу, отсутствие прежнего запроса и раздела Bambu Lab, обе цены, выбранные марки и соответствие самих объявлений. Число головок проверить по точной модели.",
+        "command_ref": "0c410c2970633b357bb770d0e2751a5ae3dc8822",
+        "diagnostic": {
+          "version": "3.3.1",
+          "stage": "fill",
+          "category": "3D-принтеры",
+          "reason": "TIMEOUT",
+          "operation": "preflight",
+          "code": "MISSING",
+          "marker": "params[197063]/multiselect-button-checkbox(22627178)/22627178",
+          "requestedMarkers": [
+            "price-from/input",
+            "price-to/input",
+            "params[197063]/multiselect-button-checkbox(22627178)/22627178",
+            "params[197063]/multiselect-button-checkbox(22627177)/22627177",
+            "params[197063]/multiselect-button-checkbox(22627194)/22627194",
+            "params[197063]/multiselect-button-checkbox(22627196)/22627196",
+            "params[197063]/multiselect-button-checkbox(22627197)/22627197"
+          ],
+          "attempts": 23,
+          "elapsedMs": 10049,
+          "documentState": "complete",
+          "tabState": "complete",
+          "writeAttempts": 0,
+          "writes": 0,
+          "submitAttempts": 0,
+          "submissions": 0
+        },
+        "note": "В команде этот вариант требовалось снять. Поля не изменены. Объявления не собраны. Точная причина недоступности элемента на Авито не установлена."
+      }
+    ]
   }
 }
