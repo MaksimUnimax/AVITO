@@ -2,6 +2,7 @@ WEB_HANDS_V3
 Режим: AVITO_UI
 Фильтры:
 price-to/input = 25000
+params[197063]/multiselect-button-checkbox(22627178)/22627178 = нет
 Количество: 150
 Со страницы: 1
 Листать страницы: да
