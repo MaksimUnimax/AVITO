@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated_utc": "2026-12-26T04:40:54.582Z",
   "scope": "all available Web Hands reports in this workspace; unfiltered archive separate; not live revalidation",
-  "rule": "Always ingest every report regardless of time or size; deduplicate listing ID, preserve report order and observations. Maintain and show one cumulative WORK TOP-10; new candidates enter only if better than existing ranks; no separate best-new list. No ACTIVE without confirmed direct delivery and complete current configuration.",
+  "rule": "Keep every Web Hands receipt and all observations, deduplicate by receipt and listing ID. Follow market/README.md. Maintain two cumulative TOP-10 lists per category, price history and same-day confirmed purchases. Immediately flag lower comparable prices. Preserve legacy WORK records.",
   "stats": {"unique_all":631,"unique_filtered":604,"unique_detail":107,"reports":18,"detail_direct_confirmed":0},
   "reports": [
     {"задание":"Прочитать выдачу","empty":false,"excludedByPrice":0,"filters":[],"receipt":"0a9dfca8-73a6-462e-a463-135e8881caf3","skipped":0,"url":"https://www.avito.ru/zlatoust/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D","when":"2026-12-25T05:42:06.177Z","source_file":"Вставленный текст(20261225-054234).txt","stage":"unfiltered","card_count":30,"order_ids":["3564151467","8599166427","8276225465","8653016250","8038130815","8236494157","8485892384","8293944738","8300535243","8497300031","7987886544","8528442985","7983650739","7895478541","7998044437","8703259166","8506329447","7339551454","8320309723","8538202306","8116526292","2100161745","8503956870","8498316970","7998173054","8536856579","8066140751","8673781061","8581115400","8064025796"]},

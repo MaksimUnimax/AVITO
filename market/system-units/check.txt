@@ -1,0 +1,19 @@
+WEB_HANDS_V3
+Режим: AVITO_UI
+Очередь:
+https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_16256gb_8497441196
+https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_8256gb_8548213623
+https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/hp_elitedesk_i7_12256gb_8613398312
+https://www.avito.ru/moskva/nastolnye_kompyutery/ofisnyy_kompyuter_hp_280_g2_mt_business_i5-6600k_8587785334
+https://www.avito.ru/apatity/nastolnye_kompyutery/kompyuter_intel_core_i5_32_gb_ozu_ssd_8551015442
+https://www.avito.ru/magnitogorsk/nastolnye_kompyutery/mini-pk_bre_amd_ryzen_5_7430u_8_gb_8685283849
+https://www.avito.ru/moskva/nastolnye_kompyutery/mini_pk_i5-8500_8gb_ssd_256gb_windows_8565076209
+https://www.avito.ru/moskva/nastolnye_kompyutery/moschnyy_sistemnyy_blok_i5-9400_8gb_ssd_240gb_7325967645
+https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/novyy_sistemnyy_blok_i3_10100_ssd_256gb_8gb_ddr4_8376298908
+https://www.avito.ru/moskva/nastolnye_kompyutery/dell_core_i5-8400_8gb_ssd_240gb_win_10_pro_4286068028
+https://www.avito.ru/moskva/nastolnye_kompyutery/pk095_i7-6700_16_gb_ssd_250_gb_gtx_650_8645482650
+https://www.avito.ru/moskva/nastolnye_kompyutery/moschnyy_pk_i7-7700_8gb_ssd_windows_8591229913
+https://www.avito.ru/yuzhno-sahalinsk/nastolnye_kompyutery/dell_optiplex_5060_8415504948
+https://www.avito.ru/mosrentgen/nastolnye_kompyutery/sistemnyy_blok_lenovo_legion_t530_8526046680
+https://www.avito.ru/schelkovo/nastolnye_kompyutery/sistemnyy_blok_dell_optiplex_5040_8649769641
+END_WEB_HANDS

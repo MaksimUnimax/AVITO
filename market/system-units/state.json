@@ -1,0 +1,363 @@
+{
+  "category": "Системные блоки",
+  "timezone": "Asia/Qyzylorda",
+  "max_price": 15000,
+  "limit": 10,
+  "comparable_days": 30,
+  "min_other_sellers": 3,
+  "last_prompt": "2026-12-26",
+  "last_full_check": null,
+  "registry_at_start": "2026-12-26T04:40:54.582Z",
+  "ids": [
+    "8497441196",
+    "8548213623",
+    "8613398312",
+    "8587785334",
+    "8551015442",
+    "8685283849",
+    "8565076209",
+    "7325967645",
+    "8376298908",
+    "4286068028",
+    "8645482650",
+    "8591229913",
+    "8415504948",
+    "8526046680",
+    "8649769641"
+  ],
+  "checks": [],
+  "announced": [
+    {
+      "id": "8497441196",
+      "price": 8690,
+      "reference_id": "8684949108",
+      "reference_price": 10500,
+      "day": "2026-12-26",
+      "confidence": "one_reference",
+      "note": "В заголовке HP 16/256, пока неизвестны тип диска, состояние и доставка.",
+      "name": "HP ProDesk i5-6500 · 16/256"
+    },
+    {
+      "id": "8548213623",
+      "price": 6990,
+      "reference_id": "8608714812",
+      "reference_price": 9000,
+      "day": "2026-12-26",
+      "confidence": "one_reference",
+      "note": "ПК HP с 8 ГБ и SSD 256. У аналога SSD 240–256, доставка требует согласования.",
+      "name": "HP ProDesk 600 G2 i5-6500 · 8/256"
+    }
+  ],
+  "archive": [
+    {
+      "id": "4750223208",
+      "name": "Dell Vostro 3470 i5-8400",
+      "ram": 16,
+      "disk": "SSD 256",
+      "price": 10000,
+      "unavailable_on": "2026-12-25",
+      "source": "32e5c404-c1c2-480a-820e-b3a740aa3de0",
+      "price_recorded_on": null
+    },
+    {
+      "id": "8353184610",
+      "name": "Lenovo IdeaCentre i7-8700",
+      "ram": 16,
+      "disk": "SSD 480 + HDD 500",
+      "price": 13499,
+      "unavailable_on": "2026-12-25",
+      "source": "32e5c404-c1c2-480a-820e-b3a740aa3de0",
+      "price_recorded_on": null
+    },
+    {
+      "id": "8156773014",
+      "name": "Mini ITX i5-8400T",
+      "ram": 16,
+      "disk": "M.2 256",
+      "price": 13950,
+      "unavailable_on": "2026-12-25",
+      "source": "32e5c404-c1c2-480a-820e-b3a740aa3de0",
+      "price_recorded_on": null
+    }
+  ],
+  "offers": [
+    {
+      "id": "7896581268",
+      "name": "Lenovo i3-2100",
+      "ram": 8,
+      "disk": "SSD 120",
+      "comment": "старая платформа, 16 ГБ опционально",
+      "group": null,
+      "price": 5000,
+      "receipt": "8e1917b9-2a6c-4da7-a3bf-f6f018f3abe0",
+      "at": "2026-12-25T07:33:14.795Z"
+    },
+    {
+      "id": "8585316579",
+      "name": "i3-8100 H310",
+      "ram": 4,
+      "disk": "HDD 500",
+      "comment": "4 ГБ, нет SSD",
+      "group": null,
+      "price": 5999,
+      "receipt": "93b372d8-508c-4c33-9fe7-572eaa0cc654",
+      "at": "2026-12-25T08:27:52.275Z"
+    },
+    {
+      "id": "8227633648",
+      "name": "HP i5-2400",
+      "ram": 8,
+      "disk": "HDD 500",
+      "comment": "SSD за доплату, несколько комплектаций",
+      "group": null,
+      "price": 6500,
+      "receipt": "8e1917b9-2a6c-4da7-a3bf-f6f018f3abe0",
+      "at": "2026-12-25T07:32:38.285Z"
+    },
+    {
+      "id": "8423956231",
+      "name": "Lenovo M900 i5-6500",
+      "ram": 8,
+      "disk": "HDD 500",
+      "comment": "вариант с HDD, без SSD",
+      "group": null,
+      "price": 6500,
+      "receipt": "93b372d8-508c-4c33-9fe7-572eaa0cc654",
+      "at": "2026-12-25T08:27:59.931Z"
+    },
+    {
+      "id": "8502515545",
+      "name": "i5-760 + HD 5770",
+      "ram": 16,
+      "disk": "SSD 128 + HDD 500",
+      "comment": "акционная цена, старая платформа",
+      "group": null,
+      "price": 6800,
+      "receipt": "93b372d8-508c-4c33-9fe7-572eaa0cc654",
+      "at": "2026-12-25T08:27:29.362Z"
+    },
+    {
+      "id": "8548213623",
+      "name": "HP ProDesk 600 G2 i5-6500",
+      "ram": 8,
+      "disk": "SSD 256",
+      "comment": "нужно согласовать отправку",
+      "group": "used-oem-i5-6500-8-ssd240-256",
+      "price": 6990,
+      "receipt": "21dd63be-36a5-49b7-8ff4-5f4cbb3f4d64",
+      "at": "2026-12-25T10:16:00.550Z"
+    },
+    {
+      "id": "8613398312",
+      "name": "HP EliteDesk 800 G1 i7-4790",
+      "ram": 12,
+      "disk": "SSD 256",
+      "comment": "царапины, отправка по согласованию",
+      "group": null,
+      "price": 7490,
+      "receipt": "39a3ad9d-eb39-4e05-8d7f-88315bbfae4a",
+      "at": "2026-12-25T12:44:46.737Z"
+    },
+    {
+      "id": "8587785334",
+      "name": "HP 280 G2 MT i5-6600K",
+      "ram": 8,
+      "disk": "SSD 480 + HDD 1000",
+      "comment": "уточнить плату и состояние дисков",
+      "group": null,
+      "price": 8200,
+      "receipt": "313f291d-3cdc-4f2a-9a30-4e8f5903194b",
+      "at": "2026-12-26T03:09:51.979Z"
+    },
+    {
+      "id": "8608714812",
+      "name": "HP ProDesk i5-6500",
+      "ram": 8,
+      "disk": "SSD 240–256",
+      "comment": "уточнить ёмкость, доплата за 16 ГБ",
+      "group": "used-oem-i5-6500-8-ssd240-256",
+      "price": 9000,
+      "receipt": "93b372d8-508c-4c33-9fe7-572eaa0cc654",
+      "at": "2026-12-25T08:27:21.593Z"
+    },
+    {
+      "id": "8641707000",
+      "name": "i3-8100 Slim",
+      "ram": 8,
+      "disk": "HDD 500",
+      "comment": "скидка по 30.12, продавец исключает доставку",
+      "group": null,
+      "price": 9300,
+      "receipt": "93b372d8-508c-4c33-9fe7-572eaa0cc654",
+      "at": "2026-12-25T08:27:14.473Z"
+    },
+    {
+      "id": "7677637732",
+      "name": "i3-8100",
+      "ram": 8,
+      "disk": "SSD 240",
+      "comment": "уточнить характеристики CPU",
+      "group": "used-i3-8100-8-ssd240",
+      "price": 9900,
+      "receipt": "93b372d8-508c-4c33-9fe7-572eaa0cc654",
+      "at": "2026-12-25T08:27:06.906Z"
+    },
+    {
+      "id": "7859667905",
+      "name": "i3-8100",
+      "ram": 8,
+      "disk": "SSD 240",
+      "comment": "доставка по согласованию",
+      "group": "used-i3-8100-8-ssd240",
+      "price": 10000,
+      "receipt": "21dd63be-36a5-49b7-8ff4-5f4cbb3f4d64",
+      "at": "2026-12-25T10:15:45.116Z"
+    },
+    {
+      "id": "8500617025",
+      "name": "i5-7500",
+      "ram": 8,
+      "disk": "SSD 128 + HDD 500",
+      "comment": "проверить диски",
+      "group": null,
+      "price": 9990,
+      "receipt": "39a3ad9d-eb39-4e05-8d7f-88315bbfae4a",
+      "at": "2026-12-25T12:46:01.184Z"
+    },
+    {
+      "id": "8551015442",
+      "name": "i5-6400T + GTX 560",
+      "ram": 32,
+      "disk": "SSD 120 + HDD 250",
+      "comment": "в новой выдаче 8 999 ₽, требуется повторная проверка",
+      "group": null,
+      "price": 9999,
+      "receipt": "39a3ad9d-eb39-4e05-8d7f-88315bbfae4a",
+      "at": "2026-12-25T12:44:09.832Z"
+    },
+    {
+      "id": "8684949108",
+      "name": "Lenovo M910s i5-6500",
+      "ram": 16,
+      "disk": "SSD 256",
+      "comment": "уточнить доставку",
+      "group": "used-oem-i5-6500-16-ssd240-256",
+      "price": 10500,
+      "receipt": "a0020ee6-fc52-47db-b842-e26fc319859f",
+      "at": "2026-12-25T07:24:26.543Z"
+    },
+    {
+      "id": "8649769641",
+      "name": "Dell OptiPlex 5040 i5-6500",
+      "ram": 16,
+      "disk": "SSD 500",
+      "comment": "проверить доставку",
+      "group": null,
+      "price": 10000,
+      "receipt": "39a3ad9d-eb39-4e05-8d7f-88315bbfae4a",
+      "at": "2026-12-25T12:45:45.938Z"
+    },
+    {
+      "id": "8613252153",
+      "name": "i3-8100 + GT 1030",
+      "ram": 8,
+      "disk": "SSD 256",
+      "comment": "проверить доставку",
+      "group": null,
+      "price": 10000,
+      "receipt": "a7e15982-2d9f-49af-a5be-a0eae4e776e5",
+      "at": "2026-12-25T08:57:53.363Z"
+    },
+    {
+      "id": "8645482650",
+      "name": "i7-6700 + GTX 650",
+      "ram": 16,
+      "disk": "SSD 250 + HDD 500",
+      "comment": "DDR3, проверить БП",
+      "group": null,
+      "price": 10400,
+      "receipt": "a7e15982-2d9f-49af-a5be-a0eae4e776e5",
+      "at": "2026-12-25T08:56:12.567Z"
+    },
+    {
+      "id": "8685283849",
+      "name": "Brenuc N5C Ryzen 5 7430U",
+      "ram": 8,
+      "disk": "NVMe 128",
+      "comment": "проверить БП и охлаждение",
+      "group": null,
+      "price": 10000,
+      "receipt": "313f291d-3cdc-4f2a-9a30-4e8f5903194b",
+      "at": "2026-12-26T03:08:32.986Z"
+    },
+    {
+      "id": "8376298908",
+      "name": "i3-10100",
+      "ram": 8,
+      "disk": "NVMe 256",
+      "comment": "новый, проверить доставку",
+      "group": "new-i3-10100-8-ssd256",
+      "price": 13000,
+      "receipt": "a0020ee6-fc52-47db-b842-e26fc319859f",
+      "at": "2026-12-25T07:23:09.724Z"
+    },
+    {
+      "id": "8336854903",
+      "name": "i3-10100",
+      "ram": 8,
+      "disk": "NVMe 256",
+      "comment": "вероятный дубль предложения того же продавца",
+      "group": "new-i3-10100-8-ssd256",
+      "price": 13000,
+      "receipt": "a0020ee6-fc52-47db-b842-e26fc319859f",
+      "at": "2026-12-25T07:23:17.007Z"
+    },
+    {
+      "id": "8371997689",
+      "name": "i3-10100",
+      "ram": 8,
+      "disk": "M.2 256",
+      "comment": "новый, проверить доставку",
+      "group": "new-i3-10100-8-ssd256",
+      "price": 14449,
+      "receipt": "a0020ee6-fc52-47db-b842-e26fc319859f",
+      "at": "2026-12-25T07:24:40.675Z"
+    },
+    {
+      "id": "8415504948",
+      "name": "Dell OptiPlex 5060 i5-8500T",
+      "ram": 8,
+      "disk": "NVMe 256",
+      "comment": "энергоэкономичная версия процессора",
+      "group": null,
+      "price": 14000,
+      "receipt": "a7e15982-2d9f-49af-a5be-a0eae4e776e5",
+      "at": "2026-12-25T08:56:27.895Z"
+    },
+    {
+      "id": "8591229913",
+      "name": "HP 290 G1 i7-7700",
+      "ram": 8,
+      "disk": "SSD 240",
+      "comment": "уточнить цену с 16 ГБ",
+      "group": null,
+      "price": 14000,
+      "receipt": "a7e15982-2d9f-49af-a5be-a0eae4e776e5",
+      "at": "2026-12-25T08:56:49.265Z"
+    },
+    {
+      "id": "8526046680",
+      "name": "Legion T530 Ryzen 5 2400G",
+      "ram": 8,
+      "disk": "SSD 128 + HDD 932",
+      "comment": "проверить БП и состояние дисков",
+      "group": null,
+      "price": 14000,
+      "receipt": "313f291d-3cdc-4f2a-9a30-4e8f5903194b",
+      "at": "2026-12-26T03:08:47.917Z"
+    }
+  ],
+  "scan_count": 50,
+  "registry": "../подбор авито расширение/WORK_РЕЕСТР_ОБЪЯВЛЕНИЙ.json",
+  "notes": "Отдельная выборка с 16 ГБ и прежней нижней границей 8 000 ₽ не охватывает весь рынок до 15 000 ₽."
+}
