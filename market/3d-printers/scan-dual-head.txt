@@ -1,2 +1,10 @@
-Архив. SV04, 26.12.2026. Сбор остановлен на проверке цены. Повторять задание нельзя до проверки способа ввода.
-https://github.com/MaksimUnimax/AVITO/blob/0ee80753f57ed7664e4d15d1cda57aafa0f58099/market/3d-printers/scan-dual-head.txt
+WEB_HANDS_V3
+Режим: AVITO_UI
+Категория: 3D-принтеры
+Фильтры:
+params[197063]/multiselect-button-checkbox(22627197)/22627197 = да
+price-to/input = 25000
+Количество: 50
+Со страницы: 1
+Листать страницы: нет
+END_WEB_HANDS

@@ -1980,7 +1980,7 @@
     "verified_ids": [],
     "market": [],
     "work": [],
-    "remaining": "По всей России до 25 000 ₽, все марки. Охват не подтверждён. Не повторять связку «Запрос» и цены в 3.3.1 с другой моделью. До нового задания проверить сохранение категории и цены при изменении формы, затем сверить с журналом. Среди моделей для проверки остаются Sovol SV04 (SV-04, SV 04), FlashForge Creator Pro 2, JGMAKER Artist D и Tenlog TL-D3 Pro.",
+    "remaining": "После проверки первой страницы Sovol продолжить по другим маркам, включая FlashForge, BCN3D, Raise3D и Snapmaker. Учесть модели без отметки производителя, в том числе JGMAKER Artist D и Tenlog TL-D3 Pro. Связку «Запрос» и цены 3.3.1 не повторять.",
     "attempts": [
       {
         "status": "failed_before_write",
@@ -2164,7 +2164,29 @@
         "note": "Поиск SV04 подтверждён только в поле ввода. Цену ввели, но не удалось повторно прочитать. На снимке видны 25 000 ₽, путь «Главная → SV04» и посторонние товары. Причина расхождения не установлена. Сбор не начался."
       }
     ],
-    "next_scan": null,
+    "next_scan": {
+      "status": "issued",
+      "issued_on": "2026-12-26",
+      "category": "3D-принтеры",
+      "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+      "command_file": "scan-dual-head.txt",
+      "region": "Вся Россия",
+      "condition": "любое",
+      "price_from": null,
+      "price_to": 25000,
+      "query": null,
+      "brands": [
+        "Sovol"
+      ],
+      "brand_filter": "params[197063]/multiselect-button-checkbox(22627197)/22627197",
+      "description": null,
+      "start": 1,
+      "paginate": false,
+      "target": 50,
+      "mode": "AVITO_UI",
+      "verify": "Сверить общероссийскую категорию, отсутствие старого запроса, один выбранный флажок Sovol и верхнюю границу 25 000 ₽. Отобрать в том числе SV04, SV-04 и SV 04. Проверять по карточкам два отдельных печатающих узла, состояние и цену комплекта. Удалить повторы по всему реестру.",
+      "live_verified": false
+    },
     "rules": "../WEB_HANDS_SEARCH.md",
     "work_min_price": 20000,
     "previous_ranges": [
@@ -2173,6 +2195,22 @@
         "price_to": 50000,
         "as_of": "b5a6115d13ebffa34703116434e097d8b00712cf"
       }
-    ]
+    ],
+    "review": {
+      "as_of": "93e26d9759967e4e62257f93382fff6d2f206b43",
+      "unique_ids": 221,
+      "last_price_in_budget": 180,
+      "unidentified_titles_to_check": [
+        "8568081260",
+        "8020609140",
+        "8705093741",
+        "8550083449",
+        "8545875894",
+        "8272142746",
+        "8553796493",
+        "8595792461"
+      ],
+      "note": "Восемь общих заголовков без указания модели и без подробной карточки. Наличие двух головок неизвестно."
+    }
   }
 }
