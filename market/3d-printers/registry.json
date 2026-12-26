@@ -3007,6 +3007,122 @@
         "unique_across_both": 289
       },
       "comment": "Три полные страницы, подтверждение цены по адресу на каждой. Встроенных повторов нет. Из 20 известных ID у всех прежняя цена. В новом снимке страницы 4 найден только один из четырёх ID предыдущего фрагмента. Порядок выдачи изменился. Версия расширения и отдельные адреса переходов в отчёте не указаны. Совпадение минимума с числом записей на полной странице не проверяет превышение минимума."
+    },
+    "98258efd-cd02-4c33-8a5f-9cb8b33275a1": {
+      "when": "2026-12-26T15:21:15.817Z",
+      "stage": "detail",
+      "status": "done",
+      "ids": [
+        "8476528489",
+        "8453996948",
+        "8601463687",
+        "8559145765",
+        "8569217850",
+        "8510902819",
+        "8525171031",
+        "8516389434",
+        "8476669746",
+        "7628905775",
+        "8613020951",
+        "8598605704",
+        "8619651783",
+        "7849341815",
+        "8576224614",
+        "8537856505",
+        "8591194484",
+        "8458282377",
+        "8705710746",
+        "7883650175",
+        "8484677406",
+        "8430745706",
+        "8550895958",
+        "8518701623"
+      ],
+      "read": 24,
+      "requested": 24,
+      "delivery_fields_present": 0,
+      "unavailable": 0,
+      "reserved": [],
+      "previous_listing_receipt": "d61414ea-40c0-4dba-9bec-6c7bd87ae683",
+      "price_differences": [],
+      "closed_or_removed": 0,
+      "market_eligible": 6,
+      "market_eligible_ids": [
+        "8559145765",
+        "8569217850",
+        "8510902819",
+        "8598605704",
+        "8537856505",
+        "8484677406"
+      ],
+      "source_tab_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw?f=ASgBAgECAkSoAoQKhMQX3qWaAwFFxpoMFXsiZnJvbSI6MCwidG8iOjI1MDAwfQ&p=6",
+      "duplicate_ids": 0,
+      "new_ids": 0,
+      "first_detail_count": 24,
+      "matched_urls": 24,
+      "matched_prices": 24,
+      "matched_titles": 24,
+      "idex_models": [],
+      "shared_carriage": [],
+      "unknown_head_count_ids": [
+        "8476528489",
+        "8453996948",
+        "8601463687",
+        "8525171031",
+        "8516389434",
+        "8476669746",
+        "7628905775",
+        "8613020951",
+        "8619651783",
+        "7849341815",
+        "8576224614",
+        "8591194484",
+        "8458282377",
+        "8705710746",
+        "7883650175",
+        "8484677406",
+        "8430745706",
+        "8550895958",
+        "8518701623"
+      ],
+      "without_model": [
+        "8476528489",
+        "8601463687",
+        "8525171031",
+        "8516389434",
+        "8476669746",
+        "7628905775",
+        "8619651783",
+        "7849341815",
+        "8576224614",
+        "8591194484",
+        "8458282377",
+        "8705710746",
+        "7883650175",
+        "8550895958",
+        "8518701623"
+      ],
+      "confirmed_working_pairs": 0,
+      "repair_ids": [
+        "8613020951"
+      ],
+      "requires_configuration_check": [
+        "8476528489",
+        "8453996948",
+        "8619651783",
+        "8484677406",
+        "8430745706"
+      ],
+      "prepayment_only_shipping": [
+        "8518701623"
+      ],
+      "ambiguous_unit_price": [
+        "8453996948",
+        "8430745706",
+        "8518701623"
+      ],
+      "below_work_minimum": 24,
+      "comment": "Все 24 карточки прочитаны впервые. Подтверждения двух головок нет. В общий отбор FDM добавлено шесть цен. Учитываем самосбор отдельной группой. Цена UlTi Steel за один экземпляр требует уточнения. Объявление об обмене из Бийска исключено."
     }
   },
   "listings": {
@@ -9941,6 +10057,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:19:32.905Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 9000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Anet 4i (по тексту продавца)",
+          "brand": "Anet",
+          "area": "Ростов-на-Дону",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заменён нагревательный стол, добавлены кожух и датчик уровня. С начала 2026 года не печатали. Засорено сопло, требуется чистка или замена.",
+          "direct_delivery": null,
+          "excluded_reason": "Требуется обслуживание и проверка печати.",
+          "dual_head_status": "requires_service",
+          "dual_head_verified": false
         }
       ]
     },
@@ -10202,6 +10336,26 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:19:48.915Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 8000,
+          "title": "Продаю большой 3Д принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": null,
+          "area": "с. Сурхахи",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Самосбор с платой MKS. Размеры оставлены в тексте как примеры. Продавец не подключал и не проверял подогрев стола. Возможна отправка с частичной разборкой.",
+          "direct_delivery": null,
+          "excluded_reason": "Не подтверждены размеры и готовность к печати.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false,
+          "shipping_terms": "Возможна Авито Доставка с частичной разборкой по договорённости.",
+          "custom_build": true
         }
       ]
     },
@@ -10341,6 +10495,24 @@
           "area": "Нижегородская обл., Бор",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:20:11.571Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 7000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Creality Ender-3",
+          "brand": "Creality",
+          "area": "Бор",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец заявляет рабочее состояние и наличие дополнений. Отправки нет. Самовывоз или местный привоз за доплату.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false,
+          "shipping_terms": "Отправки нет. Местный привоз за доплату."
         }
       ]
     },
@@ -10359,6 +10531,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:20:20.206Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 7000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Toybox",
+          "area": "Калининград",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заявлены исправность и десять катушек. Версия Toybox не указана. Количество катушек не позволяет установить число головок.",
+          "direct_delivery": null,
+          "excluded_reason": "Нужна точная модель.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -10412,6 +10602,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:20:52.083Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 5000,
+          "title": "3Д принтер кубик",
+          "status": "Прочитано",
+          "model": "Самосбор на Klipper 250 × 250 × 250 мм",
+          "brand": "Самосбор",
+          "area": "Сосновый Бор",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец заявляет хорошую печать. Указаны Klipper, Mega с RAMPS, драйверы 2209 и Raspberry Pi 3B+. На платформе царапина от сопла. Проверить первый слой и комплектацию. Две головки не заявлены.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false,
+          "custom_build": true
         }
       ]
     },
@@ -10430,6 +10638,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:18:32.006Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 17000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Anycubic",
+          "area": "ст. Каневская",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Около десяти моделей со слов продавца. Есть мойка и сушка. Модель и технология печати не указаны.",
+          "direct_delivery": null,
+          "excluded_reason": "Не установлена модель.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -10602,6 +10828,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:19:56.132Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 8000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": null,
+          "area": "пос. Олимпийский",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "В описании указано лишь, что аппарат подходит начинающим.",
+          "direct_delivery": null,
+          "excluded_reason": "Не установлены модель и состояние.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -10620,6 +10864,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:20:43.554Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 5555,
+          "title": "3Д принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": null,
+          "area": "Уфа",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Поле 120 × 120 мм. Заявлена исправность. Скидка 10% только при покупке от двух единиц с предоплатой. Наличие требуется уточнить.",
+          "direct_delivery": null,
+          "excluded_reason": "Не установлена модель. Условную скидку не учитываем.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -10657,6 +10919,24 @@
           "area": "Иркутская обл., Иркутск",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:18:40.019Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 13500,
+          "title": "3Д принтер",
+          "status": "Прочитано",
+          "model": "Creality Ender-3 V3 SE",
+          "brand": "Creality",
+          "area": "Иркутск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "По словам продавца, несколько запусков. Есть документ и инструкция, без коробки. Возможны торг и доставка по Иркутску.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false,
+          "shipping_terms": "Возможна доставка по Иркутску."
         }
       ]
     },
@@ -10797,6 +11077,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:21:07.909Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 4500,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Другой",
+          "area": "Югорск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец купил аппарат б/у и не смог разобраться с запуском. Работоспособность неизвестна.",
+          "direct_delivery": null,
+          "excluded_reason": "Не установлены модель и состояние.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -10884,6 +11182,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:19:25.428Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 9999,
+          "title": "3D принтер 3Д принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": null,
+          "area": "Пермь",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заявлены жёсткая рама, отличное состояние и качество печати. Модель не указана.",
+          "direct_delivery": null,
+          "excluded_reason": "Не установлена модель.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -10972,6 +11288,24 @@
           "area": "Иркутская обл., Шелеховский р-н, Шелеховское муниципальное образование, Шелехов",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:19:01.926Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 10000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Creality",
+          "area": "Шелехов",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец сообщает о редком использовании меньше года. Модель и состояние узлов не указаны.",
+          "direct_delivery": null,
+          "excluded_reason": "Не установлена модель.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -11147,6 +11481,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:21:00.175Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 5000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Anet A8",
+          "brand": "Anet",
+          "area": "Барвиха",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Указано несколько принтеров, после нескольких фигурок долго стояли без дела. Цена одного рабочего экземпляра и его состояние не подтверждены.",
+          "direct_delivery": null,
+          "excluded_reason": "Уточнить цену за единицу и проверить печать после простоя.",
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false
         }
       ]
     },
@@ -11182,6 +11534,23 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:19:40.618Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 8500,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Anycubic Mega S",
+          "brand": "Anycubic",
+          "area": "Пионерский",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "По словам продавца, мало использовали, состояние отличное. Возможен торг. Перед покупкой проверить запуск после простоя.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false
         }
       ]
     },
@@ -11201,6 +11570,24 @@
           "area": "Республика Северная Осетия — Владикавказ",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:19:10.081Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 10000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Flying Bear",
+          "area": "Владикавказ",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец заявляет полную исправность. Модель и комплектация не указаны.",
+          "direct_delivery": null,
+          "excluded_reason": "Не установлена модель.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -11516,6 +11903,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:19:18.001Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 10000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Creality",
+          "area": "Великий Новгород",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продажа в связи с покупкой новых аппаратов. Модель, исправность и комплектность не указаны.",
+          "direct_delivery": null,
+          "excluded_reason": "Не установлена модель.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -11552,6 +11957,29 @@
           "area": "Самарская обл., Самара",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:18:23.392Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 10000,
+          "title": "3D принтер Ulti Steel",
+          "status": "Прочитано",
+          "model": "UlTi Steel",
+          "brand": null,
+          "area": "Самара",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец указал область 200 × 200 × 270 мм и хорошее состояние. Четыре аппарата за 40 000 ₽. В карточке 10 000 ₽. Отдельная продажа и точная версия не подтверждены.",
+          "direct_delivery": null,
+          "excluded_reason": "Уточнить продажу одного аппарата и его ревизию.",
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false,
+          "price_terms": {
+            "quantity": 4,
+            "total_rubles": 40000,
+            "individual_sale_confirmed": false
+          }
         }
       ]
     },
@@ -11812,6 +12240,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:20:04.076Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 8000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Creality",
+          "area": "Шадринск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец заявляет исправность после доработок, возможен обмен. Какие изменения внесены, неизвестно.",
+          "direct_delivery": null,
+          "excluded_reason": "Не установлена модель.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -11932,6 +12378,23 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:18:47.668Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 12000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Elegoo Neptune 3 Pro",
+          "brand": "Elegoo",
+          "area": "Асбест",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заявлены исправность и печать, прилагаются запчасти. Возможен торг.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false
         }
       ]
     },
@@ -11985,6 +12448,26 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:21:15.756Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 2200,
+          "title": "3D принтер обменяю",
+          "status": "Прочитано",
+          "model": null,
+          "brand": null,
+          "area": "Бийск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "В заголовке обмен. Отправка только при полной предоплате на карту. Продавец упоминает килограмм пластика при сделке в день объявления.",
+          "direct_delivery": null,
+          "excluded_reason": "Не подтверждены модель, исправность и продажа целого принтера за 2 200 ₽.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false,
+          "shipping_terms": "Отправка только при полной предоплате на карту.",
+          "exchange_title": true
         }
       ]
     },
@@ -12004,6 +12487,25 @@
           "area": "Пермский край, Пермь",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:18:54.946Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 12000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Maestro Classic",
+          "brand": "Maestro",
+          "area": "Пермь",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Установлен дисплей от Maestro Solo с USB. Продавец указывает поддержку PETG и сопло 0,4 мм. У штатного Classic одна головка. О переделке печатающего узла сведений нет.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false,
+          "source": "https://3dsystem.ru/catalog/3d_printery/3d_printery_fdm/3d_printery_maestro/3d_printer_maestro/",
+          "standard_head_count": 1
         }
       ]
     },
@@ -12113,6 +12615,25 @@
           "area": "Томская обл., Томск",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:20:35.191Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 6000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Anycubic",
+          "area": "Томск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заявлена исправность, только самовывоз. Серия и модель неизвестны.",
+          "direct_delivery": null,
+          "excluded_reason": "Не установлена модель.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false,
+          "shipping_terms": "Только самовывоз."
         }
       ]
     },
@@ -12132,6 +12653,24 @@
           "area": "Республика Бурятия, г.о. Улан-Удэ",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:20:28.070Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 7000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Другой",
+          "area": "Улан-Удэ",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец заявляет исправность и простоту использования. Конкретную модель не назвал.",
+          "direct_delivery": null,
+          "excluded_reason": "Не установлена модель.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -12184,6 +12723,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T15:18:15.661Z",
+          "receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+          "rubles": 5000,
+          "title": "3D-принтер Tronxy",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Tronxy",
+          "area": "Ханты-Мансийск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Tronxy указан в заголовке, в форме выбрано «Другой». Стол 20 × 20 с ручной регулировкой, единицы измерения не указаны. Продавец заявляет исправность. Дополнительные сопла отдаст, если найдёт.",
+          "direct_delivery": null,
+          "excluded_reason": "Не установлена модель.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
