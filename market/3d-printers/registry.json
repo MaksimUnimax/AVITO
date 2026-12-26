@@ -1,0 +1,903 @@
+{
+  "category": "3D-принтеры",
+  "reports": {
+    "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed": {
+      "when": "2026-12-26T08:47:22.046Z",
+      "requested": 150,
+      "complete": false,
+      "scanned": 58,
+      "firstPage": 1,
+      "lastPage": 1,
+      "pages": 1,
+      "filters": [
+        {
+          "label": "Цена до",
+          "marker": "price-to/input",
+          "value": "25000"
+        },
+        {
+          "label": "Bambu Lab",
+          "marker": "params[197063]/multiselect-button-checkbox(22627178)/22627178",
+          "value": true
+        }
+      ],
+      "excludedByPrice": 8,
+      "duplicates": 0,
+      "skipped": 0,
+      "pagination": [
+        {
+          "added": 50,
+          "duplicates": 0,
+          "excluded": 8,
+          "old": 0,
+          "page": 1,
+          "rejected": {
+            "category": 2
+          },
+          "scanned": 58,
+          "skipped": 0,
+          "via": ""
+        }
+      ],
+      "reason": "нет подходящей ссылки",
+      "ids": [
+        "8573728734",
+        "8569307807",
+        "8601520530",
+        "8685220425",
+        "8598143865",
+        "8618411661",
+        "7772581997",
+        "7983357737",
+        "8103153992",
+        "8495736874",
+        "8673498625",
+        "8565865668",
+        "8591613690",
+        "8551590986",
+        "8548131497",
+        "8226879716",
+        "8497947122",
+        "8705633441",
+        "8528252899",
+        "8671746567",
+        "8598059110",
+        "8364189752",
+        "8705242550",
+        "8337952606",
+        "7937429046",
+        "8430526090",
+        "8703445282",
+        "8416898150",
+        "8528947310",
+        "8684941162",
+        "8568912030",
+        "8639268649",
+        "8575748078",
+        "8649780374",
+        "8202203299",
+        "8550173228",
+        "8587642846",
+        "8497000803",
+        "8484808669",
+        "8474065905",
+        "8705261300",
+        "8627335526",
+        "7880661406",
+        "8649230514",
+        "8204953083",
+        "8046921042",
+        "8564909045",
+        "7393127184",
+        "8420998998",
+        "8548010354"
+      ]
+    }
+  },
+  "listings": {
+    "8573728734": {
+      "url": "https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8573728734",
+      "title": "3D-принтер Bambu Lab A1 eu",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.435Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 16500,
+          "title": "3D-принтер Bambu Lab A1 eu",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8569307807": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/bambu_lab_ams_ht_sushilka_dlya_filamenta_8569307807",
+      "title": "Bambu lab AMS HT сушилка для филамента",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.436Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 13490,
+          "title": "Bambu lab AMS HT сушилка для филамента",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8601520530": {
+      "url": "https://www.avito.ru/mytischi/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_eu-versiya_bu_8601520530",
+      "title": "3Д принтер Bambu Lab A1 mini (EU-версия) Б/У",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 mini",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.436Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 17000,
+          "title": "3Д принтер Bambu Lab A1 mini (EU-версия) Б/У",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8685220425": {
+      "url": "https://www.avito.ru/zheleznovodsk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_8685220425",
+      "title": "3D принтер bambu lab a1 mini",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 mini",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.436Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 17000,
+          "title": "3D принтер bambu lab a1 mini",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8598143865": {
+      "url": "https://www.avito.ru/kerch/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_bmcu_370_bu_8598143865",
+      "title": "Bambu lab a1 mini eu +bmcu 370 б/у",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 mini + BMCU 370",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.437Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 19500,
+          "title": "Bambu lab a1 mini eu +bmcu 370 б/у",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8618411661": {
+      "url": "https://www.avito.ru/taganrog/orgtehnika_i_rashodniki/3d_printer_8618411661",
+      "title": "3D принтер",
+      "classification": "Уточнить модель",
+      "model_from_title": "Модель не указана",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.437Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 15000,
+          "title": "3D принтер",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "7772581997": {
+      "url": "https://www.avito.ru/bryansk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_p1s_cn_bu_7772581997",
+      "title": "3D принтер Bambu Lab P1S CN б/у",
+      "classification": "Bambu Lab",
+      "model_from_title": "P1S CN",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.437Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 24000,
+          "title": "3D принтер Bambu Lab P1S CN б/у",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "7983357737": {
+      "url": "https://www.avito.ru/severodvinsk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_evropa_7983357737",
+      "title": "3D принтер Bambu lab A1 mini (Европа)",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 mini",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.438Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 19990,
+          "title": "3D принтер Bambu lab A1 mini (Европа)",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8103153992": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/bambulab_pla_matte_na_katushke_avito_5kg_8103153992",
+      "title": "Bambulab Pla Matte на Катушке Авито 5кг",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.438Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 7950,
+          "title": "Bambulab Pla Matte на Катушке Авито 5кг",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8495736874": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_8495736874",
+      "title": "3D принтер bambu lab А1",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.438Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 22000,
+          "title": "3D принтер bambu lab А1",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8673498625": {
+      "url": "https://www.avito.ru/moskovskaya_oblast_oktyabrskiy/orgtehnika_i_rashodniki/3d_printer_bambulab_a1_8673498625",
+      "title": "3D принтер bambulab a1",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.439Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 25000,
+          "title": "3D принтер bambulab a1",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8565865668": {
+      "url": "https://www.avito.ru/kemerovo/orgtehnika_i_rashodniki/bambulab_a1_mini_combo_eu_versiya_8565865668",
+      "title": "Bambulab a1 mini combo eu версия",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 mini Combo",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.439Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 25000,
+          "title": "Bambulab a1 mini combo eu версия",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8591613690": {
+      "url": "https://www.avito.ru/korolev/orgtehnika_i_rashodniki/plastina_bambu_lab_cool_supertack_fap023_8591613690",
+      "title": "Пластина Bambu Lab Cool SuperTack FAP023",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.439Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 2750,
+          "title": "Пластина Bambu Lab Cool SuperTack FAP023",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8551590986": {
+      "url": "https://www.avito.ru/bryansk/orgtehnika_i_rashodniki/bambu_lab_ams_lite_8551590986",
+      "title": "Bambu lab ams lite",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.440Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 18000,
+          "title": "Bambu lab ams lite",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8548131497": {
+      "url": "https://www.avito.ru/tyumen/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_eu_versiya_8548131497",
+      "title": "3D принтер Bambu lab a1 mini eu версия",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 mini",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.440Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 18500,
+          "title": "3D принтер Bambu lab a1 mini eu версия",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8226879716": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/bambu_lab_ams_ht_novaya_8226879716",
+      "title": "Bambu Lab AMS HT Новая",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.440Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 11900,
+          "title": "Bambu Lab AMS HT Новая",
+          "status": "Выдача",
+          "location": "Москва"
+        }
+      ]
+    },
+    "8497947122": {
+      "url": "https://www.avito.ru/novorossiysk/orgtehnika_i_rashodniki/bambu_lab_ams_lite_8497947122",
+      "title": "Bambu lab ams lite",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.440Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 17500,
+          "title": "Bambu lab ams lite",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8705633441": {
+      "url": "https://www.avito.ru/bratsk/orgtehnika_i_rashodniki/3d_printer_bambulab_a1_mini_8705633441",
+      "title": "3D принтер Bambulab a1 mini",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 mini",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.441Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 14000,
+          "title": "3D принтер Bambulab a1 mini",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8528252899": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/bambu_lab_a1_swap_sistema_smeny_stolov_8528252899",
+      "title": "Bambu Lab A1 Swap Система смены столов",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.441Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 4900,
+          "title": "Bambu Lab A1 Swap Система смены столов",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8671746567": {
+      "url": "https://www.avito.ru/sevastopol/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_8671746567",
+      "title": "Bambu Lab A1 Mini eu",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 mini",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.441Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 13890,
+          "title": "Bambu Lab A1 Mini eu",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8598059110": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_8598059110",
+      "title": "3D-принтер Bambu Lab A1",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.442Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 23000,
+          "title": "3D-принтер Bambu Lab A1",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8364189752": {
+      "url": "https://www.avito.ru/taganrog/orgtehnika_i_rashodniki/3d_printer_bambulab_a1_mini_8364189752",
+      "title": "3D принтер Bambulab a1 mini",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 mini",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.442Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 16400,
+          "title": "3D принтер Bambulab a1 mini",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8705242550": {
+      "url": "https://www.avito.ru/korolev/orgtehnika_i_rashodniki/plastina_bambu_lab_engineering_h2dh2s_fap038_8705242550",
+      "title": "Пластина Bambu Lab Engineering H2D/H2S FAP038",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.442Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 4100,
+          "title": "Пластина Bambu Lab Engineering H2D/H2S FAP038",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8337952606": {
+      "url": "https://www.avito.ru/izhevsk/orgtehnika_i_rashodniki/bmcu_370c_hall_dlya_a1a1_mini_x1_p1_8337952606",
+      "title": "Bmcu 370C Hall для a1/a1 mini, x1, p1",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.443Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 6700,
+          "title": "Bmcu 370C Hall для a1/a1 mini, x1, p1",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "7937429046": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/lubricant_grease_smazka_faz030_bambu_lab_7937429046",
+      "title": "Lubricant Grease / Смазка (FAZ030) Bambu Lab",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.443Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 730,
+          "title": "Lubricant Grease / Смазка (FAZ030) Bambu Lab",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8430526090": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/nabor_nastoyaschego_muzhika_na_h2dh2s_bambu_lab_8430526090",
+      "title": "Набор настоящего мужика на H2D,H2S bambu LAB",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.443Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 11300,
+          "title": "Набор настоящего мужика на H2D,H2S bambu LAB",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8703445282": {
+      "url": "https://www.avito.ru/ishim/orgtehnika_i_rashodniki/bambu_lab_ams_lite_8703445282",
+      "title": "Bambu lab ams lite",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.444Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 16500,
+          "title": "Bambu lab ams lite",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8416898150": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/sushilka_ams_ht_bambu_lab_eu_8416898150",
+      "title": "Сушилка AMS HT Bambu Lab EU",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.444Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 14990,
+          "title": "Сушилка AMS HT Bambu Lab EU",
+          "status": "Выдача",
+          "location": "Москва"
+        }
+      ]
+    },
+    "8528947310": {
+      "url": "https://www.avito.ru/malahovka/orgtehnika_i_rashodniki/modul_dlya_rezki_i_risovaniya_-_bambu_lab_a2l_h2_8528947310",
+      "title": "Модуль для резки и рисования - Bambu Lab A2L, H2",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.444Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 9990,
+          "title": "Модуль для резки и рисования - Bambu Lab A2L, H2",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8684941162": {
+      "url": "https://www.avito.ru/moskovskaya_oblast_lesnoy/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_evropa_8684941162",
+      "title": "3D-принтер Bambu Lab A1 (Европа)",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.445Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 20000,
+          "title": "3D-принтер Bambu Lab A1 (Европа)",
+          "status": "Выдача",
+          "location": "Московская обл., г.о. Пушкинский, д. Жуковка, КП Фонтенбло"
+        }
+      ]
+    },
+    "8568912030": {
+      "url": "https://www.avito.ru/ivanovo/orgtehnika_i_rashodniki/bambu_lab_a1_mini_3d_printer_8568912030",
+      "title": "Bambu lab a1 mini 3D принтер",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 mini",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.445Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 19500,
+          "title": "Bambu lab a1 mini 3D принтер",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8639268649": {
+      "url": "https://www.avito.ru/ishim/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_mini_nastolnyy_8639268649",
+      "title": "3D-принтер Bambu Lab A1 mini настольный",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 mini",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.445Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 15000,
+          "title": "3D-принтер Bambu Lab A1 mini настольный",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8575748078": {
+      "url": "https://www.avito.ru/syktyvkar/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_8575748078",
+      "title": "3D принтер Bambu lab a1",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.446Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 23300,
+          "title": "3D принтер Bambu lab a1",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8649780374": {
+      "url": "https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/bambu_lab_ams_lite_novoe_8649780374",
+      "title": "Bambu lab ams lite новое",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.446Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 17500,
+          "title": "Bambu lab ams lite новое",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8202203299": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/plastina_bambu_lab_dual-texture_pei_dlya_x1p1a1_8202203299",
+      "title": "Пластина Bambu Lab Dual-Texture PEI для X1/P1/A1",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.446Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 2400,
+          "title": "Пластина Bambu Lab Dual-Texture PEI для X1/P1/A1",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8550173228": {
+      "url": "https://www.avito.ru/korolev/orgtehnika_i_rashodniki/hotend_bambu_lab_0.4_karbid_volframa_fah040_8550173228",
+      "title": "Хотенд Bambu Lab 0.4 карбид вольфрама FAH040",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.446Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 6990,
+          "title": "Хотенд Bambu Lab 0.4 карбид вольфрама FAH040",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8587642846": {
+      "url": "https://www.avito.ru/sergievsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_mini_8587642846",
+      "title": "3D-принтер Bambu Lab A1 Mini",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 mini",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.447Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 17055,
+          "title": "3D-принтер Bambu Lab A1 Mini",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8497000803": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/bambu_lab_ams_ht_eu_-_podacha_i_sushka_plastika_8497000803",
+      "title": "Bambu Lab AMS HT EU - подача и сушка пластика",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.447Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 14000,
+          "title": "Bambu Lab AMS HT EU - подача и сушка пластика",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8484808669": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/filament_pla_basic-matte_bambu_lab_8484808669",
+      "title": "Филамент PLA Basic-Matte Bambu Lab",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.447Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 1390,
+          "title": "Филамент PLA Basic-Matte Bambu Lab",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8474065905": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/filament_petg_chernyy_matovyy_1.75_mm_1_kg_8474065905",
+      "title": "Филамент Petg чёрный матовый 1.75 мм 1 кг",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.448Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 1275,
+          "title": "Филамент Petg чёрный матовый 1.75 мм 1 кг",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8705261300": {
+      "url": "https://www.avito.ru/kokoshkino/orgtehnika_i_rashodniki/bambu_lab_ams_sa001_8705261300",
+      "title": "Bambu Lab AMS SA001",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.448Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 24900,
+          "title": "Bambu Lab AMS SA001",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8627335526": {
+      "url": "https://www.avito.ru/kaliningrad/orgtehnika_i_rashodniki/3d-printer_minibot_2.0_s_rashodnikami_8627335526",
+      "title": "3D-принтер Minibot 2.0 с расходниками",
+      "classification": "Другая модель",
+      "model_from_title": "Minibot 2.0",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.448Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 5800,
+          "title": "3D-принтер Minibot 2.0 с расходниками",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "7880661406": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/hab_bambu_lab_a1_a1_mini_novyy_7880661406",
+      "title": "Хаб bambu lab a1 / a1 mini (новый)",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.449Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 3515,
+          "title": "Хаб bambu lab a1 / a1 mini (новый)",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8649230514": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/bambu_lab_a1_8649230514",
+      "title": "Bambu lab a1",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.449Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 18500,
+          "title": "Bambu lab a1",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8204953083": {
+      "url": "https://www.avito.ru/sverdlovskaya_oblast_beloyarskiy/orgtehnika_i_rashodniki/3d_prmnter_8204953083",
+      "title": "3Д прмнтер",
+      "classification": "Уточнить модель",
+      "model_from_title": "Модель не указана",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.449Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 10000,
+          "title": "3Д прмнтер",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8046921042": {
+      "url": "https://www.avito.ru/snezhinsk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_evro_versiya_8046921042",
+      "title": "3D принтер bambu lab a1 евро версия",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.449Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 19000,
+          "title": "3D принтер bambu lab a1 евро версия",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8564909045": {
+      "url": "https://www.avito.ru/usole-sibirskoe/orgtehnika_i_rashodniki/bambu_lab_ams_lite_8564909045",
+      "title": "Bambu Lab AMS Lite",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.450Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 16500,
+          "title": "Bambu Lab AMS Lite",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "7393127184": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/hotendy_termogolovki_bambu_lab_h2x1x2p1p2a1_7393127184",
+      "title": "Хотэнды, Термоголовки, Bambu lab H2/X1/X2/P1/P2/A1",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.450Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 7777,
+          "title": "Хотэнды, Термоголовки, Bambu lab H2/X1/X2/P1/P2/A1",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8420998998": {
+      "url": "https://www.avito.ru/ramenskoe/orgtehnika_i_rashodniki/eddy_sensor_datchik_bambulab_x2d_levyy_ili_pravyy_8420998998",
+      "title": "Eddy Sensor датчик bambulab X2D, левый или правый",
+      "classification": "Аксессуары и расходники",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.450Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 4000,
+          "title": "Eddy Sensor датчик bambulab X2D, левый или правый",
+          "status": "Выдача"
+        }
+      ]
+    },
+    "8548010354": {
+      "url": "https://www.avito.ru/saratov/orgtehnika_i_rashodniki/bambu_lab_a1_8548010354",
+      "title": "Bambu Lab A1",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T08:47:21.451Z",
+          "receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed",
+          "rubles": 18000,
+          "title": "Bambu Lab A1",
+          "status": "Выдача",
+          "location": "Саратовская обл., Саратов"
+        }
+      ]
+    }
+  }
+}
