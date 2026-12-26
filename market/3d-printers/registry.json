@@ -1435,6 +1435,76 @@
       ],
       "needs_detail": [],
       "comment": "Регион, категория, путь марки и верхняя цена подтверждены адресом и полями. Пять объявлений о 3D-ручках, швейные принадлежности, PETG и Mini без модели. Принадлежность товаров к BCN3D не установлена. Выборка не подтверждает наличие или отсутствие подходящих принтеров по всей России."
+    },
+    "bc22dd78-470b-4671-bc3c-c33c69e2daab": {
+      "category": "3D-принтеры",
+      "complete": false,
+      "controls": [],
+      "duplicates": 0,
+      "empty": false,
+      "excludedByPrice": 8,
+      "filters": [
+        {
+          "label": "Raise3d",
+          "marker": "params[197063]/multiselect-button-checkbox(22627194)/22627194",
+          "value": true
+        },
+        {
+          "label": "Цена до",
+          "marker": "price-to/input",
+          "value": "25000"
+        }
+      ],
+      "firstPage": 1,
+      "historySkipped": 0,
+      "lastPage": 1,
+      "pages": 1,
+      "pagination": [
+        {
+          "added": 3,
+          "duplicates": 0,
+          "excluded": 8,
+          "old": 0,
+          "page": 1,
+          "rejected": {},
+          "scanned": 11,
+          "skipped": 0,
+          "via": ""
+        }
+      ],
+      "reason": "перелистывание отключено",
+      "requested": 50,
+      "scanned": 11,
+      "skipped": 0,
+      "url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery/raise3d-ASgBAgICA0SoAoQKhMQX3qWaA46HGPSNyhU?f=ASgBAgECA0SoAoQKhMQX3qWaA46HGPSNyhUBRcaaDBV7ImZyb20iOjAsInRvIjoyNTAwMH0",
+      "when": "2026-12-26T12:12:26.077Z",
+      "stage": "listing",
+      "status": "filters_match_no_target_identified",
+      "intended_scope": "Вся Россия, Raise3D до 25 000 ₽, два отдельных печатающих узла",
+      "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+      "ids": [
+        "8198042388",
+        "8103305419",
+        "8256677759"
+      ],
+      "existing_ids": 0,
+      "new_ids": 3,
+      "changed_prices": 0,
+      "price_changes": [],
+      "unchanged_observations": {},
+      "include_as_dual_head": false,
+      "confirmed_dual_head_count": 0,
+      "description_count": 0,
+      "brand_title_count": 0,
+      "not_printers": [
+        "8103305419",
+        "8256677759"
+      ],
+      "title_brand_mismatch": [
+        "8198042388"
+      ],
+      "needs_detail": [],
+      "comment": "Регион, категория, путь Raise3D и верхняя цена подтверждены адресом и полями. В заголовках один Elegoo и две 3D-ручки. Признаков двух печатающих головок нет. Точная модель Elegoo и причина несоответствия марки неизвестны. По первой странице нельзя оценить наличие Raise3D по России."
     }
   },
   "listings": {
@@ -7534,6 +7604,58 @@
           "rubles": 670,
           "title": "Филамент petg терракотовый 1 кг, Авито доставка",
           "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8198042388": {
+      "url": "https://www.avito.ru/chelyabinskaya_oblast_roschino/orgtehnika_i_rashodniki/prodam_3d_printer_elegoo_neptune_4_proh_8198042388",
+      "title": "Продам 3D принтер Elegoo Neptune 4 Proх",
+      "classification": "другая марка по заголовку",
+      "model_from_title": "Elegoo Neptune 4 Proх",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T12:12:25.344Z",
+          "receipt": "bc22dd78-470b-4671-bc3c-c33c69e2daab",
+          "rubles": 25000,
+          "title": "Продам 3D принтер Elegoo Neptune 4 Proх",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8103305419": {
+      "url": "https://www.avito.ru/bugry/orgtehnika_i_rashodniki/3d_ruchka_3dpen-2_8103305419",
+      "title": "3D ручка 3dpen-2",
+      "classification": "3D-ручка",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T12:12:25.344Z",
+          "receipt": "bc22dd78-470b-4671-bc3c-c33c69e2daab",
+          "rubles": 1000,
+          "title": "3D ручка 3dpen-2",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8256677759": {
+      "url": "https://www.avito.ru/sayanogorsk/orgtehnika_i_rashodniki/3d_ruchka_8256677759",
+      "title": "3D ручка",
+      "classification": "3D-ручка",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T12:12:25.345Z",
+          "receipt": "bc22dd78-470b-4671-bc3c-c33c69e2daab",
+          "rubles": 800,
+          "title": "3D ручка",
+          "status": "Выдача",
+          "area": "Республика Хакасия, Саяногорск",
           "dual_head_verified": false
         }
       ]

@@ -2,7 +2,7 @@ WEB_HANDS_V3
 Режим: AVITO_UI
 Категория: 3D-принтеры
 Фильтры:
-params[197063]/multiselect-button-checkbox(22627194)/22627194 = да
+params[197063]/multiselect-button-checkbox(22627196)/22627196 = да
 price-to/input = 25000
 Количество: 50
 Со страницы: 1
