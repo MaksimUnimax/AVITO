@@ -1,10 +1,7 @@
 WEB_HANDS_V3
-Режим: AVITO_UI
 Категория: 3D-принтеры
-Путь категории: /all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw
-Фильтры:
-price-to/input = 25000
+Цена до: 25000
 Минимум: 150
-Со страницы: 7
+Со страницы: 1
 Листать страницы: да
 END_WEB_HANDS
