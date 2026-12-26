@@ -2096,7 +2096,7 @@
     }
   ],
   "next_scan": {
-    "status": "awaiting_resume",
+    "status": "ready_for_live_check",
     "start": 4,
     "target": 150,
     "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
@@ -2104,7 +2104,7 @@
     "price_to": 25000,
     "paginate": true,
     "dedupe_with": "5593d305-c22e-424e-8437-dcaf8035d7ed",
-    "note": "Текущее задание остаётся привязанным к исходной вкладке Авито. Открыть в ней без изменений адрес страницы 4 из прежнего отчёта. Нажать «Продолжить» один раз. Не сбрасывать задание, не заполнять заново. Общее задание для двух отборов.",
+    "note": "Один общий проход для обоих отборов. Штатное заполнение и переходы выполняет Web Hands. Не подставлять ссылки вручную, не запрашивать второе задание, не сбрасывать историю.",
     "issued_on": "2026-12-26",
     "category": "3D-принтеры",
     "command_file": "scan.txt",
@@ -2115,15 +2115,11 @@
     "brands": [],
     "description": null,
     "mode": "AVITO_UI",
-    "issued_for_version": "3.3.3",
+    "issued_for_version": "3.3.4",
     "live_verified": false,
-    "previous_command_ref": "8fb48b487617df3f3a7a44cd1954e8c6317a9852",
-    "verify": "Перед чтением расширение должно подтвердить поле 25 000 ₽, категорию, параметры исходной выдачи и страницу 4. Если они не совпадут, не повторять. При получении отчёта сверить путь /all/, отсутствие марки и запроса, цену, номера страниц и все ID с реестром. Для работы от 20 000 ₽ без Mini. Проверить две отдельные головки по карточкам.",
-    "command_ref": "226af43d207d9c0e436a9bdc6108e33ee6fe2e37",
-    "entry_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw?f=ASgBAgECAkSoAoQKhMQX3qWaAwFFxpoMFXsiZnJvbSI6MCwidG8iOjI1MDAwfQ&p=4",
-    "entry_receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
-    "reference_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw?f=ASgBAgECAkSoAoQKhMQX3qWaAwFFxpoMFXsiZnJvbSI6MCwidG8iOjI1MDAwfQ",
-    "local_check": "На версии 3.3.3 с имитацией страницы и вкладки воспроизведён отказ. После восстановления адреса и поля в той же вкладке сбор начался с 4 без повторной записи и отправки. При ином исходном фильтре или пустой цене продолжение заблокировано. На живом Авито восстановление не проверено."
+    "previous_command_ref": "226af43d207d9c0e436a9bdc6108e33ee6fe2e37",
+    "verify": "До чтения подтвердить раздел, регион, поле и диапазон в адресе. При добавлении страницы сверить номер, цену, отсутствие марки и запроса. В новом отчёте ожидать начало со страницы 4. Сопоставить ID со всем реестром, включая два прежних объявления с этой страницы. Для работы от 20 000 ₽ без Mini. Проверить две отдельные головки по карточкам.",
+    "category_path": "/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw"
   },
   "current_queue": {
     "based_on": "5593d305-c22e-424e-8437-dcaf8035d7ed",
@@ -3032,11 +3028,46 @@
           ],
           "stage": "collect",
           "version": "3.3.3"
+        },
+        "analysis": {
+          "version": "3.3.4",
+          "reviewed_on": "2026-12-26",
+          "confirmed_defect": "В 3.3.3 при вводе одной цены форма считалась применённой по значению в поле даже без подтверждения диапазона в адресе. При переходе менялся только номер страницы. Отдельно воспроизведено запоздалое появление цены в новом документе.",
+          "unknown": "В исходной диагностике нет адреса и предыдущего действия заполнения. Какой из сценариев случился на Авито, установить по ней нельзя.",
+          "withdrawn": "Ручная подстановка ссылки из предыдущего отчёта отозвана. Результат возобновления на сайте не заявлен.",
+          "prior_proposal_ref": "911c382fb2567737074cc9034f056d11c78c2fd9",
+          "tests": {
+            "node_old": {
+              "pass": 345,
+              "total": 403
+            },
+            "node_new": {
+              "pass": 403,
+              "total": 403
+            },
+            "html_new": {
+              "pass": 79,
+              "total": 79
+            },
+            "transitions_old": {
+              "pass": 1,
+              "total": 12
+            },
+            "transitions_new": {
+              "pass": 12,
+              "total": 12
+            }
+          },
+          "sha256": {
+            "WebHands-Avito-3.3.4.zip": "fe016ec1b22b5fc0eeed076d6d30e508b95c6703395b22f9d3298777bc5d9181",
+            "WebHands-3.3.4-tests.zip": "2c218ef457a65532f57d69248182960bdc22a4f8192f0298f4b62378afc6f424"
+          },
+          "live_verified": false
         }
       }
     ],
     "next_scan": {
-      "status": "awaiting_resume",
+      "status": "ready_for_live_check",
       "start": 4,
       "target": 150,
       "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
@@ -3044,7 +3075,7 @@
       "price_to": 25000,
       "paginate": true,
       "dedupe_with": "5593d305-c22e-424e-8437-dcaf8035d7ed",
-      "note": "Текущее задание остаётся привязанным к исходной вкладке Авито. Открыть в ней без изменений адрес страницы 4 из прежнего отчёта. Нажать «Продолжить» один раз. Не сбрасывать задание, не заполнять заново. Общее задание для двух отборов.",
+      "note": "Один общий проход для обоих отборов. Штатное заполнение и переходы выполняет Web Hands. Не подставлять ссылки вручную, не запрашивать второе задание, не сбрасывать историю.",
       "issued_on": "2026-12-26",
       "category": "3D-принтеры",
       "command_file": "scan-dual-head.txt",
@@ -3055,16 +3086,12 @@
       "brands": [],
       "description": null,
       "mode": "AVITO_UI",
-      "issued_for_version": "3.3.3",
+      "issued_for_version": "3.3.4",
       "live_verified": false,
-      "previous_command_ref": "8fb48b487617df3f3a7a44cd1954e8c6317a9852",
-      "verify": "Перед чтением расширение должно подтвердить поле 25 000 ₽, категорию, параметры исходной выдачи и страницу 4. Если они не совпадут, не повторять. При получении отчёта сверить путь /all/, отсутствие марки и запроса, цену, номера страниц и все ID с реестром. Для работы от 20 000 ₽ без Mini. Проверить две отдельные головки по карточкам.",
+      "previous_command_ref": "226af43d207d9c0e436a9bdc6108e33ee6fe2e37",
+      "verify": "До чтения подтвердить раздел, регион, поле и диапазон в адресе. При добавлении страницы сверить номер, цену, отсутствие марки и запроса. В новом отчёте ожидать начало со страницы 4. Сопоставить ID со всем реестром, включая два прежних объявления с этой страницы. Для работы от 20 000 ₽ без Mini. Проверить две отдельные головки по карточкам.",
       "shared_with": "next_scan",
-      "command_ref": "226af43d207d9c0e436a9bdc6108e33ee6fe2e37",
-      "entry_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw?f=ASgBAgECAkSoAoQKhMQX3qWaAwFFxpoMFXsiZnJvbSI6MCwidG8iOjI1MDAwfQ&p=4",
-      "entry_receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
-      "reference_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw?f=ASgBAgECAkSoAoQKhMQX3qWaAwFFxpoMFXsiZnJvbSI6MCwidG8iOjI1MDAwfQ",
-      "local_check": "На версии 3.3.3 с имитацией страницы и вкладки воспроизведён отказ. После восстановления адреса и поля в той же вкладке сбор начался с 4 без повторной записи и отправки. При ином исходном фильтре или пустой цене продолжение заблокировано. На живом Авито восстановление не проверено."
+      "category_path": "/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw"
     },
     "rules": "../WEB_HANDS_SEARCH.md",
     "work_min_price": 20000,

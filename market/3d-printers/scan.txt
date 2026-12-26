@@ -1,5 +1,10 @@
-Продолжение действующего задания Web Hands 3.3.3 с четвёртой страницы. Новую команду не брать.
-В исходной вкладке Авито открыть адрес из отчёта 01e19181-6777-4f0f-b104-814a72332dd9
-https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw?f=ASgBAgECAkSoAoQKhMQX3qWaAwFFxpoMFXsiZnJvbSI6MCwidG8iOjI1MDAwfQ&p=4
-После загрузки нажать «Продолжить» один раз. Не сбрасывать задание и не заполнять фильтры заново.
-Вся Россия, 3D-принтеры, все марки, до 25 000 ₽, до 150 объявлений с перелистыванием.
+WEB_HANDS_V3
+Режим: AVITO_UI
+Категория: 3D-принтеры
+Путь категории: /all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw
+Фильтры:
+price-to/input = 25000
+Количество: 150
+Со страницы: 4
+Листать страницы: да
+END_WEB_HANDS
