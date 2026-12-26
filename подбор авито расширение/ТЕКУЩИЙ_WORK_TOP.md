@@ -1,5 +1,57 @@
 # Текущий WORK TOP
 
+## Актуальный накопительный ТОП-10 WORK — 26.12.2026, 08:09:52 UTC+5
+
+Завершена очередь Web Hands `313f291d-3cdc-4f2a-9a30-4e8f5903194b` (11 из 11 прочитаны, 9 впервые, 2 повторно, 0 новых listing ID). Все 11 полей delivery пусты. Источник: `Вставленный текст(20261226-031025).txt`. Полные предыдущие версии двух повторных detail сохранены в detail_history вместе с исходным receipt; цена и характеристики новых наблюдений — отдельно.
+
+| Показатель | До | После |
+|---|---:|---:|
+| Уникальные ID в полном реестре | 608 | 608 |
+| Уникальные ID в фильтрованных декабрьских выдачах до 15 000 ₽ | 580 | 580 |
+| Уникальные подробные карточки | 98 | 107 |
+| Только collection в фильтрованной выборке | 482 | 473 |
+| Отчёты | 15 | 16 |
+| Подтверждённая прямая Avito Доставка среди detail | 0 | 0 |
+
+Статус: **DECEMBER_SHORTLIST / DIRECT_DELIVERY_UNVERIFIED / ACTIVE_WORK_TOP_EMPTY**. Не считать текущие позиции подтверждённым ACTIVE. Ранжирование: CPU → RAM → SSD/NVMe → платформа/надёжность/апгрейд → GPU с учётом цены. Цена и комплектация взяты из сохранённых detail; доставка, фактическое состояние и стоимость доработок не подтверждены. [Единый реестр](WORK_РЕЕСТР_ОБЪЯВЛЕНИЙ.json).
+
+| Место | Лот / CPU | RAM | SSD / HDD | Цена, ₽ | Ограничения |
+|---:|---|---:|---|---:|---|
+| **1** | **[Brenuc N5C Ryzen 5 7430U](https://www.avito.ru/magnitogorsk/nastolnye_kompyutery/mini-pk_bre_amd_ryzen_5_7430u_8_gb_8685283849)** | **8 DDR4 (2×4)** | **NVMe 128** | **10 000** | **Новый лидер**: 6/12, 15 W, CPU Mark 15 002 (+57,9% к i5-8500). Резерв 5 000 ₽; проверить БП, точную плату, охлаждение, цену перехода на 16 ГБ и SSD, direct. |
+| 2 | [Dell OptiPlex 3060 SFF i5-8500](https://www.avito.ru/moskva/nastolnye_kompyutery/mini_pk_i5-8500_8gb_ssd_256gb_windows_8565076209) | 8 DDR4 | M.2 240–256 | 13 500–14 000 | Прежний лидер CPU/платформы, уточнить цену и стоимость 16 ГБ; заявлена гарантия 6 мес. |
+| 3 | [Core i5-9400](https://www.avito.ru/moskva/nastolnye_kompyutery/moschnyy_sistemnyy_blok_i5-9400_8gb_ssd_240gb_7325967645) | 8 DDR4 | 240 | 14 500 | До лимита 500 ₽; конфликт модели платы MSI/ASUS. |
+| 4 | [Core i3-10100](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/novyy_sistemnyy_blok_i3_10100_ssd_256gb_8gb_ddr4_8376298908) | 8 DDR4 | NVMe 256 | 13 000 | Сильный single-thread, резерв 2 000 ₽. |
+| 5 | [Dell OptiPlex 3060 SFF i5-8400](https://www.avito.ru/moskva/nastolnye_kompyutery/dell_core_i5-8400_8gb_ssd_240gb_win_10_pro_4286068028) | 8 DDR4 | 240 | 13 500–13 900 | Уточнить полную цену и RAM. |
+| 6 | **[i7-6700, ПК 095](https://www.avito.ru/moskva/nastolnye_kompyutery/pk095_i7-6700_16_gb_ssd_250_gb_gtx_650_8645482650)** | **16 DDR3** | **250 + HDD500** | **10 400** | **Прежний лидер по соотношению цены и комплектации.** ASUS H170-PLUS D3, GTX650, БП 500 Вт без точной модели. Старее платформы лидеров, меньше CPU Mark; резерв 4 600 ₽, уточнить SMART и БП. |
+| 7 | [HP 290 G1 MT i7-7700](https://www.avito.ru/moskva/nastolnye_kompyutery/moschnyy_pk_i7-7700_8gb_ssd_windows_8591229913) | 8 DDR4 | 240 | 14 000 | 4/8, описание ошибочно указывает 4/4; заявлены 6 мес. гарантии. Остаток 1 000 ₽ на всё; дороже i7-6700 на 3 600 ₽. |
+| 8 | [Dell OptiPlex 5060 i5-8500T](https://www.avito.ru/yuzhno-sahalinsk/nastolnye_kompyutery/dell_optiplex_5060_8415504948) | 8 | NVMe 256 | 14 000 | Брендовый мини, БП 90 Вт; T-версия слабее полноразмерного i5-8500; невыгоден при равной цене, уточнить 16 ГБ. |
+| **9** | **[Lenovo Legion T530 Ryzen 5 2400G](https://www.avito.ru/mosrentgen/nastolnye_kompyutery/sistemnyy_blok_lenovo_legion_t530_8526046680)** | **8 ГБ** | **128 + HDD 932** | **14 000** | CPU Mark 8705 (+55,5% к i5-6500); 4/8, но SSD128, RAM8, всего 1 000 ₽ резерва. RX570 не повышает WORK-приоритет. Уточнить БП/плату и доставку. |
+| 10 | **[Dell OptiPlex 5040 i5-6500](https://www.avito.ru/schelkovo/nastolnye_kompyutery/sistemnyy_blok_dell_optiplex_5040_8649769641)** | **16 ГБ** | **SSD 500** | **10 000** |  тот же CPU и RAM, что Lenovo M910s, SSD 500 вместо 256 ГБ, цена ниже на 500 ₽; доставка не подтверждена. |
+
+**Изменения ТОП-10:** Ryzen 5 7430U вошёл на №1; прежние места 1–7 сдвинулись на 2–8. Ryzen 5 2400G вошёл на №9 по приоритету CPU; прежний Dell i5-6500/16/500 за 10 000 занял №10. Lenovo M910s i5-6500 и HP 280 G2 MT i5-6600K (подтверждённая новая цена 8 200 ₽) выпали из десятки, но сохранены в реестре. У 2400G меньший RAM/SSD и более высокая цена, поэтому поставлен ниже основных лидеров; это обоснованное предпочтение CPU, а не строгая победа по всем характеристикам.
+
+**Сравнение №1 с постоянным эталоном:** Ryzen 5 7430U 6/12 — CPU Mark 15 002 / Single Thread 2 882 против i7-8700 12 731 / 2 624, +17,8% / +9,8%; против прежнего №1 i5-8500 9 500 / 2 428, +57,9% / +18,7%. Цена 10 000 против эталонных 13 499 ₽; RAM и SSD меньше (8/128 против 16/480+HDD500), адаптер питания и стоимость увеличения памяти/накопителя неизвестны. CPU нового лидера сильнее эталона по среднему PassMark, однако **эталон целиком не заменён**; нет подтверждения прямой доставки и полной равной комплектации. Для Ryzen 5 2400G CPU Mark 8 705, single 2 139 против i5-6500 5 597 / 2 087. Значения — усреднённые тесты моделей от 25.12.2026, не измерения конкретных ПК. Источники: [AMD 7430U](https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7430u.html), [PassMark 7430U](https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+5+7430U&id=5991), [i7-8700 / i5-8500](https://www.cpubenchmark.net/compare/Intel-Core-i7-8700-vs-Intel-Core-i5-8500/3099vs3223), [2400G / i5-6500](https://www.cpubenchmark.net/compare/3183vs2599/AMD-Ryzen-5-2400G-vs-Intel-i5-6500).
+
+### Учёт 11 подробных карточек (внутренняя история, не отдельный рейтинг)
+
+| ID | Цена, ₽ | Вердикт | Основание |
+|---|---:|---|---|
+| [8685283849](https://www.avito.ru/magnitogorsk/nastolnye_kompyutery/mini-pk_bre_amd_ryzen_5_7430u_8_gb_8685283849) | 10 000 | SHORTLIST | ТОП-10 №1: Brenuc N5C, Ryzen 5 7430U (Zen 3, 6/12, 15 W, встроенная Radeon), 8 DDR4 (2×4), NVMe128, Win11 Pro по описанию, 10 000 ₽. CPU Mark 15 002 / single 2 882 против i5-8500 9 500/2 428 (+57,9%/+18,7%) и эталона i7-8700 12 731/2 624 (+17,8%/+9,8%). Это средние по моделям, реальная мощность мини-ПК зависит от TDP/охлаждения. Цена ниже эталона на 3 499; резерв 5 000 ₽ на 16 GB и SSD/доставку, цены апгрейда неизвестны. В паспорте плата DataExpert EXP4044, продавец пишет что выбрал из доступных; реальная плата, адаптер питания, состояние накопителя, возможность/стоимость апгрейда и direct-доставка не подтверждены. Эталон не заменён из-за RAM/SSD и доставки. Источники: https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+5+7430U&id=5991 ; https://www.cpubenchmark.net/compare/Intel-Core-i7-8700-vs-Intel-Core-i5-8500/3099vs3223 ; https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7430u.html |
+| [8529632623](https://www.avito.ru/novosibirsk/nastolnye_kompyutery/igrovoy_komplektryzen_5_5600g_mat_bp_korpus_8529632623) | 11 000 | WATCH_PRIORITY | Повторный detail: поле 11 000 ₽ (ранее 14 000), описание по-прежнему 12 000 ₽; RAM и SSD отсутствуют, HP 8906 SМVB + CPU 5600G + БП 400 W Gold + корпус, паспорт HP IPISB-CH конфликтует. Резерв 4 000 при 11 000 или 3 000 при 12 000; полная цена и готовность не подтверждены. CPU 5600G мощнее эталона, но не готовая конфигурация. |
+| [8526046680](https://www.avito.ru/mosrentgen/nastolnye_kompyutery/sistemnyy_blok_lenovo_legion_t530_8526046680) | 14 000 | SHORTLIST | ТОП-10 №9: Lenovo Legion T530 / Ryzen 5 2400G 4/8 / RAM 8 GB / SSD Toshiba 128 + HDD WD 932 GB по описанию / RX570, 14 000 ₽. CPU Mark 8705 против i5-6500 5597 (+55,5%), single 2139 против 2087 (+2,5%) — преимущество по приоритету CPU; ниже i5-8500T по совокупности однопоточной производительности, SSD и OEM-компактности. RAM 8, мал SSD, резерв 1 000, уточнить цену увеличения памяти, точную плату и БП, доставку. Эталон не превосходит. Источник: https://www.cpubenchmark.net/compare/3183vs2599/AMD-Ryzen-5-2400G-vs-Intel-i5-6500 |
+| [8618435137](https://www.avito.ru/domodedovo/nastolnye_kompyutery/nettop_mini-pk_lenovo_thinkcentre_m720q_8618435137) | 12 000 | REJECT | Lenovo M720q Tiny / i3-8100T / 8 DDR4 / NVMe256 (SMART93% по описанию), 12 000 ₽. Без адаптера питания и Wi-Fi антенны; не готовый ПК, CPU слабее рейтинга. Самовывоз/ТК; direct не подтверждён. |
+| [8607723396](https://www.avito.ru/nizhniy_novgorod/nastolnye_kompyutery/sovremennye_kompyutery_i3-10100_dlya_ofisa_i_doma_8607723396) | 13 000 | SHORTLIST_SECONDARY | i3-10100 или i3-10100F + GT210/HD5450, 8 DDR4, SSD128, БП350 W, 13 000 ₽, разные платы H410/H510, гарантия 12 мес. SSD240 +1 500, RAM16 +4 000, i5-10400 +3 000: выход за лимит для 16/240 или i5. Прежний i3-10100 по той же цене имеет NVMe256. |
+| [7712596152](https://www.avito.ru/rubtsovsk/nastolnye_kompyutery/moschnyy_sistemnyy_blok_core_i5_16_gb_ssd_gt730_7712596152) | 12 500 | REJECT | i5-3570 / 16 GB / SSD128+HDD500 / B75 / GT730 / БП450 W, 12 500 ₽. Старая платформа, слабее CPU и невыгодная цена в сравнении с рейтингом. |
+| [8497312034](https://www.avito.ru/kaluga/nastolnye_kompyutery/sistemnyy_blok_intel_xeon_e5_s_videokartoy_8497312034) | 11 200 | SHORTLIST_SECONDARY | Xeon E5-2640 6/12 / X79 / Samsung DDR3 16 GB / SSD Runeng120 / ZOTAC GT520 / Ginzzu600 W, 11 200 ₽. Старая серверная платформа, мал SSD, низкая производительность на ядро; не вытесняет OEM-TOP. |
+| [8591006610](https://www.avito.ru/tyumen/nastolnye_kompyutery/igrovoy_pk_i5novyy_ssd_8591006610) | 11 900 | REJECT | i5-3475S / 8 GB / SSD120+HDD500 / ASUS B75 / P106-100, 11 900 ₽. Слабый старый CPU и лишний риск с майнинговым GPU. |
+| [8538026047](https://www.avito.ru/rostov-na-donu/nastolnye_kompyutery/kompyuter._sistemnyy_blok_ryzen_3_ddr_4_ssd_wi-fi_8538026047) | 11 798 | SHORTLIST_SECONDARY | Ryzen 3 1200 / 8 DDR4 / накопитель P3-256 (238 ГиБ доступно), ASRock A320M-HDV R4.0, GT710, 11 798 ₽. Апгрейд AM4 возможен только при проверке совместимости BIOS, текущий CPU слабее рейтинга, один модуль RAM, невыгодно. |
+| [8495929060](https://www.avito.ru/omsk/nastolnye_kompyutery/igrovoy_sistemnik_i5rx58012gbssdhdd_8495929060) | 14 000 | REJECT | i5-4590 / 12 GB DDR3 по описанию (16 в паспорте) / SSD120+HDD500 / RX580 2048SP (паспорт RX570), DEXP500, 14 000 ₽. Нет боковой крышки; конфликты RAM и GPU, слабый CPU за цену; доставка по согласованию. |
+| [8587785334](https://www.avito.ru/moskva/nastolnye_kompyutery/ofisnyy_kompyuter_hp_280_g2_mt_business_i5-6600k_8587785334) | 8 200 | SHORTLIST_SECONDARY | Повторный detail подтвердил 8 200 ₽ (−799); HP 280 G2 MT i5-6600K, RAM 8 DDR4, SSD SATA480 + HDD1 TB, H110, паспорт платы HP 851033-001 против HP 849953-002 в описании. Хороший бюджетный вариант, но уступает двум вошедшим Ryzen по совокупности и приоритету CPU; больше не в ТОП-10, остаётся в реестре. Уточнить состояние дисков и direct. |
+
+Все прежние записи сохранены ниже. В чате выводится только актуальный накопительный ТОП-10 и краткие изменения.
+
+---
+
 ## Актуальный накопительный ТОП-10 WORK — 26.12.2026, 08:04:10 UTC+5
 
 Принята выдача Web Hands `4645f667-5666-4910-b216-d95f99c869e4` (3 страницы, 157 просмотрено, 115 уникальных карточек в отчёте, 32 пропущены локальной историей, 8 исключены по цене и 2 внутренних дубля; сумма 157). По самостоятельной сверке с полным накопительным реестром 82 из 115 ID ранее зарегистрированы, 33 новых (25 в строгом диапазоне 8–15 тыс. ₽, 8 ниже). Новых detail в этом отчёте нет. Причина расхождения локальной истории и реестра по этому отчёту не установлена.
