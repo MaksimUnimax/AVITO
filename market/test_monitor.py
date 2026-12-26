@@ -1,5 +1,5 @@
 import unittest
-from monitor import evaluate, command
+from monitor import evaluate, command, report
 
 DAY = '2026-12-26'
 
@@ -89,3 +89,30 @@ class TestMarket(unittest.TestCase):
         self.s['offers'][0]['price'] = 3200
         with self.assertRaises(ValueError):
             self.run_day()
+
+    def test_work_is_separate_from_price_and_delivery(self):
+        self.s.update(work=[dict(id=k, name='ПК '+k, receipt=k, ram=16, disk='SSD 256',
+                            comment='Проверить БП') for k in ('103','102','101')],
+                      work_min_price=8000, category='Системные блоки', announced=[])
+        for entry in self.s['offers']:
+            entry.update(name=entry['id'],ram=8,disk='SSD 128')
+        result = self.run_day()
+        self.assertEqual([x['id'] for x in result['work']], ['103','102','101'])
+        self.assertEqual(result['history'][0]['id'], '101')
+        self.assertEqual([x['id'] for x in result['buy']], ['101'])
+        output = report(self.s, {'listings':self.r}, result, DAY)
+        self.assertIn('ТОП-10 рынка по цене', output)
+        self.assertIn('ТОП-10 для работы', output)
+        self.assertIn('[ПК 103](https://www.avito.ru/test/unit_103)', output)
+        self.assertIn('Проверить БП', output)
+
+    def test_work_excludes_unavailable_changed_and_duplicate_lots(self):
+        self.s['work'] = [dict(id=k, receipt=k) for k in ('103','103','101','102','104')]
+        self.s['work_min_price'] = 8500
+        self.r['102']['observations'].append(dict(stage='detail', timestamp=DAY+'T11:10:00Z',
+            receipt='gone', rubles=None, status='Недоступно'))
+        self.r['104']['observations'].append(dict(stage='filtered', timestamp=DAY+'T11:20:00Z',
+            receipt='other', rubles=12500, status='Выдача'))
+        result = self.run_day()
+        self.assertEqual([x['id'] for x in result['work']], ['103'])
+        self.assertEqual(len(result['history']), 4)

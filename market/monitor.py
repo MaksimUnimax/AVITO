@@ -99,7 +99,19 @@ def evaluate(s, registry, day):
         return (0 if net is not None and net > 0 else 1 if net is None else 2,
                 -(net or row['gap'] or 0), row['price'], row['id'])
     pending = [i for i in dict.fromkeys(s['ids']) if i not in done]
+    # Порядок задаётся после сравнения конфигураций. Цены берём из проверенных карточек.
+    work = {}
+    for pc in s.get('work', []):
+        key = pc['id']
+        obs = latest.get(key)
+        if (not obs or obs['receipt'] != pc['receipt'] or obs.get('status') != 'Прочитано'
+                or not within(obs.get('rubles')) or obs['rubles'] < s['work_min_price']
+                or any(x.get('rubles') != obs['rubles'] for x in observations[key]
+                       if local(x['timestamp']) > local(obs['timestamp']))):
+            continue
+        work.setdefault(key, dict(pc, price=obs['rubles'], at=obs['timestamp']))
     return dict(history=sorted(lows.values(), key=lambda o: (o['price'], o['id']))[:s['limit']],
+                work=list(work.values())[:s['limit']],
                 buy=sorted(buy, key=rank)[:s['limit']], pending=pending,
                 prompt=bool(pending and s.get('last_prompt') != day))
 
@@ -126,7 +138,7 @@ def report(s, data, result, day):
              f"Проверено за день по очереди **{n-remain} из {n}**. Последний полный обход — {end}.",
              '', ('[Проверить оставшиеся карточки](check.txt) · ' if remain else '') +
              '[Новые предложения](scan.txt) · [Правила расчёта](../README.md) · [Журнал](state.json)',
-             '', f"## ТОП-{s['limit']} доступных к покупке", '']
+             '', '## Покупка с доставкой', '']
     if result['buy']:
         lines += ['| № | Системник | Цена | Продавцов для сравнения | Медиана | Разница после затрат |',
                   '|---:|---|---:|---:|---:|---:|']
@@ -160,6 +172,21 @@ def report(s, data, result, day):
                 ZoneInfo(s['timezone'])).date() if item.get('at') else item.get('price_recorded_on') or 'н/д')
         lines.append(f"| {i} | {model(item)} | {rub(item['price'])} | {when} | "
                      f"{item.get('comment','Архив')} |")
+    if 'work' in s:
+        lines += ['', f"## ТОП-{s['limit']} для работы", '',
+                  'Сначала оцениваем процессор, затем память, накопители и платформу с учётом цены. '
+                  'Позиция в списке не подтверждает возможность покупки с доставкой.', '']
+        if s.get('work_notes'):
+            lines += [s['work_notes'], '']
+        if result['work']:
+            lines += ['| № | Системник | Цена в карточке | Дата | Что проверить |',
+                      '|---:|---|---:|---|---|']
+            for i, pc in enumerate(result['work'], 1):
+                when = datetime.fromisoformat(pc['at'].replace('Z','+00:00')).astimezone(
+                    ZoneInfo(s['timezone'])).date()
+                lines.append(f"| {i} | {model(pc)} | {rub(pc['price'])} | {when} | {pc['comment']} |")
+        else:
+            lines.append('Подходящих проверенных конфигураций пока нет.')
     if s['archive']:
         lines += ['', '### Снятые ориентиры', '']
         for a in s['archive']:
