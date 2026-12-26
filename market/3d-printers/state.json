@@ -2093,10 +2093,40 @@
       "receipt": null,
       "items_saved": 0,
       "diagnostic_ref": "dual_head.attempts[9].diagnostic"
+    },
+    {
+      "status": "failed_during_apply",
+      "start": 1,
+      "target": 150,
+      "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+      "brand_filter": null,
+      "price_to": 25000,
+      "paginate": true,
+      "dedupe_with": "5593d305-c22e-424e-8437-dcaf8035d7ed",
+      "note": "Страница 1. Цена в поле совпала. За 51 проверку применения расширение не направило ни одного запроса на нажатие. Не получено подтверждение диапазона в адресе. Сбор не начался. Состояние реальной кнопки и факт автоматического применения неизвестны.",
+      "issued_on": "2026-12-26",
+      "category": "3D-принтеры",
+      "command_file": "scan.txt",
+      "region": "Вся Россия",
+      "condition": "любое",
+      "price_from": null,
+      "query": null,
+      "brands": [],
+      "description": null,
+      "mode": "AVITO_UI",
+      "issued_for_version": "3.3.4",
+      "live_verified": false,
+      "previous_command_ref": "259c3fbb093bdf2f27fd48022c600695ed782558",
+      "verify": "До чтения подтвердить раздел, регион, поле и диапазон в адресе. При добавлении страницы сверить номер, цену, отсутствие марки и запроса. В новом отчёте ожидать начало со страницы 1. Сопоставить ID со всем реестром, включая ранее собранные страницы 1–4. Для работы от 20 000 ₽ без Mini. Проверить две отдельные головки по карточкам.",
+      "category_path": "/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+      "command_ref": "b289171288d143d083962b67562530d73a11cf9a",
+      "receipt": null,
+      "items_saved": 0,
+      "diagnostic_ref": "dual_head.attempts[10].diagnostic"
     }
   ],
   "next_scan": {
-    "status": "ready_for_live_check",
+    "status": "awaiting_live_verification",
     "start": 1,
     "target": 150,
     "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
@@ -2104,7 +2134,7 @@
     "price_to": 25000,
     "paginate": true,
     "dedupe_with": "5593d305-c22e-424e-8437-dcaf8035d7ed",
-    "note": "По просьбе пользователя начинаем заново с первой страницы по всем маркам. Один общий проход для обоих отборов. Штатное заполнение и переходы выполняет Web Hands. Не подставлять ссылки вручную, не запрашивать второе задание, не сбрасывать историю.",
+    "note": "Повтор на 3.3.4 отозван. Задание оставлено для проверки исправленного расширения. Сбор с первой страницы по всем маркам до 25 000 ₽ с сохранением истории.",
     "issued_on": "2026-12-26",
     "category": "3D-принтеры",
     "command_file": "scan.txt",
@@ -2115,10 +2145,10 @@
     "brands": [],
     "description": null,
     "mode": "AVITO_UI",
-    "issued_for_version": "3.3.4",
+    "issued_for_version": "3.3.5",
     "live_verified": false,
-    "previous_command_ref": "259c3fbb093bdf2f27fd48022c600695ed782558",
-    "verify": "До чтения подтвердить раздел, регион, поле и диапазон в адресе. При добавлении страницы сверить номер, цену, отсутствие марки и запроса. В новом отчёте ожидать начало со страницы 1. Сопоставить ID со всем реестром, включая ранее собранные страницы 1–4. Для работы от 20 000 ₽ без Mini. Проверить две отдельные головки по карточкам.",
+    "previous_command_ref": "b289171288d143d083962b67562530d73a11cf9a",
+    "verify": "Проверить поля и применение. После нажатия отличать отсутствие подтверждения от ненайденной кнопки. Проверить priceProof на каждой странице. При сокращённом адресе требуется совместное подтверждение по полю, активной цене и ссылке пагинации. Сохранить путь, регион, отсутствие марки и запроса. Начать со страницы 1, сравнить ID со всем реестром. Для работы от 20 000 ₽ без Mini. Проверять наличие двух отдельных головок по карточкам.",
     "category_path": "/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw"
   },
   "current_queue": {
@@ -3064,10 +3094,153 @@
           },
           "live_verified": false
         }
+      },
+      {
+        "status": "failed_during_apply",
+        "start": 1,
+        "target": 150,
+        "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+        "brand_filter": null,
+        "price_to": 25000,
+        "paginate": true,
+        "dedupe_with": "5593d305-c22e-424e-8437-dcaf8035d7ed",
+        "note": "Страница 1. Цена в поле совпала. За 51 проверку применения расширение не направило ни одного запроса на нажатие. Не получено подтверждение диапазона в адресе. Сбор не начался. Состояние реальной кнопки и факт автоматического применения неизвестны.",
+        "issued_on": "2026-12-26",
+        "category": "3D-принтеры",
+        "command_file": "scan-dual-head.txt",
+        "region": "Вся Россия",
+        "condition": "любое",
+        "price_from": null,
+        "query": null,
+        "brands": [],
+        "description": null,
+        "mode": "AVITO_UI",
+        "issued_for_version": "3.3.4",
+        "live_verified": false,
+        "previous_command_ref": "259c3fbb093bdf2f27fd48022c600695ed782558",
+        "verify": "До чтения подтвердить раздел, регион, поле и диапазон в адресе. При добавлении страницы сверить номер, цену, отсутствие марки и запроса. В новом отчёте ожидать начало со страницы 1. Сопоставить ID со всем реестром, включая ранее собранные страницы 1–4. Для работы от 20 000 ₽ без Mini. Проверить две отдельные головки по карточкам.",
+        "shared_with": "next_scan",
+        "category_path": "/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+        "command_ref": "b289171288d143d083962b67562530d73a11cf9a",
+        "receipt": null,
+        "items_saved": 0,
+        "diagnostic": {
+          "category": "3D-принтеры",
+          "fields": [
+            {
+              "action": "fill",
+              "at": 1798290910260,
+              "before": "",
+              "expected": "25000",
+              "immediate": "25000",
+              "kind": "text",
+              "marker": "price-to/input",
+              "name": "Цена до",
+              "observed": [
+                {
+                  "actual": "25000",
+                  "ms": 294,
+                  "ok": true,
+                  "phase": "заполнение"
+                }
+              ],
+              "target": "data-marker='price-to/input'",
+              "trace": {
+                "accepted": true,
+                "afterCommit": "25000",
+                "afterInput": "25000",
+                "before": "",
+                "events": [
+                  {
+                    "event": "blur",
+                    "inputType": "",
+                    "trusted": true,
+                    "value": "25000"
+                  }
+                ],
+                "focused": "",
+                "method": "insertText",
+                "replaced": false
+              }
+            }
+          ],
+          "message": "В адресе выдачи не найдено ограничение цены.",
+          "priceCheck": {
+            "address": "MISSING",
+            "field": "MATCH",
+            "page": 1,
+            "phase": "apply"
+          },
+          "readiness": {
+            "attempts": 51,
+            "code": "READY",
+            "documentState": "",
+            "elapsedMs": 12011,
+            "operation": "applyButton",
+            "submissions": 0,
+            "submitAttempts": 0,
+            "tabState": "complete",
+            "writeAttempts": 1,
+            "writes": 1
+          },
+          "reason": "PRICE_URL",
+          "requestedMarkers": [
+            "price-to/input"
+          ],
+          "samples": [
+            {
+              "at": 1798290910554,
+              "ok": [
+                true
+              ],
+              "phase": "заполнение",
+              "values": [
+                "25000"
+              ]
+            }
+          ],
+          "stage": "fill",
+          "version": "3.3.4"
+        },
+        "analysis": {
+          "version": "3.3.5",
+          "reviewed_on": "2026-12-26",
+          "confirmed_defect": "В 3.3.4 пустой результат поиска кнопки считался READY. При отсутствии цены в адресе показывалась только ошибка PRICE_URL. На макете тот же результат дали отсутствие кнопки и штатная кнопка с короткой подписью и счётчиком без метки.",
+          "unknown": "Фрагмента живой формы с кнопкой в диагностике нет. Её подпись, наличие и действия сайта при вводе не установлены.",
+          "change": "Уточнена связь с формой цены и обработка коротких подписей. Введена раздельная диагностика найденной кнопки и применения. Для сокращённого адреса с проверенным путём и одной верхней ценой обязательны три совпадения. На каждой странице сверяются поле, отдельная отметка применённой цены и подтверждение в навигации. Противоречие адреса блокирует этот способ. Дополнительно проверяются владелец формы, скрытые дубли цены, тип кнопки, вложенные фильтры и активные флажки без data-marker.",
+          "tests": {
+            "node_old": {
+              "pass": 460,
+              "total": 512
+            },
+            "node_new": {
+              "pass": 512,
+              "total": 512
+            },
+            "html_new": {
+              "pass": 79,
+              "total": 79
+            },
+            "transitions_old": {
+              "pass": 19,
+              "total": 29
+            },
+            "transitions_new": {
+              "pass": 29,
+              "total": 29
+            }
+          },
+          "sha256": {
+            "WebHands-Avito-3.3.5.zip": "e15009243b72363cdec4c0985b16278938739fce8c606b5a2a8c3a6f5fff4174",
+            "WebHands-3.3.5-tests.zip": "6bfb278eef40276f4b57a9bd6ad20557b936a9f82d4225f0605bf77b43d4cf06"
+          },
+          "review": "Два независимых локальных допуска одной пары архивов после трёх отклонённых промежуточных пар. Каждый проверил 182 целевых теста и собственные сценарии. Работа на Авито не подтверждена.",
+          "live_verified": false
+        }
       }
     ],
     "next_scan": {
-      "status": "ready_for_live_check",
+      "status": "awaiting_live_verification",
       "start": 1,
       "target": 150,
       "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
@@ -3075,7 +3248,7 @@
       "price_to": 25000,
       "paginate": true,
       "dedupe_with": "5593d305-c22e-424e-8437-dcaf8035d7ed",
-      "note": "По просьбе пользователя начинаем заново с первой страницы по всем маркам. Один общий проход для обоих отборов. Штатное заполнение и переходы выполняет Web Hands. Не подставлять ссылки вручную, не запрашивать второе задание, не сбрасывать историю.",
+      "note": "Повтор на 3.3.4 отозван. Задание оставлено для проверки исправленного расширения. Сбор с первой страницы по всем маркам до 25 000 ₽ с сохранением истории.",
       "issued_on": "2026-12-26",
       "category": "3D-принтеры",
       "command_file": "scan-dual-head.txt",
@@ -3086,10 +3259,10 @@
       "brands": [],
       "description": null,
       "mode": "AVITO_UI",
-      "issued_for_version": "3.3.4",
+      "issued_for_version": "3.3.5",
       "live_verified": false,
-      "previous_command_ref": "259c3fbb093bdf2f27fd48022c600695ed782558",
-      "verify": "До чтения подтвердить раздел, регион, поле и диапазон в адресе. При добавлении страницы сверить номер, цену, отсутствие марки и запроса. В новом отчёте ожидать начало со страницы 1. Сопоставить ID со всем реестром, включая ранее собранные страницы 1–4. Для работы от 20 000 ₽ без Mini. Проверить две отдельные головки по карточкам.",
+      "previous_command_ref": "b289171288d143d083962b67562530d73a11cf9a",
+      "verify": "Проверить поля и применение. После нажатия отличать отсутствие подтверждения от ненайденной кнопки. Проверить priceProof на каждой странице. При сокращённом адресе требуется совместное подтверждение по полю, активной цене и ссылке пагинации. Сохранить путь, регион, отсутствие марки и запроса. Начать со страницы 1, сравнить ID со всем реестром. Для работы от 20 000 ₽ без Mini. Проверять наличие двух отдельных головок по карточкам.",
       "shared_with": "next_scan",
       "category_path": "/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw"
     },
