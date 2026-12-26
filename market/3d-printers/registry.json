@@ -572,6 +572,114 @@
       ],
       "closed_or_removed": 0,
       "market_eligible": 23
+    },
+    "c6c119d5-daee-4710-ae35-cba3e09bd3dd": {
+      "when": "2026-12-26T10:30:46.311Z",
+      "requested": 150,
+      "complete": false,
+      "scanned": 57,
+      "firstPage": 1,
+      "lastPage": 1,
+      "pages": 1,
+      "filters": [
+        {
+          "label": "Цена от",
+          "marker": "price-from/input",
+          "value": "20000"
+        },
+        {
+          "label": "Цена до",
+          "marker": "price-to/input",
+          "value": "50000"
+        },
+        {
+          "label": "Что-то важное для вас",
+          "marker": "params[149569]/input",
+          "value": "IDEX"
+        }
+      ],
+      "excludedByPrice": 29,
+      "duplicates": 0,
+      "skipped": 0,
+      "pagination": [
+        {
+          "added": 28,
+          "duplicates": 0,
+          "excluded": 29,
+          "old": 0,
+          "page": 1,
+          "rejected": {},
+          "scanned": 57,
+          "skipped": 0,
+          "via": "number-link"
+        }
+      ],
+      "reason": "остановлено пользователем",
+      "category": "",
+      "stage": "listing",
+      "status": "scope_mismatch",
+      "intended_scope": "Две отдельные головки, вся Россия, 20 000–50 000 ₽",
+      "actual_path_fragment": "3d_printery/bambu_lab-",
+      "actual_query_brand": "Bambu Lab",
+      "actual_region_scope": "city",
+      "ids": [
+        "8041645181",
+        "8143612894",
+        "8394357546",
+        "7772581997",
+        "8537312371",
+        "8356466684",
+        "7951169147",
+        "8598059110",
+        "8302220286",
+        "8167107970",
+        "8495736874",
+        "8214192980",
+        "8526703720",
+        "8497838969",
+        "8551380257",
+        "8586029353",
+        "8304137142",
+        "8461571245",
+        "7816804690",
+        "8240853774",
+        "8416619444",
+        "8015675199",
+        "8673498625",
+        "8178842598",
+        "8416257974",
+        "8569693489",
+        "8575748078",
+        "8409889900"
+      ],
+      "existing_ids": 5,
+      "new_ids": 23,
+      "changed_prices": 0,
+      "include_as_all_brands": false,
+      "include_as_dual_head": false,
+      "confirmed_dual_head_count": 0,
+      "listing_title_counts": {
+        "A1": 19,
+        "P1S": 6,
+        "A1 MINI": 1,
+        "A2L": 2
+      },
+      "diagnostic": {
+        "version": "3.3.1",
+        "stage": "collect",
+        "expectedPage": 2,
+        "reason": "FIELD",
+        "operation": "snapshot",
+        "code": "FIELDS_CHANGED",
+        "attempts": 19,
+        "elapsedMs": 4969,
+        "read_empty": [
+          "price-from/input",
+          "price-to/input",
+          "params[149569]/input"
+        ],
+        "added_from_page_2": 0
+      }
     }
   },
   "listings": {
@@ -816,6 +924,15 @@
           "rubles": 24000,
           "title": "3D принтер Bambu Lab P1S CN б/у",
           "status": "Выдача"
+        },
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.862Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 24000,
+          "title": "3D принтер Bambu Lab P1S CN б/у",
+          "status": "Выдача",
+          "scope_mismatch": true
         }
       ]
     },
@@ -905,6 +1022,15 @@
           "rubles": 22000,
           "title": "3D принтер bambu lab А1",
           "status": "Выдача"
+        },
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.866Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 22000,
+          "title": "3D принтер bambu lab А1",
+          "status": "Выдача",
+          "scope_mismatch": true
         }
       ]
     },
@@ -936,6 +1062,15 @@
           "summary": "Указано только новое состояние. Документы и комплект не описаны.",
           "direct_delivery": null,
           "excluded_reason": "Недостаточно данных"
+        },
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.873Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 25000,
+          "title": "3D принтер bambulab a1",
+          "status": "Выдача",
+          "scope_mismatch": true
         }
       ]
     },
@@ -1224,6 +1359,15 @@
           "rubles": 23000,
           "title": "3D-принтер Bambu Lab A1",
           "status": "Выдача"
+        },
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.865Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 23000,
+          "title": "3D-принтер Bambu Lab A1",
+          "status": "Выдача",
+          "scope_mismatch": true
         }
       ]
     },
@@ -1534,6 +1678,15 @@
           "rubles": 23300,
           "title": "3D принтер Bambu lab a1",
           "status": "Выдача"
+        },
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.874Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 23300,
+          "title": "3D принтер Bambu lab a1",
+          "status": "Выдача",
+          "scope_mismatch": true
         }
       ]
     },
@@ -4423,6 +4576,397 @@
           "rubles": 18000,
           "title": "Фотополимерный 3D принтер Elegoo Saturn 3 Ultra",
           "status": "Выдача"
+        }
+      ]
+    },
+    "8041645181": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_eu_versiya_8041645181",
+      "title": "3D принтер Bambu lab a1 EU версия",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.861Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 25950,
+          "title": "3D принтер Bambu lab a1 EU версия",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8143612894": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_refurbished_8143612894",
+      "title": "3D-принтер Bambu Lab A1 (EU) Refurbished",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.862Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 25999,
+          "title": "3D-принтер Bambu Lab A1 (EU) Refurbished",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8394357546": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_eu_8394357546",
+      "title": "3D принтер Bambu Lab А1 EU",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.862Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 25800,
+          "title": "3D принтер Bambu Lab А1 EU",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8537312371": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1._eu_versiya_8537312371",
+      "title": "3D принтер bambu lab a1. EU версия",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.863Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 26190,
+          "title": "3D принтер bambu lab a1. EU версия",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8356466684": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_combo_eu_8356466684",
+      "title": "3D принтер Bambu Lab А1 Combo EU",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 Combo EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.863Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 39600,
+          "title": "3D принтер Bambu Lab А1 Combo EU",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "7951169147": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_7951169147",
+      "title": "3D-принтер Bambu Lab A1 (EU)",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.864Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 29990,
+          "title": "3D-принтер Bambu Lab A1 (EU)",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8302220286": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_combo_eu_8302220286",
+      "title": "3D принтер Bambu Lab А1 Mini Combo EU",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 mini Combo EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.865Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 31000,
+          "title": "3D принтер Bambu Lab А1 Mini Combo EU",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8167107970": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_eu_8167107970",
+      "title": "3D принтер Bambu lab A1 (EU)",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.866Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 25999,
+          "title": "3D принтер Bambu lab A1 (EU)",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8214192980": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8214192980",
+      "title": "3D-принтер Bambu Lab A1 (EU)",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.866Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 25800,
+          "title": "3D-принтер Bambu Lab A1 (EU)",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8526703720": {
+      "url": "https://www.avito.ru/krasnoyarskiy_kray_sosnovoborsk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_p1s_8526703720",
+      "title": "3D принтер bambu lab p1s",
+      "classification": "Bambu Lab",
+      "model_from_title": "P1S",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.867Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 30000,
+          "title": "3D принтер bambu lab p1s",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8497838969": {
+      "url": "https://www.avito.ru/sterlitamak/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_combo_8497838969",
+      "title": "3D принтер bambu lab a1 combo",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 Combo",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.867Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 32000,
+          "title": "3D принтер bambu lab a1 combo",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8551380257": {
+      "url": "https://www.avito.ru/tynda/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_8551380257",
+      "title": "3D принтер Bambu lab a1",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.869Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 25035,
+          "title": "3D принтер Bambu lab a1",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8586029353": {
+      "url": "https://www.avito.ru/krasnoyarskiy_kray_sosnovoborsk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_p1s_8586029353",
+      "title": "3D принтер bambu lab p1s",
+      "classification": "Bambu Lab",
+      "model_from_title": "P1S",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.869Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 35000,
+          "title": "3D принтер bambu lab p1s",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8304137142": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_bambu_lab_p1s_eu_8304137142",
+      "title": "3D принтер Bambu Lab P1S EU",
+      "classification": "Bambu Lab",
+      "model_from_title": "P1S EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.870Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 43000,
+          "title": "3D принтер Bambu Lab P1S EU",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8461571245": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a2l_eu_8461571245",
+      "title": "3D принтер Bambu Lab А2L EU",
+      "classification": "Bambu Lab",
+      "model_from_title": "A2L EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.870Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 41000,
+          "title": "3D принтер Bambu Lab А2L EU",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "7816804690": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_novyy_evropeyskaya_versiya_7816804690",
+      "title": "3D принтер bambu lab a1 (новый) европейская версия",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.871Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 27900,
+          "title": "3D принтер bambu lab a1 (новый) европейская версия",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8240853774": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d-printer_bambu_lab_p1s_eu_8240853774",
+      "title": "3D-Принтер Bambu Lab P1S EU",
+      "classification": "Bambu Lab",
+      "model_from_title": "P1S EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.871Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 44999,
+          "title": "3D-Принтер Bambu Lab P1S EU",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8416619444": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_combo_v_nalichii_8416619444",
+      "title": "3Д принтер Bambu Lab A1 Combo в наличии",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 Combo",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.872Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 39500,
+          "title": "3Д принтер Bambu Lab A1 Combo в наличии",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8015675199": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d-printer_bambu_lab_p1s_eu_refurbished_8015675199",
+      "title": "3D-принтер Bambu Lab P1S (EU) Refurbished",
+      "classification": "Bambu Lab",
+      "model_from_title": "P1S EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.872Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 42999,
+          "title": "3D-принтер Bambu Lab P1S (EU) Refurbished",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8178842598": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_8178842598",
+      "title": "3D принтер bambu lab a1",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.873Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 21000,
+          "title": "3D принтер bambu lab a1",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8416257974": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a2l_v_nalichii_8416257974",
+      "title": "3Д принтер Bambu Lab A2L в наличии",
+      "classification": "Bambu Lab",
+      "model_from_title": "A2L",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.873Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 39999,
+          "title": "3Д принтер Bambu Lab A2L в наличии",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8569693489": {
+      "url": "https://www.avito.ru/tyumen/orgtehnika_i_rashodniki/prodam_3d_printer_bambu_lab_a1_8569693489",
+      "title": "Продам 3D принтер bambu Lab A1",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.874Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 35000,
+          "title": "Продам 3D принтер bambu Lab A1",
+          "status": "Выдача",
+          "scope_mismatch": true
+        }
+      ]
+    },
+    "8409889900": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/v_nalichii_3d_printer_bambu_lab_a1_combo_eu_8409889900",
+      "title": "В наличии 3D принтер Bambu Lab А1 Combo EU",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 Combo EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:23:57.875Z",
+          "receipt": "c6c119d5-daee-4710-ae35-cba3e09bd3dd",
+          "rubles": 39490,
+          "title": "В наличии 3D принтер Bambu Lab А1 Combo EU",
+          "status": "Выдача",
+          "scope_mismatch": true
         }
       ]
     }
