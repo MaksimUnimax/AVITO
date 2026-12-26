@@ -4377,6 +4377,56 @@
         "unique_across_both": 307
       },
       "comment": "С первой страницы. В адресе исходной выдачи совпадает ценовой диапазон 0–25 000 ₽ без запроса и выбранной марки. Отдельных priceProof и версии расширения в отчёте нет. Из 197 ID предыдущие карточки есть у 67. Все 155 известных ID с прежними ценами. Новых описаний нет."
+    },
+    "4751d760-b0f9-418b-bef9-4c1b3737f75e": {
+      "when": "2026-12-26T16:16:03.102Z",
+      "stage": "detail",
+      "status": "done",
+      "ids": [
+        "8538313403",
+        "8643514538",
+        "8550881256",
+        "8497179620",
+        "8547838621",
+        "8645385852",
+        "8599168858"
+      ],
+      "read": 7,
+      "requested": 7,
+      "delivery_fields_present": 0,
+      "unavailable": 0,
+      "reserved": [],
+      "previous_listing_receipt": "95fb57ff-76c0-4846-9e62-62b309fcba80",
+      "price_differences": [],
+      "closed_or_removed": 0,
+      "market_eligible": 7,
+      "market_eligible_ids": [
+        "8538313403",
+        "8643514538",
+        "8550881256",
+        "8497179620",
+        "8547838621",
+        "8645385852",
+        "8599168858"
+      ],
+      "source_tab_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw?f=ASgBAgECAkSoAoQKhMQX3qWaAwFFxpoMFXsiZnJvbSI6MCwidG8iOjI1MDAwfQ&p=4",
+      "duplicate_ids": 0,
+      "new_ids": 0,
+      "first_detail_count": 7,
+      "matched_urls": 7,
+      "matched_prices": 7,
+      "matched_titles": 7,
+      "idex_models": [],
+      "shared_carriage": [],
+      "unknown_head_count_ids": [],
+      "without_model": [],
+      "confirmed_working_pairs": 0,
+      "repair_ids": [],
+      "requires_configuration_check": [
+        "8550881256"
+      ],
+      "below_work_minimum": 0,
+      "comment": "Совпали все семь карточек. В Красногорске определена модель Elegoo Centauri Carbon. Шесть аппаратов б/у и один новый. Дополнительная головка не заявлена ни у одного. У Kobra 2 Pro цена зависит от оплаты. В общем отборе FDM учтены семь цен."
     }
   },
   "listings": {
@@ -14175,6 +14225,23 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T16:15:26.568Z",
+          "receipt": "4751d760-b0f9-418b-bef9-4c1b3737f75e",
+          "rubles": 21000,
+          "title": "3D принтер flyingbear reborn 3",
+          "status": "Прочитано",
+          "model": "Flying Bear Reborn 3",
+          "brand": "Flying Bear",
+          "area": "Москва",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "По словам продавца, печатал мало, в основном PLA. Заменён хотэнд в сборе, повреждены два крепления колпака. Коробка есть. Остальная комплектация штатная.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false
         }
       ]
     },
@@ -14472,6 +14539,23 @@
           "area": "Республика Коми, Воркута",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T16:15:33.631Z",
+          "receipt": "4751d760-b0f9-418b-bef9-4c1b3737f75e",
+          "rubles": 25000,
+          "title": "3D принтер bambulab a1",
+          "status": "Прочитано",
+          "model": "Bambu Lab A1",
+          "brand": "Bambu Lab",
+          "area": "Воркута",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Улучшения не перечислены. Новые хотэнды и дополнительные модули для совместимости с AMS в цену не входят. Комплектация Combo не подтверждена.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false
         }
       ]
     },
@@ -14527,6 +14611,23 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T16:15:19.004Z",
+          "receipt": "4751d760-b0f9-418b-bef9-4c1b3737f75e",
+          "rubles": 25000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Elegoo Centauri Carbon",
+          "brand": "Elegoo",
+          "area": "Красногорск",
+          "condition": "Б/у",
+          "hours_reported": 1200,
+          "summary": "Продавец указал модель в описании. Заявлены 1 200 часов работы, хорошее состояние и автоматическая калибровка стола.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false
         }
       ]
     },
@@ -14563,6 +14664,23 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T16:15:40.813Z",
+          "receipt": "4751d760-b0f9-418b-bef9-4c1b3737f75e",
+          "rubles": 21810,
+          "title": "3D принтер qidi q1 pro",
+          "status": "Прочитано",
+          "model": "QIDI Q1 Pro",
+          "brand": "QIDI",
+          "area": "с. Покойное",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "По словам продавца, в работе около полугода. Часы и комплектация не указаны.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false
         }
       ]
     },
@@ -14691,6 +14809,28 @@
           "area": "Алтайский край, Барнаул",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T16:15:48.040Z",
+          "receipt": "4751d760-b0f9-418b-bef9-4c1b3737f75e",
+          "rubles": 20990,
+          "title": "3D-принтер Anycubic Kobra 2 Pro",
+          "status": "Прочитано",
+          "model": "Anycubic Kobra 2 Pro",
+          "brand": "Anycubic",
+          "area": "Барнаул",
+          "condition": "Новое",
+          "hours_reported": null,
+          "summary": "Продавец заявляет заводскую упаковку, гарантию 12 месяцев и поддержку PETG. Наличными 20 990 ₽, картой, по QR или в кредит с наценкой 10% получается 23 089 ₽.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false,
+          "price_terms": {
+            "cash": 20990,
+            "surcharge_percent": 10,
+            "card_qr_or_credit": 23089
+          }
         }
       ]
     },
@@ -14709,6 +14849,23 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T16:15:55.688Z",
+          "receipt": "4751d760-b0f9-418b-bef9-4c1b3737f75e",
+          "rubles": 21000,
+          "title": "Продаю 3Dпринтер Elegoo Neptune 4 Max",
+          "status": "Прочитано",
+          "model": "Elegoo Neptune 4 Max",
+          "brand": "Elegoo",
+          "area": "Самара",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заявлено отличное состояние. Сведения о наработке и комплекте отсутствуют.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false
         }
       ]
     },
@@ -14763,6 +14920,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T16:16:03.041Z",
+          "receipt": "4751d760-b0f9-418b-bef9-4c1b3737f75e",
+          "rubles": 22465,
+          "title": "Creality K1",
+          "status": "Прочитано",
+          "model": "Creality K1",
+          "brand": "Creality",
+          "area": "Полевской",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Первая ревизия. Поднята крышка, добавлена камера. Есть заводская коробка и инструменты. Продавец предлагает доставку или самовывоз.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false,
+          "shipping_terms": "Доставка или самовывоз по описанию. Кнопка Авито Доставки не подтверждена."
         }
       ]
     },
