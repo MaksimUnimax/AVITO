@@ -517,6 +517,61 @@
         "нужно уточнить модель или способ печати": 11,
         "расходники, комплектующие, услуги, другое оборудование": 44
       }
+    },
+    "01e19181-6777-4f0f-b104-814a72332dd9": {
+      "when": "2026-12-26T09:34:08.090Z",
+      "stage": "detail",
+      "status": "done",
+      "ids": [
+        "8548358881",
+        "8619028490",
+        "8599473203",
+        "8618736595",
+        "8569562270",
+        "8529191302",
+        "8528676776",
+        "8442376806",
+        "8599804437",
+        "8021326838",
+        "8618905806",
+        "8510295903",
+        "8685461360",
+        "8648893550",
+        "8189255586",
+        "8080265844",
+        "8436659099",
+        "8599674143",
+        "8649419816",
+        "8525906676",
+        "8300344670",
+        "8548644664",
+        "8619421004",
+        "8565340540",
+        "8599112712",
+        "8598838387",
+        "8541862430",
+        "8341858697",
+        "8642807601",
+        "8599695066"
+      ],
+      "read": 30,
+      "requested": 30,
+      "delivery_fields_present": 0,
+      "unavailable": 1,
+      "reserved": [
+        "8442376806"
+      ],
+      "previous_listing_receipt": "5593d305-c22e-424e-8437-dcaf8035d7ed",
+      "price_differences": [
+        {
+          "id": "8341858697",
+          "listing": 19800,
+          "detail": 22000,
+          "difference": 2200
+        }
+      ],
+      "closed_or_removed": 0,
+      "market_eligible": 23
     }
   },
   "listings": {
@@ -1978,6 +2033,21 @@
           "rubles": 7000,
           "title": "Artillery Sidewinder X4 Plus",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:31:47.464Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 7000,
+          "title": "Artillery Sidewinder X4 Plus",
+          "status": "Прочитано",
+          "model": "Artillery Sidewinder X4 Plus",
+          "area": "Москва",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "После замены ремня стола смещаются слои. Требуется устранить неисправность.",
+          "direct_delivery": null,
+          "excluded_reason": "Смещение слоёв."
         }
       ]
     },
@@ -1994,6 +2064,20 @@
           "rubles": 20000,
           "title": "3D-принтер Creality K1C 2025 закрытый корпус",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:30:48.226Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 20000,
+          "title": "3D-принтер Creality K1C 2025 закрытый корпус",
+          "status": "Прочитано",
+          "model": "Creality K1C 2025",
+          "area": "Рославль",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Обслужен, заявлены заводской комплект, коробка и возможность отправки. Проверить часы, ревизию и автотест. Упомянутый продавцом LiDAR отдельно не подтверждён.",
+          "direct_delivery": null
         }
       ]
     },
@@ -2074,6 +2158,20 @@
           "rubles": 11000,
           "title": "3Д принтер Elegoo neptune 4",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:31:55.431Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 11000,
+          "title": "3Д принтер Elegoo neptune 4",
+          "status": "Прочитано",
+          "model": "Elegoo Neptune 4",
+          "area": "Ульяновск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Частое использование. После перегрева заменена часть двигателей, добавлено охлаждение. По словам продавца, сейчас исправен. Оригинальные детали прилагаются.",
+          "direct_delivery": null
         }
       ]
     },
@@ -2218,6 +2316,21 @@
           "rubles": 24990,
           "title": "Flashforge ad5x 3D принтер",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:32:36.683Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 24990,
+          "title": "Flashforge ad5x 3D принтер",
+          "status": "Прочитано",
+          "model": "FlashForge AD5X",
+          "area": "Тюмень",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Меньше недели использования. Заявлены полный комплект, чек и гарантия. IFS поимённо не указан. Нужны фото блока и тест смены цвета.",
+          "direct_delivery": null,
+          "multicolor_evidence": "Заявлен полный комплект. IFS отдельно не упомянут."
         }
       ]
     },
@@ -2234,6 +2347,24 @@
           "rubles": 19150,
           "title": "3D принтер Qidi Q1 pro",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:31:02.868Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 19150,
+          "title": "3D принтер Qidi Q1 pro",
+          "status": "Прочитано",
+          "model": "QIDI Q1 Pro",
+          "area": "Москва",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заменены датчик уровня на BTT MicroProbe и сгоревшая при замене плата головы. Есть повреждённые пластины. За самовывоз 18 000 ₽. Нужен тест после ремонта.",
+          "direct_delivery": null,
+          "price_terms": {
+            "pickup_rubles": 18000
+          },
+          "excluded_reason": "После замены платы и датчика уровня не подтверждена исправность."
         }
       ]
     },
@@ -2250,6 +2381,24 @@
           "rubles": 10000,
           "title": "3Д принтер anycubic cobra 2 neo",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:32:29.069Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 10000,
+          "title": "3Д принтер anycubic cobra 2 neo",
+          "status": "Прочитано",
+          "model": "Anycubic Kobra 2 Neo",
+          "area": "Санкт-Петербург",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Три месяца использования. Есть дефект пластины. Продавец предлагает скидку 1 000 ₽ при самовывозе в день обращения. Проверить поверхность и первый слой.",
+          "direct_delivery": null,
+          "price_terms": {
+            "same_day_pickup_discount": 1000,
+            "same_day_pickup_rubles": 9000
+          }
         }
       ]
     },
@@ -2442,6 +2591,21 @@
           "rubles": 19000,
           "title": "3D-принтер Flashforge AD5X",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:30:33.230Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 19000,
+          "title": "3D-принтер Flashforge AD5X",
+          "status": "Прочитано",
+          "model": "FlashForge AD5X",
+          "area": "Санкт-Петербург",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заявлены исправность и закрытая камера. Состав комплекта не перечислен. Уточнить доработки корпуса и наличие IFS, запросить тест смены цвета.",
+          "direct_delivery": null,
+          "multicolor_evidence": "Состав не указан, IFS требует проверки."
         }
       ]
     },
@@ -2458,6 +2622,21 @@
           "rubles": 19800,
           "title": "3D принтер Flyingbear Reborn3",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:33:52.279Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 22000,
+          "title": "3D принтер Flyingbear Reborn3",
+          "status": "Прочитано",
+          "model": "Flying Bear Reborn 3",
+          "area": "Люберцы",
+          "condition": "Б/у",
+          "hours_reported": "≈260",
+          "summary": "В выдаче 19 800 ₽, в карточке 22 000 ₽. Расколоты дверцы, прилагается лист акрила. Следы на обороте пластины. Без коробки, отправки нет.",
+          "direct_delivery": null,
+          "excluded_reason": "Повреждён корпус, нужны новые дверцы."
         }
       ]
     },
@@ -2506,6 +2685,20 @@
           "rubles": 14990,
           "title": "3D-принтер FlashForge Adventurer 5M",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:30:25.990Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 14990,
+          "title": "3D-принтер FlashForge Adventurer 5M",
+          "status": "Прочитано",
+          "model": "FlashForge Adventurer 5M",
+          "area": "Арзамас",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Z-Mod с Klipper, датчик движения прутка, новые шестерни и изменённое сопло. Обещано обслуживание. Проверить калибровку после доработок и счётчик.",
+          "direct_delivery": null
         }
       ]
     },
@@ -2634,6 +2827,20 @@
           "rubles": 16500,
           "title": "3D-Принтер Anycubic Kobra (2) Pro Торг",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:32:22.116Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 16500,
+          "title": "3D-Принтер Anycubic Kobra (2) Pro Торг",
+          "status": "Прочитано",
+          "model": "Anycubic Kobra 2 Pro",
+          "area": "Калининград",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заявлены исправность и настройка, в комплекте кабели и инструменты. Возможен торг. При той же цене есть A1 EU из Челябинска.",
+          "direct_delivery": null
         }
       ]
     },
@@ -2682,6 +2889,21 @@
           "rubles": 10000,
           "title": "3D-принтер Anycubic Kobra 2",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:32:07.389Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 10000,
+          "title": "3D-принтер Anycubic Kobra 2",
+          "status": "Прочитано",
+          "model": "Anycubic Kobra 2",
+          "area": "Пермь",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "В описании повторяются модель и состояние б/у. Нет сведений о работоспособности и комплекте. Второе объявление в том же городе и по той же цене учтено отдельно.",
+          "direct_delivery": null,
+          "excluded_reason": "Нет данных о состоянии и комплекте конкретного аппарата."
         }
       ]
     },
@@ -2794,6 +3016,20 @@
           "rubles": 21500,
           "title": "3D-принтер Elegoo Neptune 4 max 420x420x480",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:33:28.368Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 21500,
+          "title": "3D-принтер Elegoo Neptune 4 max 420x420x480",
+          "status": "Прочитано",
+          "model": "Elegoo Neptune 4 Max",
+          "area": "Рязань",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заявлены исправность, ровный стол, область печати 420 × 420 × 480 мм. Продавец готов отправить. Имеет смысл для крупных изделий после проверки зазора.",
+          "direct_delivery": null
         }
       ]
     },
@@ -2858,6 +3094,20 @@
           "rubles": 19800,
           "title": "3D принтер ender 3 v3 2026 новый",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:33:35.940Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 19800,
+          "title": "3D принтер ender 3 v3 2026 новый",
+          "status": "Прочитано",
+          "model": "Creality Ender-3 V3",
+          "area": "Москва",
+          "condition": "Новое",
+          "hours_reported": null,
+          "summary": "Новая запечатанная коробка по словам продавца. Уточнить ревизию по этикетке и наличие документов.",
+          "direct_delivery": null
         }
       ]
     },
@@ -2874,6 +3124,20 @@
           "rubles": 23000,
           "title": "3D принтер qidi Q1 Pro",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:32:43.767Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 23000,
+          "title": "3D принтер qidi Q1 Pro",
+          "status": "Прочитано",
+          "model": "QIDI Q1 Pro",
+          "area": "Волгоград",
+          "condition": "Б/у",
+          "hours_reported": "100",
+          "summary": "Есть инструменты и принадлежности. Без коробки, только самовывоз в Волгограде. Проверить часы и автокалибровку при осмотре.",
+          "direct_delivery": null
         }
       ]
     },
@@ -2970,6 +3234,21 @@
           "rubles": 13500,
           "title": "Creality Ender 3V3",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:31:32.771Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 13500,
+          "title": "Creality Ender 3V3",
+          "status": "Прочитано",
+          "model": "Creality Ender-3 V3",
+          "area": "Санкт-Петербург",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Повторяется ошибка датчика выравнивания. По словам продавца, помогает самопроверка. Причина ошибки не установлена.",
+          "direct_delivery": null,
+          "excluded_reason": "Периодическая ошибка выравнивания."
         }
       ]
     },
@@ -3002,6 +3281,20 @@
           "rubles": 15500,
           "title": "Elegoo neptune 4 pro",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:33:21.041Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 15500,
+          "title": "Elegoo neptune 4 pro",
+          "status": "Прочитано",
+          "model": "Elegoo Neptune 4 Pro",
+          "area": "Стройкерамика",
+          "condition": "Б/у",
+          "hours_reported": "430",
+          "summary": "Заявлена исправность, добавлен Wi-Fi, есть запасные сопла и инструменты. Без упаковки. Для серии характерна ручная настройка зазора.",
+          "direct_delivery": null
         }
       ]
     },
@@ -3114,6 +3407,29 @@
           "rubles": 20931,
           "title": "3D принтер Creality Hi combo RU cfs",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:30:40.883Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 20931,
+          "title": "3D принтер Creality Hi combo RU cfs",
+          "status": "Прочитано",
+          "model": "Creality Hi",
+          "area": "Москва",
+          "condition": "Б/у",
+          "hours_reported": "832",
+          "summary": "В поле 20 931 ₽. В описании 20 000 ₽ за принтер с камерой, нагревателем и расходниками, 30 000 ₽ с CFS, 35 000 ₽ с CFS и сушилкой. Заменены хотэнд и резак.",
+          "direct_delivery": null,
+          "price_terms": {
+            "base_without_cfs": 20000,
+            "cfs_separate": 12000,
+            "with_cfs": 30000,
+            "with_cfs_and_dryer": 35000,
+            "dryer_separate": 7000
+          },
+          "multicolor_evidence": "CFS входит только в комплект за 30 000 ₽ или 35 000 ₽.",
+          "excluded_reason": "Цена поля расходится с описанием. Комплект с CFS дороже бюджета."
         }
       ]
     },
@@ -3146,6 +3462,23 @@
           "rubles": 22990,
           "title": "3D-принтер Flashforge Adventurer 5M CoreXY",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:32:58.428Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 22990,
+          "title": "3D-принтер Flashforge Adventurer 5M CoreXY",
+          "status": "Прочитано",
+          "model": "FlashForge Adventurer 5M EU",
+          "area": "Москва",
+          "condition": "Новое",
+          "hours_reported": null,
+          "summary": "Новый, гарантия 12 месяцев. Цена при оплате наличными или по QR. Заводской комплект, заявлена помощь с первым запуском. Доставка оплачивается отдельно.",
+          "direct_delivery": null,
+          "price_terms": {
+            "method": "Наличные или QR, доставка отдельно"
+          }
         }
       ]
     },
@@ -3162,6 +3495,21 @@
           "rubles": 20500,
           "title": "3D принтер creality sparkx i7",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:30:55.378Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 20500,
+          "title": "3D принтер creality sparkx i7",
+          "status": "Прочитано",
+          "model": "Creality SPARKX i7",
+          "area": "Кочубеевское",
+          "condition": "Б/у",
+          "hours_reported": "до 250",
+          "summary": "В продаже четыре аппарата. Заявлены гарантия и коробки. Сверить цену за один, наработку конкретного аппарата и комплектацию. Блок смены материала не указан.",
+          "direct_delivery": null,
+          "multicolor_evidence": "Блок смены материала не указан."
         }
       ]
     },
@@ -3306,6 +3654,21 @@
           "rubles": 8500,
           "title": "3D принтер anycubic cobra 2 neo",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:31:18.131Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 8500,
+          "title": "3D принтер anycubic cobra 2 neo",
+          "status": "Прочитано",
+          "model": "Anycubic Kobra 2 Neo",
+          "area": "Всеволожск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Забронирован. Продавец сообщает об исправности и полном заводском комплекте. Только для истории цен.",
+          "direct_delivery": null,
+          "availability": "Забронировано"
         }
       ]
     },
@@ -3514,6 +3877,20 @@
           "rubles": 10976,
           "title": "3D принтер Creality ender 3 v3 se",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:31:25.345Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 10976,
+          "title": "3D принтер Creality ender 3 v3 se",
+          "status": "Прочитано",
+          "model": "Creality Ender-3 V3 SE",
+          "area": "Альметьевск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Пара месяцев использования, поцарапана поверхность стола. Есть коробка и комплект. Отправка через Авито, кроме СДЭК. Проверить первый слой, возможна замена пластины.",
+          "direct_delivery": null
         }
       ]
     },
@@ -3530,6 +3907,20 @@
           "rubles": 19900,
           "title": "3D принтер Flyingbear S1",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:34:00.364Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 19900,
+          "title": "3D принтер Flyingbear S1",
+          "status": "Прочитано",
+          "model": "Flying Bear S1",
+          "area": "Москва",
+          "condition": "Б/у",
+          "hours_reported": "≈500",
+          "summary": "Установлены новые хотэнд и шестерни, есть запасные части. Самовывоз в Митино. Проверить настройку Z после замены хотэнда.",
+          "direct_delivery": null
         }
       ]
     },
@@ -3546,6 +3937,21 @@
           "rubles": 22599,
           "title": "3D принтер anycubic cobra 3 combo",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:31:10.495Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 22599,
+          "title": "3D принтер anycubic cobra 3 combo",
+          "status": "Прочитано",
+          "model": "Anycubic Kobra 3 + ACE Pro",
+          "area": "Воронеж",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Принтер и ACE Pro явно перечислены в комплекте. Заявлены исправность и малое использование. Коробки нет, отправка по договорённости. Проверить часы, хотэнд и смену цвета.",
+          "direct_delivery": null,
+          "multicolor_evidence": "ACE Pro перечислен в составе. Работа не проверялась."
         }
       ]
     },
@@ -3562,6 +3968,20 @@
           "rubles": 20500,
           "title": "3D принтер FlashForge adventurer 5m",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:32:50.634Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 20500,
+          "title": "3D принтер FlashForge adventurer 5m",
+          "status": "Прочитано",
+          "model": "FlashForge Adventurer 5M",
+          "area": "Краснодар",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заявлены малый пробег и исправность, две катушки бежевого пластика. Отправка по договорённости.",
+          "direct_delivery": null
         }
       ]
     },
@@ -3594,6 +4014,23 @@
           "rubles": 24000,
           "title": "3D принтер cobra x",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:33:43.801Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 24000,
+          "title": "3D принтер cobra x",
+          "status": "Прочитано",
+          "model": "Anycubic Kobra X",
+          "area": "Парголово",
+          "condition": "Б/у",
+          "hours_reported": "≈1 000",
+          "summary": "В поле марки указан Anycubic, в заголовке Cobra X. Несколько аппаратов, гарантия DNS, заявлена исправность. При самовывозе 22 000 ₽. Сверить модель по шильдику и выбрать экземпляр.",
+          "direct_delivery": null,
+          "price_terms": {
+            "pickup_rubles": 22000
+          }
         }
       ]
     },
@@ -3642,6 +4079,20 @@
           "rubles": 10000,
           "title": "3D принтер Anycubic Kobra 2",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:32:14.519Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 10000,
+          "title": "3D принтер Anycubic Kobra 2",
+          "status": "Прочитано",
+          "model": "Anycubic Kobra 2",
+          "area": "Пермь",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "В сборе, настроен, запасные сопла. Давно не используется. До покупки нужен холодный запуск с выравниванием стола и тестом первого слоя.",
+          "direct_delivery": null
         }
       ]
     },
@@ -3738,6 +4189,20 @@
           "rubles": 6500,
           "title": "3D-принтер Elegoo Neptune 3 Pro",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:31:39.721Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 6500,
+          "title": "3D-принтер Elegoo Neptune 3 Pro",
+          "status": "Прочитано",
+          "model": "Elegoo Neptune 3 Pro",
+          "area": "Киров",
+          "condition": "Б/у",
+          "hours_reported": "≈50",
+          "summary": "Заявлена исправность. Только принтер без остальных принадлежностей. Продавец готов отправить через Авито. Проверить комплект для запуска и настройку Z.",
+          "direct_delivery": null
         }
       ]
     },
@@ -3818,6 +4283,21 @@
           "rubles": 25000,
           "title": "3D-принтер Bambu Lab A1 EU",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:33:13.787Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 25000,
+          "title": "3D-принтер Bambu Lab A1 EU",
+          "status": "Прочитано",
+          "model": "Bambu Lab A1 EU",
+          "area": "Москва",
+          "condition": "Новое",
+          "hours_reported": null,
+          "summary": "Заявлены новые запечатанные аппараты, чеки и гарантия. Уточнить цену за один и проверить серийный номер. AMS lite не указан. Отправка по договорённости.",
+          "direct_delivery": null,
+          "multicolor_evidence": "AMS lite не указан."
         }
       ]
     },
@@ -3882,6 +4362,20 @@
           "rubles": 25000,
           "title": "3D принтер Creality K1C 2025",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:33:06.510Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 25000,
+          "title": "3D принтер Creality K1C 2025",
+          "status": "Прочитано",
+          "model": "Creality K1C 2025",
+          "area": "Арзамас",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заявлено регулярное обслуживание, есть запасные сопла и катушка. На 5 000 ₽ дороже предложения из Рославля.",
+          "direct_delivery": null
         }
       ]
     },
@@ -3898,6 +4392,21 @@
           "rubles": 10000,
           "title": "3D принтер elegoo neptune 3 pro",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T09:34:08.029Z",
+          "receipt": "01e19181-6777-4f0f-b104-814a72332dd9",
+          "rubles": 10000,
+          "title": "3D принтер elegoo neptune 3 pro",
+          "status": "Прочитано",
+          "model": "Elegoo Neptune 3 Pro",
+          "area": "Гатчина",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "В описании только общие характеристики модели. Состояние конкретного аппарата и состав комплекта требуют подтверждения.",
+          "direct_delivery": null,
+          "excluded_reason": "Нет сведений о работоспособности конкретного экземпляра."
         }
       ]
     },
