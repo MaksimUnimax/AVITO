@@ -92,6 +92,43 @@
         "8420998998",
         "8548010354"
       ]
+    },
+    "3c725eec-d8dc-4f6b-911b-933d8c12cc90": {
+      "when": "2026-12-26T08:59:42.222Z",
+      "stage": "detail",
+      "status": "done",
+      "ids": [
+        "8573728734",
+        "8548010354",
+        "8649230514",
+        "8046921042",
+        "8684941162",
+        "8671746567",
+        "8705633441",
+        "8639268649",
+        "8598143865",
+        "8565865668",
+        "7772581997",
+        "8364189752",
+        "8601520530",
+        "8685220425",
+        "8587642846",
+        "8548131497",
+        "8568912030",
+        "7983357737",
+        "8495736874",
+        "8598059110",
+        "8575748078",
+        "8673498625",
+        "8204953083",
+        "8618411661",
+        "8627335526"
+      ],
+      "read": 25,
+      "requested": 25,
+      "delivery_fields_present": 0,
+      "unavailable": 0,
+      "previous_listing_receipt": "56c166cc-4b9c-4fa3-a3cb-975238cdb8ed"
     }
   },
   "listings": {
@@ -108,6 +145,23 @@
           "rubles": 16500,
           "title": "3D-принтер Bambu Lab A1 eu",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:56:42.901Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 16500,
+          "title": "3D-принтер Bambu Lab A1 eu",
+          "status": "Прочитано",
+          "model": "A1 EU",
+          "area": "Челябинск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец заявляет ровную печать. Только принтер. При самовывозе 15 000 ₽, Почтой России не отправляет.",
+          "direct_delivery": null,
+          "price_terms": {
+            "pickup_rubles": 15000
+          }
         }
       ]
     },
@@ -140,6 +194,20 @@
           "rubles": 17000,
           "title": "3Д принтер Bambu Lab A1 mini (EU-версия) Б/У",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:58:12.259Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 17000,
+          "title": "3Д принтер Bambu Lab A1 mini (EU-версия) Б/У",
+          "status": "Прочитано",
+          "model": "A1 mini EU",
+          "area": "Пирогово, МО",
+          "condition": "Б/у",
+          "hours_reported": "64",
+          "summary": "Засор хотэнда устранён, заявлены успешная тестовая печать и гарантия 6 месяцев. Склад в Москве. Для отправки требуется 100 % предоплата, перевозка за счёт покупателя.",
+          "direct_delivery": null
         }
       ]
     },
@@ -156,6 +224,20 @@
           "rubles": 17000,
           "title": "3D принтер bambu lab a1 mini",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:58:19.797Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 17000,
+          "title": "3D принтер bambu lab a1 mini",
+          "status": "Прочитано",
+          "model": "A1 mini CN",
+          "area": "Железноводский",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Китайская версия. Заявлена исправность, условия подключения и наработка неизвестны.",
+          "direct_delivery": null
         }
       ]
     },
@@ -172,6 +254,20 @@
           "rubles": 19500,
           "title": "Bambu lab a1 mini eu +bmcu 370 б/у",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:57:43.159Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 19500,
+          "title": "Bambu lab a1 mini eu +bmcu 370 б/у",
+          "status": "Прочитано",
+          "model": "A1 mini EU + BMCU 370",
+          "area": "Керчь",
+          "condition": "Б/у",
+          "hours_reported": "176",
+          "summary": "Заявлены гарантия 5 месяцев, чек и две пластины. На гладкой есть царапины. Нет родной коробки. Проверить смену филамента.",
+          "direct_delivery": null
         }
       ]
     },
@@ -188,6 +284,21 @@
           "rubles": 15000,
           "title": "3D принтер",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:59:34.679Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 15000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Модель не указана",
+          "area": "Таганрог",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Периодически возникает ошибка скорости вентилятора. Модель не подтверждена.",
+          "direct_delivery": null,
+          "excluded_reason": "Ошибка вентилятора и неизвестная модель"
         }
       ]
     },
@@ -204,6 +315,24 @@
           "rubles": 24000,
           "title": "3D принтер Bambu Lab P1S CN б/у",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:57:57.578Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 24000,
+          "title": "3D принтер Bambu Lab P1S CN б/у",
+          "status": "Прочитано",
+          "model": "P1S CN",
+          "area": "Брянск",
+          "condition": "Б/у",
+          "hours_reported": "≈9 500–12 500",
+          "summary": "Цена за один из партии 14 штук. При самовывозе 22 500 ₽. За отправку через Авито указано 24 000 ₽ за аппарат. Гарантия истекла. Для приложения продавец указывает китайский аккаунт.",
+          "direct_delivery": null,
+          "price_terms": {
+            "pickup_rubles": 22500,
+            "avito_listed_rubles": 24000
+          }
         }
       ]
     },
@@ -220,6 +349,24 @@
           "rubles": 19990,
           "title": "3D принтер Bambu lab A1 mini (Европа)",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:58:49.413Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 19990,
+          "title": "3D принтер Bambu lab A1 mini (Европа)",
+          "status": "Прочитано",
+          "model": "A1 mini EU",
+          "area": "Северодвинск",
+          "condition": "Новое",
+          "hours_reported": null,
+          "summary": "Указан новый, но описание упоминает восстановленные принтеры. Уточнить статус данного экземпляра. BMCU за дополнительные 4 000 ₽.",
+          "direct_delivery": null,
+          "price_terms": {
+            "optional_bmcu": 4000
+          },
+          "excluded_reason": "Неясен статус восстановления"
         }
       ]
     },
@@ -252,6 +399,21 @@
           "rubles": 22000,
           "title": "3D принтер bambu lab А1",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:58:57.117Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 22000,
+          "title": "3D принтер bambu lab А1",
+          "status": "Прочитано",
+          "model": "A1",
+          "area": "Москва",
+          "condition": "Б/у",
+          "hours_reported": "1 500",
+          "summary": "Без AMS. Цена не включает комиссию, итоговая сумма неизвестна.",
+          "direct_delivery": null,
+          "excluded_reason": "Сумма без комиссии"
         }
       ]
     },
@@ -268,6 +430,21 @@
           "rubles": 25000,
           "title": "3D принтер bambulab a1",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:59:19.539Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 25000,
+          "title": "3D принтер bambulab a1",
+          "status": "Прочитано",
+          "model": "A1",
+          "area": "Октябрьский, МО",
+          "condition": "Новое",
+          "hours_reported": null,
+          "summary": "Указано только новое состояние. Документы и комплект не описаны.",
+          "direct_delivery": null,
+          "excluded_reason": "Недостаточно данных"
         }
       ]
     },
@@ -284,6 +461,21 @@
           "rubles": 25000,
           "title": "Bambulab a1 mini combo eu версия",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:57:50.107Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 25000,
+          "title": "Bambulab a1 mini combo eu версия",
+          "status": "Прочитано",
+          "model": "A1 mini Combo EU",
+          "area": "Металлплощадка",
+          "condition": "Б/у",
+          "hours_reported": "700+",
+          "summary": "Указан Combo, домашняя печать. Состав комплекта не перечислен, наличие AMS lite отдельно не подтверждено.",
+          "direct_delivery": null,
+          "excluded_reason": "Неподтверждённый состав Combo"
         }
       ]
     },
@@ -332,6 +524,20 @@
           "rubles": 18500,
           "title": "3D принтер Bambu lab a1 mini eu версия",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:58:34.473Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 18500,
+          "title": "3D принтер Bambu lab a1 mini eu версия",
+          "status": "Прочитано",
+          "model": "A1 mini EU",
+          "area": "Тюмень",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "По описанию одна тестовая печать, покупка 23 декабря в DNS. Чек, заводской комплект и гарантия, без AMS. Отправка по договорённости.",
+          "direct_delivery": null
         }
       ]
     },
@@ -381,6 +587,20 @@
           "rubles": 14000,
           "title": "3D принтер Bambulab a1 mini",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:57:27.445Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 14000,
+          "title": "3D принтер Bambulab a1 mini",
+          "status": "Прочитано",
+          "model": "A1 mini",
+          "area": "Братск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Использовался меньше месяца, без AMS. Часы и версию уточнить.",
+          "direct_delivery": null
         }
       ]
     },
@@ -413,6 +633,20 @@
           "rubles": 13890,
           "title": "Bambu Lab A1 Mini eu",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:57:19.809Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 13890,
+          "title": "Bambu Lab A1 Mini eu",
+          "status": "Прочитано",
+          "model": "A1 mini EU",
+          "area": "Севастополь",
+          "condition": "Б/у",
+          "hours_reported": "800",
+          "summary": "Продавец сообщает об исправности. Комплект и отправка не описаны.",
+          "direct_delivery": null
         }
       ]
     },
@@ -429,6 +663,20 @@
           "rubles": 23000,
           "title": "3D-принтер Bambu Lab A1",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:59:04.630Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 23000,
+          "title": "3D-принтер Bambu Lab A1",
+          "status": "Прочитано",
+          "model": "A1 EU",
+          "area": "Москва",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Принтер и питание, использовались PLA и PETG. Предпочтителен самовывоз. Отправка только по особой договорённости.",
+          "direct_delivery": null
         }
       ]
     },
@@ -445,6 +693,24 @@
           "rubles": 16400,
           "title": "3D принтер Bambulab a1 mini",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:58:05.144Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 16400,
+          "title": "3D принтер Bambulab a1 mini",
+          "status": "Прочитано",
+          "model": "A1 mini",
+          "area": "Таганрог",
+          "condition": "Б/у",
+          "hours_reported": "до 500",
+          "summary": "В карточке 16 400 ₽, в тексте 15 000 ₽. Только принтер, без коробки. Самовывоз или Яндекс Доставка.",
+          "direct_delivery": null,
+          "price_terms": {
+            "description_rubles": 15000
+          },
+          "excluded_reason": "Расхождение цен"
         }
       ]
     },
@@ -575,6 +841,20 @@
           "title": "3D-принтер Bambu Lab A1 (Европа)",
           "status": "Выдача",
           "location": "Московская обл., г.о. Пушкинский, д. Жуковка, КП Фонтенбло"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:57:12.688Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 20000,
+          "title": "3D-принтер Bambu Lab A1 (Европа)",
+          "status": "Прочитано",
+          "model": "A1 EU",
+          "area": "Лесной, МО",
+          "condition": "Б/у",
+          "hours_reported": "1 400–1 600",
+          "summary": "Несколько аппаратов после проекта. Обслужены, коробка, инструменты и катушка. Проверить конкретный экземпляр и цену за него.",
+          "direct_delivery": null
         }
       ]
     },
@@ -591,6 +871,20 @@
           "rubles": 19500,
           "title": "Bambu lab a1 mini 3D принтер",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:58:41.541Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 19500,
+          "title": "Bambu lab a1 mini 3D принтер",
+          "status": "Прочитано",
+          "model": "A1 mini EU",
+          "area": "Иваново",
+          "condition": "Новое",
+          "hours_reported": null,
+          "summary": "Заявлен новый запечатанный принтер без восстановления. Проверить документы и гарантию.",
+          "direct_delivery": null
         }
       ]
     },
@@ -607,6 +901,21 @@
           "rubles": 15000,
           "title": "3D-принтер Bambu Lab A1 mini настольный",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:57:34.929Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 15000,
+          "title": "3D-принтер Bambu Lab A1 mini настольный",
+          "status": "Прочитано",
+          "model": "A1 mini",
+          "area": "Ишим",
+          "condition": "Новое",
+          "hours_reported": null,
+          "summary": "В поле состояния указан новый, в тексте б/у, 3–4 недели. До уточнения исключён.",
+          "direct_delivery": null,
+          "excluded_reason": "Противоречие в состоянии"
         }
       ]
     },
@@ -623,6 +932,21 @@
           "rubles": 23300,
           "title": "3D принтер Bambu lab a1",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:59:11.966Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 23300,
+          "title": "3D принтер Bambu lab a1",
+          "status": "Прочитано",
+          "model": "A1",
+          "area": "Сыктывкар",
+          "condition": "Б/у",
+          "hours_reported": "менее 100",
+          "summary": "Продавец сообщает о стуке по оси Z. Причина не установлена.",
+          "direct_delivery": null,
+          "excluded_reason": "Стук по оси Z"
         }
       ]
     },
@@ -687,6 +1011,23 @@
           "rubles": 17055,
           "title": "3D-принтер Bambu Lab A1 Mini",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:58:26.895Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 17055,
+          "title": "3D-принтер Bambu Lab A1 Mini",
+          "status": "Прочитано",
+          "model": "A1 mini",
+          "area": "Сергиевск",
+          "condition": "Б/у",
+          "hours_reported": "800",
+          "summary": "Дополнительный стол и инструменты. При отправке продавец прибавляет 1 000 ₽, получается 18 055 ₽ без учёта тарифа перевозчика.",
+          "direct_delivery": null,
+          "price_terms": {
+            "shipping_surcharge": 1000
+          }
         }
       ]
     },
@@ -767,6 +1108,21 @@
           "rubles": 5800,
           "title": "3D-принтер Minibot 2.0 с расходниками",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:59:42.170Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 5800,
+          "title": "3D-принтер Minibot 2.0 с расходниками",
+          "status": "Прочитано",
+          "model": "Fulcrum Minibot 2.0",
+          "area": "Ново-Дорожный",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "В описании указана другая марка. Автоматическая калибровка не подтверждена. В рейтинги Bambu Lab не входит.",
+          "direct_delivery": null,
+          "excluded_reason": "Другая марка"
         }
       ]
     },
@@ -799,6 +1155,21 @@
           "rubles": 18500,
           "title": "Bambu lab a1",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:56:57.087Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 18500,
+          "title": "Bambu lab a1",
+          "status": "Прочитано",
+          "model": "A1",
+          "area": "Санкт-Петербург",
+          "condition": "Б/у",
+          "hours_reported": "2 700",
+          "summary": "Нужна замена мотора Y. Уже заменены две платы, стол, термистор и натяжители.",
+          "direct_delivery": null,
+          "excluded_reason": "Ремонт"
         }
       ]
     },
@@ -815,6 +1186,21 @@
           "rubles": 10000,
           "title": "3Д прмнтер",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:59:26.649Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 10000,
+          "title": "3Д прмнтер",
+          "status": "Прочитано",
+          "model": "Модели не указаны",
+          "area": "Мезенское",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Цена за два устройства, требующие доработки. Продавец указывает неисправности.",
+          "direct_delivery": null,
+          "excluded_reason": "Два неисправных устройства"
         }
       ]
     },
@@ -831,6 +1217,20 @@
           "rubles": 19000,
           "title": "3D принтер bambu lab a1 евро версия",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:57:05.205Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 19000,
+          "title": "3D принтер bambu lab a1 евро версия",
+          "status": "Прочитано",
+          "model": "A1 EU",
+          "area": "Снежинск",
+          "condition": "Б/у",
+          "hours_reported": "5 300+",
+          "summary": "Обслуживался, есть коробка. Наработка продолжает расти.",
+          "direct_delivery": null
         }
       ]
     },
@@ -896,6 +1296,20 @@
           "title": "Bambu Lab A1",
           "status": "Выдача",
           "location": "Саратовская обл., Саратов"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T08:56:50.320Z",
+          "receipt": "3c725eec-d8dc-4f6b-911b-933d8c12cc90",
+          "rubles": 18000,
+          "title": "Bambu Lab A1",
+          "status": "Прочитано",
+          "model": "A1",
+          "area": "Саратов",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Покупка в DNS в июле 2026 года, заявлена действующая гарантия и отличное состояние. Проверить чек, серийный номер и часы.",
+          "direct_delivery": null
         }
       ]
     }

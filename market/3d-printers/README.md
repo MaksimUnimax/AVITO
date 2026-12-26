@@ -1,50 +1,83 @@
 # 3D-принтеры до 25 000 ₽ · 26 декабря 2026 года
 
-**Первым стоит проверить [A1 EU · Челябинск](https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8573728734) за 16 500 ₽.** Следующий A1 стоит 18 000 ₽ в Саратове. Самый дешёвый [A1 mini EU · Севастополь](https://www.avito.ru/sevastopol/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_8671746567) указан за 13 890 ₽. Разница между минимумами двух моделей составляет 2 610 ₽.
+**Для работы первым стоит проверить [A1 · Саратов](https://www.avito.ru/saratov/orgtehnika_i_rashodniki/bambu_lab_a1_8548010354) за 18 000 ₽.** Продавец сообщает о покупке в DNS в июле 2026 года и действующей гарантии. Перед выбором нужны чек, совпадение серийного номера и показания счётчика. Самый дешёвый полноразмерный вариант — [A1 EU · Челябинск](https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8573728734) за 16 500 ₽, при самовывозе продавец готов снизить цену до 15 000 ₽. Почтой России не отправляет.
 
-## Первая выдача Web Hands
+**25 из 25 карточек прочитаны** с 13:56:42 по 13:59:42 (UTC+5). Набор и порядок ID совпали с очередью. Цены в полях всех карточек совпали с первой выдачей. Условия в описаниях проверены отдельно. Из 25 позиций 14 вошли в сравнение. Поля доставки пусты у всех 25. Прямая покупка с доставкой пока не подтверждена ни для одного объявления.
 
-26 декабря, 13:47:22 (UTC+5) · вся Россия · Bambu Lab · цена до 25 000 ₽ включительно. В отчёте одновременно указаны оба фильтра. Версия расширения в файле отсутствует.
+## Цены и комплектация
 
-Сохранено **50 уникальных объявлений из 150 запрошенных**. На первой странице просмотрено 58 позиций, 8 не прошли проверку цены, повторов нет. Два варианта перехода на вторую страницу отклонены по признаку `category`. В отчёте нет адресов отклонённых ссылок. Сбор неполный, число оставшихся предложений неизвестно.
+- A1 в Челябинске дешевле A1 в Саратове на 1 500 ₽ по обычной цене и на 3 000 ₽ при самовывозе в Челябинске. Наработка обоих неизвестна. Стоимость поездки или пересылки не учтена.
+- Другой [A1 EU · Лесной, МО](https://www.avito.ru/moskovskaya_oblast_lesnoy/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_evropa_8684941162) указан за 20 000 ₽, разница с Челябинском составляет 3 500 ₽ (17,5 %). У продавца в Московской области несколько обслуженных машин с наработкой 1 400–1 600 ч, коробкой, инструментами и катушкой. Это сравнение двух объявлений с разной комплектацией. Достаточных данных о независимых продавцах для рыночной медианы пока нет.
+- Среди компактных моделей минимум у [A1 mini EU · Севастополь](https://www.avito.ru/sevastopol/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_8671746567) за 13 890 ₽. За 110 ₽ сверху [A1 mini · Братск](https://www.avito.ru/bratsk/orgtehnika_i_rashodniki/3d_printer_bambulab_a1_mini_8705633441) предлагается без AMS после менее месяца использования. Только у первого заявлена точная наработка.
+- Для многоцветной печати интересен [A1 mini EU + BMCU 370 · Керчь](https://www.avito.ru/kerch/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_bmcu_370_bu_8598143865) с 176 часами. Он дешевле предложения [A1 mini Combo EU · Металлплощадка](https://www.avito.ru/kemerovo/orgtehnika_i_rashodniki/bambulab_a1_mini_combo_eu_versiya_8565865668) на 5 500 ₽. Состав комплекта Combo нужно уточнить. У BMCU стоит запросить демонстрацию автоматической смены филамента.
 
-По заголовкам найдено 9 A1, 10 A1 mini без заявленных дополнений, один A1 mini с BMCU 370, один A1 mini Combo и один P1S CN. Ещё два объявления без модели, один Minibot 2.0 и 25 позиций с аксессуарами, деталями или расходниками. Все 50 ID сохранены.
+## Рыночный ТОП-10 по цене
 
-## Два предварительных ТОП-10
+Сортировка по цене из поля карточки, при равенстве по ID. Условные скидки, доплаты и стоимость отправки перечислены отдельно. Цены отражают предложения на одной странице Авито. Сведения о наработке, тестах и гарантиях взяты из описаний продавцов.
 
-Предложения ранжированы по данным выдачи. **Подробно проверено 0 из 25**. Цена за полный комплект, исправность, наличие и возможность прямой покупки с доставкой пока не установлены. Города взяты из адресов объявлений. Обозначения версий и комплектов взяты из заголовков.
+| № | Модель и район | Цена | Часы | Оговорки |
+|---:|---|---:|---:|---|
+| 1 | [A1 mini EU · Севастополь](https://www.avito.ru/sevastopol/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_8671746567) | 13 890 ₽ | 800 | Продавец сообщает об исправности. Комплект и отправка не описаны. |
+| 2 | [A1 mini · Братск](https://www.avito.ru/bratsk/orgtehnika_i_rashodniki/3d_printer_bambulab_a1_mini_8705633441) | 14 000 ₽ | н/д | Использовался меньше месяца, без AMS. Часы и версию уточнить. |
+| 3 | [A1 EU · Челябинск](https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8573728734) | 16 500 ₽ | н/д | Продавец заявляет ровную печать. Только принтер. При самовывозе 15 000 ₽, Почтой России не отправляет. |
+| 4 | [A1 mini EU · Пирогово, МО](https://www.avito.ru/mytischi/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_eu-versiya_bu_8601520530) | 17 000 ₽ | 64 | Засор хотэнда устранён, заявлены успешная тестовая печать и гарантия 6 месяцев. Склад в Москве. Для отправки требуется 100 % предоплата, перевозка за счёт покупателя. |
+| 5 | [A1 mini CN · Железноводский](https://www.avito.ru/zheleznovodsk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_8685220425) | 17 000 ₽ | н/д | Китайская версия. Заявлена исправность, условия подключения и наработка неизвестны. |
+| 6 | [A1 mini · Сергиевск](https://www.avito.ru/sergievsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_mini_8587642846) | 17 055 ₽ | 800 | Дополнительный стол и инструменты. При отправке продавец прибавляет 1 000 ₽, получается 18 055 ₽ без учёта тарифа перевозчика. |
+| 7 | [A1 · Саратов](https://www.avito.ru/saratov/orgtehnika_i_rashodniki/bambu_lab_a1_8548010354) | 18 000 ₽ | н/д | Покупка в DNS в июле 2026 года, заявлена действующая гарантия и отличное состояние. Проверить чек, серийный номер и часы. |
+| 8 | [A1 mini EU · Тюмень](https://www.avito.ru/tyumen/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_eu_versiya_8548131497) | 18 500 ₽ | н/д | По описанию одна тестовая печать, покупка 23 декабря в DNS. Чек, заводской комплект и гарантия, без AMS. Отправка по договорённости. |
+| 9 | [A1 EU · Снежинск](https://www.avito.ru/snezhinsk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_evro_versiya_8046921042) | 19 000 ₽ | 5 300+ | Обслуживался, есть коробка. Наработка продолжает расти. |
+| 10 | [A1 mini EU · Иваново](https://www.avito.ru/ivanovo/orgtehnika_i_rashodniki/bambu_lab_a1_mini_3d_printer_8568912030) | 19 500 ₽ | н/д | Заявлен новый запечатанный принтер без восстановления. Проверить документы и гарантию. |
 
-| № | Рынок по цене объявления | Цена | Для работы, порядок проверки | Цена |
-|---:|---|---:|---|---:|
-| 1 | [A1 mini EU · Севастополь](https://www.avito.ru/sevastopol/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_8671746567) | 13 890 ₽ | [A1 EU · Челябинск](https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8573728734) | 16 500 ₽ |
-| 2 | [A1 mini · Братск](https://www.avito.ru/bratsk/orgtehnika_i_rashodniki/3d_printer_bambulab_a1_mini_8705633441) | 14 000 ₽ | [A1 · Саратов](https://www.avito.ru/saratov/orgtehnika_i_rashodniki/bambu_lab_a1_8548010354) | 18 000 ₽ |
-| 3 | [A1 mini · Ишим](https://www.avito.ru/ishim/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_mini_nastolnyy_8639268649) | 15 000 ₽ | [A1 · Санкт-Петербург](https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/bambu_lab_a1_8649230514) | 18 500 ₽ |
-| 4 | [A1 mini · Таганрог](https://www.avito.ru/taganrog/orgtehnika_i_rashodniki/3d_printer_bambulab_a1_mini_8364189752) | 16 400 ₽ | [A1 EU · Снежинск](https://www.avito.ru/snezhinsk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_evro_versiya_8046921042) | 19 000 ₽ |
-| 5 | [A1 EU · Челябинск](https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8573728734) | 16 500 ₽ | [A1 EU · Лесной, МО](https://www.avito.ru/moskovskaya_oblast_lesnoy/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_evropa_8684941162) | 20 000 ₽ |
-| 6 | [A1 mini EU б/у · Мытищи](https://www.avito.ru/mytischi/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_eu-versiya_bu_8601520530) | 17 000 ₽ | [A1 mini EU · Севастополь](https://www.avito.ru/sevastopol/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_8671746567) | 13 890 ₽ |
-| 7 | [A1 mini · Железноводск](https://www.avito.ru/zheleznovodsk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_8685220425) | 17 000 ₽ | [A1 mini · Братск](https://www.avito.ru/bratsk/orgtehnika_i_rashodniki/3d_printer_bambulab_a1_mini_8705633441) | 14 000 ₽ |
-| 8 | [A1 mini · Сергиевск](https://www.avito.ru/sergievsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_mini_8587642846) | 17 055 ₽ | [A1 mini · Ишим](https://www.avito.ru/ishim/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_mini_nastolnyy_8639268649) | 15 000 ₽ |
-| 9 | [A1 · Саратов](https://www.avito.ru/saratov/orgtehnika_i_rashodniki/bambu_lab_a1_8548010354) | 18 000 ₽ | [A1 mini + BMCU 370 б/у · Керчь](https://www.avito.ru/kerch/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_bmcu_370_bu_8598143865) | 19 500 ₽ |
-| 10 | [A1 mini EU · Тюмень](https://www.avito.ru/tyumen/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_eu_versiya_8548131497) | 18 500 ₽ | [A1 mini Combo EU · Кемерово](https://www.avito.ru/kemerovo/orgtehnika_i_rashodniki/bambulab_a1_mini_combo_eu_versiya_8565865668) | 25 000 ₽ |
+На границе десятки также находится [A1 mini EU + BMCU 370 · Керчь](https://www.avito.ru/kerch/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_bmcu_370_bu_8598143865) за 19 500 ₽. Цена совпала с ценой A1 mini из Иваново, но комплектация и состояние различаются.
 
-Рынок упорядочен по цене среди 22 предложений с указанной моделью Bambu Lab, при равенстве по ID. На границе десятки также есть [A1 · Санкт-Петербург](https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/bambu_lab_a1_8649230514) за 18 500 ₽. В списке для работы первыми идут полноразмерные A1 до медианы группы включительно, затем A1 mini до 15 000 ₽ и два отдельных варианта с дополнительной комплектацией. После проверки приоритет получат исправные принтеры с автоматической калибровкой, минимальной ручной настройкой и полной ценой в бюджете.
+## ТОП-10 для работы
 
-## Цены одной страницы
+Сначала идут полноразмерные A1 с привлекательной ценой и понятными условиями. Дальше учтены риск ремонта, комплектация, гарантия и подтверждаемая наработка. Состояние принтеров лично не проверялось.
 
-| Группа по заголовку | Объявлений | Минимум | Медиана | Максимум |
-|---|---:|---:|---:|---:|
-| A1 | 9 | 16 500 ₽ | 20 000 ₽ | 25 000 ₽ |
-| A1 mini без обозначений Combo и BMCU | 10 | 13 890 ₽ | 17 000 ₽ | 19 990 ₽ |
+| № | Модель и район | Цена | Часы | Условия и что проверить |
+|---:|---|---:|---:|---|
+| 1 | [A1 · Саратов](https://www.avito.ru/saratov/orgtehnika_i_rashodniki/bambu_lab_a1_8548010354) | 18 000 ₽ | н/д | Покупка в DNS в июле 2026 года, заявлена действующая гарантия и отличное состояние. Проверить чек, серийный номер и часы. |
+| 2 | [A1 EU · Челябинск](https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8573728734) | 16 500 ₽ | н/д | Продавец заявляет ровную печать. Только принтер. При самовывозе 15 000 ₽, Почтой России не отправляет. |
+| 3 | [A1 EU · Лесной, МО](https://www.avito.ru/moskovskaya_oblast_lesnoy/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_evropa_8684941162) | 20 000 ₽ | 1 400–1 600 | Несколько аппаратов после проекта. Обслужены, коробка, инструменты и катушка. Проверить конкретный экземпляр и цену за него. |
+| 4 | [A1 mini EU · Тюмень](https://www.avito.ru/tyumen/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_eu_versiya_8548131497) | 18 500 ₽ | н/д | По описанию одна тестовая печать, покупка 23 декабря в DNS. Чек, заводской комплект и гарантия, без AMS. Отправка по договорённости. |
+| 5 | [A1 mini EU · Севастополь](https://www.avito.ru/sevastopol/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_8671746567) | 13 890 ₽ | 800 | Продавец сообщает об исправности. Комплект и отправка не описаны. |
+| 6 | [A1 mini EU + BMCU 370 · Керчь](https://www.avito.ru/kerch/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_bmcu_370_bu_8598143865) | 19 500 ₽ | 176 | Заявлены гарантия 5 месяцев, чек и две пластины. На гладкой есть царапины. Нет родной коробки. Проверить смену филамента. |
+| 7 | [A1 mini EU · Пирогово, МО](https://www.avito.ru/mytischi/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_eu-versiya_bu_8601520530) | 17 000 ₽ | 64 | Засор хотэнда устранён, заявлены успешная тестовая печать и гарантия 6 месяцев. Склад в Москве. Для отправки требуется 100 % предоплата, перевозка за счёт покупателя. |
+| 8 | [A1 mini EU · Иваново](https://www.avito.ru/ivanovo/orgtehnika_i_rashodniki/bambu_lab_a1_mini_3d_printer_8568912030) | 19 500 ₽ | н/д | Заявлен новый запечатанный принтер без восстановления. Проверить документы и гарантию. |
+| 9 | [A1 mini · Братск](https://www.avito.ru/bratsk/orgtehnika_i_rashodniki/3d_printer_bambulab_a1_mini_8705633441) | 14 000 ₽ | н/д | Использовался меньше месяца, без AMS. Часы и версию уточнить. |
+| 10 | [A1 EU · Москва](https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_8598059110) | 23 000 ₽ | н/д | Принтер и питание, использовались PLA и PETG. Предпочтителен самовывоз. Отправка только по особой договорённости. |
 
-A1 в Челябинске дешевле медианы девяти A1 на 3 500 ₽ (17,5 %). A1 mini в Севастополе дешевле медианы десяти A1 mini на 3 110 ₽ (18,3 %). Медианы включают сами лоты. Независимость продавцов, комплектность и состояние не проверены. Выборка ограничена одной страницей и верхним порогом цены.
+## Остальные предложения
 
-## Что проверить
+Следующие четыре карточки входят в сравнение цен. Они уступили в рабочем рейтинге из-за наработки, версии или условий продажи.
 
-- У [A1 EU · Челябинск](https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8573728734) и [A1 · Саратов](https://www.avito.ru/saratov/orgtehnika_i_rashodniki/bambu_lab_a1_8548010354) выяснить цену за целый принтер, наработку, состояние стола и возможность тестовой печати.
-- У [A1 mini + BMCU 370 б/у · Керчь](https://www.avito.ru/kerch/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_bmcu_370_bu_8598143865) за 19 500 ₽ и [A1 mini Combo EU · Кемерово](https://www.avito.ru/kemerovo/orgtehnika_i_rashodniki/bambulab_a1_mini_combo_eu_versiya_8565865668) за 25 000 ₽ сверить состав комплекта, совместную работу и обязательные доплаты.
-- У [P1S CN б/у · Брянск](https://www.avito.ru/bryansk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_p1s_cn_bu_7772581997) за 24 000 ₽ проверить региональную версию, условия подключения и привязку к учётной записи.
-- У объявлений за [10 000 ₽](https://www.avito.ru/sverdlovskaya_oblast_beloyarskiy/orgtehnika_i_rashodniki/3d_prmnter_8204953083) и [15 000 ₽](https://www.avito.ru/taganrog/orgtehnika_i_rashodniki/3d_printer_8618411661) определить модель. [Minibot 2.0](https://www.avito.ru/kaliningrad/orgtehnika_i_rashodniki/3d-printer_minibot_2.0_s_rashodnikami_8627335526) учтён отдельно как альтернатива.
+| Модель и район | Цена | Условия |
+|---|---:|---|
+| [A1 EU · Снежинск](https://www.avito.ru/snezhinsk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_evro_versiya_8046921042) | 19 000 ₽ | Обслуживался, есть коробка. Наработка продолжает расти. |
+| [P1S CN · Брянск](https://www.avito.ru/bryansk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_p1s_cn_bu_7772581997) | 24 000 ₽ | Цена за один из партии 14 штук. При самовывозе 22 500 ₽. За отправку через Авито указано 24 000 ₽ за аппарат. Гарантия истекла. Для приложения продавец указывает китайский аккаунт. |
+| [A1 mini CN · Железноводский](https://www.avito.ru/zheleznovodsk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_8685220425) | 17 000 ₽ | Китайская версия. Заявлена исправность, условия подключения и наработка неизвестны. |
+| [A1 mini · Сергиевск](https://www.avito.ru/sergievsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_mini_8587642846) | 17 055 ₽ | Дополнительный стол и инструменты. При отправке продавец прибавляет 1 000 ₽, получается 18 055 ₽ без учёта тарифа перевозчика. |
 
-[Очередь на 25 карточек](check.txt) · [Реестр](registry.json) · [Состояние проверки](state.json) · [Следующая партия со страницы 2](scan.txt)
+## Вне обоих рейтингов
 
-Следующая партия рассчитана на 100 строк с теми же двумя фильтрами. Проверить фактический номер страницы, параметры формы и совпадения ID с первой партией. Файл задания не подтверждает переход. Квитанция первой партии — `56c166cc-4b9c-4fa3-a3cb-975238cdb8ed`.
+| Модель и район | Цена в карточке | Причина |
+|---|---:|---|
+| [A1 · Санкт-Петербург](https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/bambu_lab_a1_8649230514) | 18 500 ₽ | Нужна замена мотора Y. Уже заменены две платы, стол, термистор и натяжители. |
+| [A1 mini · Ишим](https://www.avito.ru/ishim/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_mini_nastolnyy_8639268649) | 15 000 ₽ | В поле состояния указан новый, в тексте б/у, 3–4 недели. До уточнения исключён. |
+| [A1 mini Combo EU · Металлплощадка](https://www.avito.ru/kemerovo/orgtehnika_i_rashodniki/bambulab_a1_mini_combo_eu_versiya_8565865668) | 25 000 ₽ | Указан Combo, домашняя печать. Состав комплекта не перечислен, наличие AMS lite отдельно не подтверждено. |
+| [A1 mini · Таганрог](https://www.avito.ru/taganrog/orgtehnika_i_rashodniki/3d_printer_bambulab_a1_mini_8364189752) | 16 400 ₽ | В карточке 16 400 ₽, в тексте 15 000 ₽. Только принтер, без коробки. Самовывоз или Яндекс Доставка. |
+| [A1 mini EU · Северодвинск](https://www.avito.ru/severodvinsk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_evropa_7983357737) | 19 990 ₽ | Указан новый, но описание упоминает восстановленные принтеры. Уточнить статус данного экземпляра. BMCU за дополнительные 4 000 ₽. |
+| [A1 · Москва](https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_8495736874) | 22 000 ₽ | Без AMS. Цена не включает комиссию, итоговая сумма неизвестна. |
+| [A1 · Сыктывкар](https://www.avito.ru/syktyvkar/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_8575748078) | 23 300 ₽ | Продавец сообщает о стуке по оси Z. Причина не установлена. |
+| [A1 · Октябрьский, МО](https://www.avito.ru/moskovskaya_oblast_oktyabrskiy/orgtehnika_i_rashodniki/3d_printer_bambulab_a1_8673498625) | 25 000 ₽ | Указано только новое состояние. Документы и комплект не описаны. |
+| [Модели не указаны · Мезенское](https://www.avito.ru/sverdlovskaya_oblast_beloyarskiy/orgtehnika_i_rashodniki/3d_prmnter_8204953083) | 10 000 ₽ | Цена за два устройства, требующие доработки. Продавец указывает неисправности. |
+| [Модель не указана · Таганрог](https://www.avito.ru/taganrog/orgtehnika_i_rashodniki/3d_printer_8618411661) | 15 000 ₽ | Периодически возникает ошибка скорости вентилятора. Модель не подтверждена. |
+| [Fulcrum Minibot 2.0 · Ново-Дорожный](https://www.avito.ru/kaliningrad/orgtehnika_i_rashodniki/3d-printer_minibot_2.0_s_rashodnikami_8627335526) | 5 800 ₽ | В описании указана другая марка. Автоматическая калибровка не подтверждена. В рейтинги Bambu Lab не входит. |
+
+## История и следующая партия
+
+В первой выдаче сохранены 50 уникальных объявлений, включая 25 позиций с расходниками и аксессуарами. Проверка 25 карточек дополнила существующие записи. Всего 75 наблюдений по 50 ID. Квитанция выдачи — `56c166cc-4b9c-4fa3-a3cb-975238cdb8ed`, квитанция карточек — `3c725eec-d8dc-4f6b-911b-933d8c12cc90`.
+
+Цель сбора остаётся 150 уникальных объявлений. На странице 1 расширение отклонило два варианта перехода по признаку `category`. В следующем задании задан старт со страницы 2 с теми же фильтрами и лимит 100 строк. После получения отчёта проверить фактическую первую страницу, фильтры и пересечения ID с реестром.
+
+[Реестр](registry.json) · [Результаты проверки и история рейтингов](state.json) · [Задание со страницы 2](scan.txt) · [Первоначальная оценка по заголовкам](https://github.com/MaksimUnimax/AVITO/blob/42713c312d50245781446255722bec272417ee68/market/3d-printers/README.md)
