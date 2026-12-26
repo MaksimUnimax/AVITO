@@ -968,6 +968,87 @@
       "idex_title_count": 0,
       "bambu_title_count": 20,
       "comment": "Регион и категория совпали. Все суммы в диапазоне. Поле слов в описании содержит IDEX, применение к результатам не подтверждено. В отчёте нет описаний. Охват двухголовочных моделей не установлен."
+    },
+    "e44a0e96-b313-424a-ad8d-02f1d8982ade": {
+      "when": "2026-12-26T11:37:50.995Z",
+      "requested": 50,
+      "complete": false,
+      "scanned": 16,
+      "firstPage": 1,
+      "lastPage": 1,
+      "pages": 1,
+      "filters": [
+        {
+          "label": "Sovol",
+          "marker": "params[197063]/multiselect-button-checkbox(22627197)/22627197",
+          "value": true
+        },
+        {
+          "label": "Цена до",
+          "marker": "price-to/input",
+          "value": "25000"
+        }
+      ],
+      "excludedByPrice": 8,
+      "duplicates": 0,
+      "skipped": 0,
+      "pagination": [
+        {
+          "added": 8,
+          "duplicates": 0,
+          "excluded": 8,
+          "old": 0,
+          "page": 1,
+          "rejected": {},
+          "scanned": 16,
+          "skipped": 0,
+          "via": ""
+        }
+      ],
+      "reason": "перелистывание отключено",
+      "category": "3D-принтеры",
+      "historySkipped": 0,
+      "stage": "listing",
+      "status": "brand_and_budget_confirmed_first_page",
+      "intended_scope": "Две отдельные головки, вся Россия, Sovol, до 25 000 ₽ за полный принтер",
+      "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+      "url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery/sovol-ASgBAgICA0SoAoQKhMQX3qWaA46HGPqNyhU?f=ASgBAgECA0SoAoQKhMQX3qWaA46HGPqNyhUBRcaaDBV7ImZyb20iOjAsInRvIjoyNTAwMH0",
+      "ids": [
+        "8538101716",
+        "8411571862",
+        "8509535029",
+        "8144564564",
+        "7844925656",
+        "8703577695",
+        "8282321593",
+        "8553397269"
+      ],
+      "existing_ids": 0,
+      "new_ids": 8,
+      "changed_prices": 0,
+      "price_changes": [],
+      "unchanged_observations": {},
+      "include_as_dual_head": false,
+      "confirmed_dual_head_count": 0,
+      "description_count": 0,
+      "idex_title_count": 0,
+      "bambu_title_count": 0,
+      "sv04_title_count": 0,
+      "not_printers": [
+        "8538101716",
+        "8411571862",
+        "8509535029",
+        "8282321593",
+        "8553397269"
+      ],
+      "single_extruder_stock_models": [
+        "7844925656",
+        "8703577695"
+      ],
+      "needs_detail": [
+        "8144564564"
+      ],
+      "comment": "Подтверждена выдача по марке и цене на первой странице. Описаний нет. Московский лот требует проверки модели и комплектации. Версия расширения и последовательность действий в отчёте не указаны."
     }
   },
   "listings": {
@@ -5619,6 +5700,142 @@
           "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
           "rubles": 37500,
           "title": "3D принтер Bambu lab A2L в Челябинске",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8538101716": {
+      "url": "https://www.avito.ru/sterlitamak/orgtehnika_i_rashodniki/sushilka_dlya_filamenta_sovol_3d_sh01_8538101716",
+      "title": "Сушилка для филамента Sovol 3D SH01",
+      "classification": "сушилка",
+      "model_from_title": "SH01",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:37:50.235Z",
+          "receipt": "e44a0e96-b313-424a-ad8d-02f1d8982ade",
+          "rubles": 3000,
+          "title": "Сушилка для филамента Sovol 3D SH01",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8411571862": {
+      "url": "https://www.avito.ru/nizhniy_novgorod/orgtehnika_i_rashodniki/datchik_nalichiya_filamenta_sovol_sv08_original_8411571862",
+      "title": "Датчик наличия филамента Sovol SV08, оригинал",
+      "classification": "датчик филамента",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:37:50.235Z",
+          "receipt": "e44a0e96-b313-424a-ad8d-02f1d8982ade",
+          "rubles": 1608,
+          "title": "Датчик наличия филамента Sovol SV08, оригинал",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8509535029": {
+      "url": "https://www.avito.ru/detchino/orgtehnika_i_rashodniki/originalnaya_materinskaya_plata_sovol_sv08_8509535029",
+      "title": "Оригинальная материнская плата Sovol SV08",
+      "classification": "материнская плата",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:37:50.235Z",
+          "receipt": "e44a0e96-b313-424a-ad8d-02f1d8982ade",
+          "rubles": 6000,
+          "title": "Оригинальная материнская плата Sovol SV08",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8144564564": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_8144564564",
+      "title": "3D принтер",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:37:50.235Z",
+          "receipt": "e44a0e96-b313-424a-ad8d-02f1d8982ade",
+          "rubles": 25000,
+          "title": "3D принтер",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "7844925656": {
+      "url": "https://www.avito.ru/perm/orgtehnika_i_rashodniki/3d_printer_sovol_sv06_7844925656",
+      "title": "3D принтер sovol Sv06",
+      "classification": "Sovol",
+      "model_from_title": "SV06",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:37:50.236Z",
+          "receipt": "e44a0e96-b313-424a-ad8d-02f1d8982ade",
+          "rubles": 18000,
+          "title": "3D принтер sovol Sv06",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8703577695": {
+      "url": "https://www.avito.ru/tolyatti/orgtehnika_i_rashodniki/3d-printer_sovol_sv06_ace_8703577695",
+      "title": "3D-принтер Sovol SV06 ace",
+      "classification": "Sovol",
+      "model_from_title": "SV06 ACE",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:37:50.236Z",
+          "receipt": "e44a0e96-b313-424a-ad8d-02f1d8982ade",
+          "rubles": 21810,
+          "title": "3D-принтер Sovol SV06 ace",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8282321593": {
+      "url": "https://www.avito.ru/kosterevo/orgtehnika_i_rashodniki/3d_ruchka_prakticheski_novaya_8282321593",
+      "title": "3D ручка практически новая",
+      "classification": "3D-ручка",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:37:50.236Z",
+          "receipt": "e44a0e96-b313-424a-ad8d-02f1d8982ade",
+          "rubles": 200,
+          "title": "3D ручка практически новая",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8553397269": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/sovol_sh01_sushilka_8553397269",
+      "title": "Sovol SH01 Сушилка",
+      "classification": "сушилка",
+      "model_from_title": "SH01",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:37:50.237Z",
+          "receipt": "e44a0e96-b313-424a-ad8d-02f1d8982ade",
+          "rubles": 3500,
+          "title": "Sovol SH01 Сушилка",
           "status": "Выдача",
           "dual_head_verified": false
         }

@@ -1,0 +1,13 @@
+WEB_HANDS_V3
+Режим: AVITO_UI
+Очередь:
+https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_8144564564
+https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_8272142746
+https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_8020609140
+https://www.avito.ru/novosibirsk/orgtehnika_i_rashodniki/prodam_zd_printer_8568081260
+https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_8705093741
+https://www.avito.ru/kurgan/orgtehnika_i_rashodniki/3d_printer_8545875894
+https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_8553796493
+https://www.avito.ru/samara/orgtehnika_i_rashodniki/3d_printer_8595792461
+https://www.avito.ru/tula/orgtehnika_i_rashodniki/3d_printer_8550083449
+END_WEB_HANDS
