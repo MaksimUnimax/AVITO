@@ -680,6 +680,294 @@
         ],
         "added_from_page_2": 0
       }
+    },
+    "564c21fe-9975-4fe4-9551-608c59f2c65c": {
+      "when": "2026-12-26T10:38:19.906Z",
+      "requested": 150,
+      "complete": false,
+      "scanned": 58,
+      "firstPage": 1,
+      "lastPage": 1,
+      "pages": 1,
+      "filters": [
+        {
+          "label": "Цена от",
+          "marker": "price-from/input",
+          "value": "20000"
+        },
+        {
+          "label": "Цена до",
+          "marker": "price-to/input",
+          "value": "50000"
+        },
+        {
+          "label": "Что-то важное для вас",
+          "marker": "params[149569]/input",
+          "value": "IDEX"
+        }
+      ],
+      "excludedByPrice": 8,
+      "duplicates": 0,
+      "skipped": 0,
+      "pagination": [
+        {
+          "added": 50,
+          "duplicates": 0,
+          "excluded": 8,
+          "old": 0,
+          "page": 1,
+          "rejected": {},
+          "scanned": 58,
+          "skipped": 0,
+          "via": ""
+        }
+      ],
+      "reason": "перелистывание отключено",
+      "category": "3D-принтеры",
+      "historySkipped": 0,
+      "stage": "listing",
+      "status": "target_filter_unverified",
+      "intended_scope": "Две отдельные головки, вся Россия, 20 000–50 000 ₽",
+      "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+      "ids": [
+        "8143612894",
+        "7772581997",
+        "8618736595",
+        "8545865047",
+        "8214192980",
+        "8497231148",
+        "8568272911",
+        "8599674143",
+        "8528676776",
+        "8495736874",
+        "8416257974",
+        "8291658275",
+        "8543805050",
+        "8410809639",
+        "8684941162",
+        "8379980391",
+        "8537312371",
+        "8548644664",
+        "8598059110",
+        "8519049070",
+        "8568081260",
+        "8599112712",
+        "8642410607",
+        "8573042518",
+        "8454344572",
+        "8533737756",
+        "8416619444",
+        "8612987617",
+        "7816804690",
+        "8569562270",
+        "8643645359",
+        "8409889900",
+        "8565865668",
+        "8597854934",
+        "8639908195",
+        "8649419816",
+        "8578308316",
+        "8247760514",
+        "8542189342",
+        "8041645181",
+        "8456482418",
+        "8501393143",
+        "8398324069",
+        "7603183836",
+        "8599473203",
+        "8573678824",
+        "8587415551",
+        "8525906676",
+        "8272142746",
+        "8178842598"
+      ],
+      "existing_ids": 29,
+      "new_ids": 21,
+      "changed_prices": 1,
+      "price_changes": [
+        {
+          "id": "8272142746",
+          "before": 24500,
+          "after": 25000,
+          "prior_receipt": "5593d305-c22e-424e-8437-dcaf8035d7ed"
+        }
+      ],
+      "unchanged_observations": {
+        "8143612894": {
+          "timestamp": "2026-12-26T10:38:19.175Z",
+          "rubles": 25999,
+          "title": "3D-принтер Bambu Lab A1 (EU) Refurbished",
+          "status": "Выдача"
+        },
+        "7772581997": {
+          "timestamp": "2026-12-26T10:38:19.175Z",
+          "rubles": 24000,
+          "title": "3D принтер Bambu Lab P1S CN б/у",
+          "status": "Выдача"
+        },
+        "8618736595": {
+          "timestamp": "2026-12-26T10:38:19.176Z",
+          "rubles": 20000,
+          "title": "3D-принтер Creality K1C 2025 закрытый корпус",
+          "status": "Выдача"
+        },
+        "8214192980": {
+          "timestamp": "2026-12-26T10:38:19.176Z",
+          "rubles": 25800,
+          "title": "3D-принтер Bambu Lab A1 (EU)",
+          "status": "Выдача"
+        },
+        "8599674143": {
+          "timestamp": "2026-12-26T10:38:19.177Z",
+          "rubles": 24990,
+          "title": "Flashforge ad5x 3D принтер",
+          "status": "Выдача"
+        },
+        "8528676776": {
+          "timestamp": "2026-12-26T10:38:19.178Z",
+          "rubles": 22599,
+          "title": "3D принтер anycubic cobra 3 combo",
+          "status": "Выдача"
+        },
+        "8495736874": {
+          "timestamp": "2026-12-26T10:38:19.178Z",
+          "rubles": 22000,
+          "title": "3D принтер bambu lab А1",
+          "status": "Выдача"
+        },
+        "8416257974": {
+          "timestamp": "2026-12-26T10:38:19.178Z",
+          "rubles": 39999,
+          "title": "3Д принтер Bambu Lab A2L в наличии",
+          "status": "Выдача"
+        },
+        "8291658275": {
+          "timestamp": "2026-12-26T10:38:19.179Z",
+          "rubles": 24800,
+          "title": "Константину Комплект для получения нити из",
+          "status": "Выдача"
+        },
+        "8684941162": {
+          "timestamp": "2026-12-26T10:38:19.179Z",
+          "rubles": 20000,
+          "title": "3D-принтер Bambu Lab A1 (Европа)",
+          "status": "Выдача"
+        },
+        "8537312371": {
+          "timestamp": "2026-12-26T10:38:19.180Z",
+          "rubles": 26190,
+          "title": "3D принтер bambu lab a1. EU версия",
+          "status": "Выдача"
+        },
+        "8548644664": {
+          "timestamp": "2026-12-26T10:38:19.180Z",
+          "rubles": 25000,
+          "title": "3D принтер Creality K1C 2025",
+          "status": "Выдача"
+        },
+        "8598059110": {
+          "timestamp": "2026-12-26T10:38:19.181Z",
+          "rubles": 23000,
+          "title": "3D-принтер Bambu Lab A1",
+          "status": "Выдача"
+        },
+        "8519049070": {
+          "timestamp": "2026-12-26T10:38:19.181Z",
+          "rubles": 20900,
+          "title": "Новая Система многоцветной печати Creality CFS-С",
+          "status": "Выдача"
+        },
+        "8568081260": {
+          "timestamp": "2026-12-26T10:38:19.181Z",
+          "rubles": 20000,
+          "title": "Продам зd Принтер",
+          "status": "Выдача"
+        },
+        "8599112712": {
+          "timestamp": "2026-12-26T10:38:19.182Z",
+          "rubles": 21500,
+          "title": "3D-принтер Elegoo Neptune 4 max 420x420x480",
+          "status": "Выдача"
+        },
+        "8416619444": {
+          "timestamp": "2026-12-26T10:38:19.183Z",
+          "rubles": 39500,
+          "title": "3Д принтер Bambu Lab A1 Combo в наличии",
+          "status": "Выдача"
+        },
+        "7816804690": {
+          "timestamp": "2026-12-26T10:38:19.184Z",
+          "rubles": 27900,
+          "title": "3D принтер bambu lab a1 (новый) европейская версия",
+          "status": "Выдача"
+        },
+        "8569562270": {
+          "timestamp": "2026-12-26T10:38:19.184Z",
+          "rubles": 20500,
+          "title": "3D принтер creality sparkx i7",
+          "status": "Выдача"
+        },
+        "8409889900": {
+          "timestamp": "2026-12-26T10:38:19.185Z",
+          "rubles": 39490,
+          "title": "В наличии 3D принтер Bambu Lab А1 Combo EU",
+          "status": "Выдача"
+        },
+        "8565865668": {
+          "timestamp": "2026-12-26T10:38:19.185Z",
+          "rubles": 25000,
+          "title": "Bambulab a1 mini combo eu версия",
+          "status": "Выдача"
+        },
+        "8649419816": {
+          "timestamp": "2026-12-26T10:38:19.186Z",
+          "rubles": 23000,
+          "title": "3D принтер qidi Q1 Pro",
+          "status": "Выдача"
+        },
+        "8578308316": {
+          "timestamp": "2026-12-26T10:38:19.186Z",
+          "rubles": 20000,
+          "title": "3D сканер Creality Lizard premium",
+          "status": "Выдача"
+        },
+        "8041645181": {
+          "timestamp": "2026-12-26T10:38:19.187Z",
+          "rubles": 25950,
+          "title": "3D принтер Bambu lab a1 EU версия",
+          "status": "Выдача"
+        },
+        "8599473203": {
+          "timestamp": "2026-12-26T10:38:19.189Z",
+          "rubles": 20931,
+          "title": "3D принтер Creality Hi combo RU cfs",
+          "status": "Выдача"
+        },
+        "8587415551": {
+          "timestamp": "2026-12-26T10:38:19.189Z",
+          "rubles": 21000,
+          "title": "Anycubic wash and cure 3 max",
+          "status": "Выдача"
+        },
+        "8525906676": {
+          "timestamp": "2026-12-26T10:38:19.189Z",
+          "rubles": 20500,
+          "title": "3D принтер FlashForge adventurer 5m",
+          "status": "Выдача"
+        },
+        "8178842598": {
+          "timestamp": "2026-12-26T10:38:19.190Z",
+          "rubles": 21000,
+          "title": "3D принтер bambu lab a1",
+          "status": "Выдача"
+        }
+      },
+      "include_as_dual_head": false,
+      "confirmed_dual_head_count": 0,
+      "description_count": 0,
+      "idex_title_count": 0,
+      "bambu_title_count": 20,
+      "comment": "Регион и категория совпали. Все суммы в диапазоне. Поле слов в описании содержит IDEX, применение к результатам не подтверждено. В отчёте нет описаний. Охват двухголовочных моделей не установлен."
     }
   },
   "listings": {
@@ -4310,6 +4598,15 @@
           "rubles": 24500,
           "title": "3D принтер",
           "status": "Выдача"
+        },
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.190Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 25000,
+          "title": "3D принтер",
+          "status": "Выдача",
+          "dual_head_verified": false
         }
       ]
     },
@@ -4967,6 +5264,363 @@
           "title": "В наличии 3D принтер Bambu Lab А1 Combo EU",
           "status": "Выдача",
           "scope_mismatch": true
+        }
+      ]
+    },
+    "8545865047": {
+      "url": "https://www.avito.ru/odintsovo/orgtehnika_i_rashodniki/nastolnyy_lazernyy_graver_creality_falkon_2_12w_8545865047",
+      "title": "Настольный лазерный гравер creality falkon 2 12W",
+      "classification": "расходники, комплектующие, услуги, другое оборудование",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.176Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 35000,
+          "title": "Настольный лазерный гравер creality falkon 2 12W",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8497231148": {
+      "url": "https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_novyy_8497231148",
+      "title": "3D принтер Bambu lab a1 новый",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.177Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 29999,
+          "title": "3D принтер Bambu lab a1 новый",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8568272911": {
+      "url": "https://www.avito.ru/chita/orgtehnika_i_rashodniki/anycubic_cobra_s1_combo_ams_8568272911",
+      "title": "Anycubic cobra s1 combo ams",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": "Anycubic Cobra S1 Combo",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.177Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 35000,
+          "title": "Anycubic cobra s1 combo ams",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8543805050": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d-printer_creality_i7_nano_combo_8543805050",
+      "title": "3D-принтер Creality i7 nano Combo",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": "Creality i7 nano Combo",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.179Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 32999,
+          "title": "3D-принтер Creality i7 nano Combo",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8410809639": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_mini_combo_eu_v_nalichii_8410809639",
+      "title": "3D принтер Bambu Lab А1 Mini Combo EU в наличии",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 Mini Combo EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.179Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 29990,
+          "title": "3D принтер Bambu Lab А1 Mini Combo EU в наличии",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8379980391": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_combo_eu_8379980391",
+      "title": "3D-принтер Bambu Lab A1 Combo EU",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 Combo EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.180Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 38900,
+          "title": "3D-принтер Bambu Lab A1 Combo EU",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8642410607": {
+      "url": "https://www.avito.ru/miass/orgtehnika_i_rashodniki/3d_printer_bambulab_a1_8642410607",
+      "title": "3D принтер бамбулаб a1",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.182Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 20000,
+          "title": "3D принтер бамбулаб a1",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8573042518": {
+      "url": "https://www.avito.ru/himki/orgtehnika_i_rashodniki/3d-printer_creality_k2_combo_8573042518",
+      "title": "3D-принтер Creality K2 Combo",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": "Creality K2 Combo",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.182Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 49990,
+          "title": "3D-принтер Creality K2 Combo",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8454344572": {
+      "url": "https://www.avito.ru/odintsovo/orgtehnika_i_rashodniki/lazernyy_graver_ortur_f10_8454344572",
+      "title": "Лазерный гравер ortur F10",
+      "classification": "расходники, комплектующие, услуги, другое оборудование",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.183Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 40000,
+          "title": "Лазерный гравер ortur F10",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8533737756": {
+      "url": "https://www.avito.ru/anapa/orgtehnika_i_rashodniki/3d-printer_elegoo_saturn_4_ultra_16k_8533737756",
+      "title": "3D-принтер Elegoo Saturn 4 ultra 16K",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": "Elegoo Saturn 4 Ultra",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.183Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 38000,
+          "title": "3D-принтер Elegoo Saturn 4 ultra 16K",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8612987617": {
+      "url": "https://www.avito.ru/petrozavodsk/orgtehnika_i_rashodniki/3d-printer_flashforge_adventurer_5m_8612987617",
+      "title": "3D-принтер Flashforge Adventurer 5M",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.183Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 25125,
+          "title": "3D-принтер Flashforge Adventurer 5M",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8643645359": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d-printer_flashforge_adventurer_5m_pro_8643645359",
+      "title": "3D-принтер Flashforge Adventurer 5M Pro",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": "FlashForge Adventurer 5M Pro",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.184Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 26890,
+          "title": "3D-принтер Flashforge Adventurer 5M Pro",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8597854934": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_creality_k1c_2025_euru_8597854934",
+      "title": "3D принтер creality k1c 2025 EU/RU",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": "Creality K1C 2025",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.185Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 25000,
+          "title": "3D принтер creality k1c 2025 EU/RU",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8639908195": {
+      "url": "https://www.avito.ru/kavalerovo/orgtehnika_i_rashodniki/3d-printer_creality_k1_max_8639908195",
+      "title": "3D-принтер Creality K1 Max",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": "Creality K1 Max",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.186Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 30000,
+          "title": "3D-принтер Creality K1 Max",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8247760514": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_qidi_q2_8247760514",
+      "title": "3Д Принтер Qidi q2",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": "QIDI Q2",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.186Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 42000,
+          "title": "3Д Принтер Qidi q2",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8542189342": {
+      "url": "https://www.avito.ru/donetsk/orgtehnika_i_rashodniki/anycubic_kobra_3_max_8542189342",
+      "title": "Anycubic kobra 3 MAX",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": "Anycubic Kobra 3 Max",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.187Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 37000,
+          "title": "Anycubic kobra 3 MAX",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8456482418": {
+      "url": "https://www.avito.ru/moskovskaya_oblast_oktyabrskiy/orgtehnika_i_rashodniki/3d_printer_creality_hi_combo_8456482418",
+      "title": "3D принтер creality hi combo",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": "Creality Hi Combo",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.187Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 28000,
+          "title": "3D принтер creality hi combo",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8501393143": {
+      "url": "https://www.avito.ru/magnitogorsk/orgtehnika_i_rashodniki/3d_printer_8501393143",
+      "title": "3D принтер",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.188Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 45000,
+          "title": "3D принтер",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8398324069": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a1_eu_v_nalichii_8398324069",
+      "title": "3D принтер Bambu Lab А1 EU в наличии",
+      "classification": "Bambu Lab",
+      "model_from_title": "A1 EU",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.188Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 25900,
+          "title": "3D принтер Bambu Lab А1 EU в наличии",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "7603183836": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/dtf_printer_a3_1410_l18050_r1900_7603183836",
+      "title": "DTF принтер A3+ 1410, L18050, R1900",
+      "classification": "расходники, комплектующие, услуги, другое оборудование",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.188Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 50000,
+          "title": "DTF принтер A3+ 1410, L18050, R1900",
+          "status": "Выдача",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8573678824": {
+      "url": "https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d_printer_bambu_lab_a2l_v_chelyabinske_8573678824",
+      "title": "3D принтер Bambu lab A2L в Челябинске",
+      "classification": "Bambu Lab",
+      "model_from_title": "A2L",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T10:38:19.189Z",
+          "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
+          "rubles": 37500,
+          "title": "3D принтер Bambu lab A2L в Челябинске",
+          "status": "Выдача",
+          "dual_head_verified": false
         }
       ]
     }

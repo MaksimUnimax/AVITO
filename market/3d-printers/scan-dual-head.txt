@@ -1,11 +1,2 @@
-WEB_HANDS_V3
-Режим: AVITO_UI
-Категория: 3D-принтеры
-Фильтры:
-price-from/input = 20000
-price-to/input = 50000
-params[149569]/input = IDEX
-Количество: 150
-Со страницы: 1
-Листать страницы: нет
-END_WEB_HANDS
+Архив. Выдача от 26.12.2026 не подтвердила применение условия IDEX. Активного задания нет.
+https://github.com/MaksimUnimax/AVITO/blob/90f0136ce6c6fdae9646c48330317708755434b9/market/3d-printers/scan-dual-head.txt
