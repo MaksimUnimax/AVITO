@@ -2076,7 +2076,20 @@
     "paginate": true,
     "dedupe_with": "5593d305-c22e-424e-8437-dcaf8035d7ed",
     "note": "На четвёртой странице добавлены только первые два объявления. Повторно читать с четвёртой страницы, сверить все ID с реестром.",
-    "issued_on": "2026-12-26"
+    "issued_on": "2026-12-26",
+    "category": "3D-принтеры",
+    "command_file": "scan.txt",
+    "region": "Вся Россия",
+    "condition": "любое",
+    "price_from": null,
+    "query": null,
+    "brands": [],
+    "description": null,
+    "mode": "AVITO_UI",
+    "issued_for_version": "3.3.3",
+    "live_verified": false,
+    "previous_command_ref": "8fb48b487617df3f3a7a44cd1954e8c6317a9852",
+    "verify": "Продолжение общей выдачи. Чистый адрес /all/ без марки, прежнего запроса и выбранных производителей. Только поле верхней цены 25 000 ₽. Сверить первую фактически прочитанную страницу 4, дальнейшие номера и условия. Дедупликация по всему реестру. Среди общих результатов искать в том числе две отдельные головки при незаполненной или ошибочной марке."
   },
   "current_queue": {
     "based_on": "5593d305-c22e-424e-8437-dcaf8035d7ed",
@@ -2426,7 +2439,7 @@
       }
     ],
     "work": [],
-    "remaining": "Snapmaker, другие марки и лоты без производителя. Состояние Climber 7 из Реутова требует новых данных. Полнота выдач Sovol, FlashForge, BCN3D и Raise3D не установлена. После расхождения марки XTLW с полем FlashForge учитывать случаи неверной маркировки.",
+    "remaining": "Продолжить общий сбор с четвёртой страницы без ограничения марки. Проверить по моделям и описаниям, исключать подачу разного цвета через одно сопло. В рабочем рейтинге от 20 000 до 25 000 ₽ без Mini. Snapmaker пропущен по сообщению пользователя. Для Climber 7 по-прежнему нужны сведения о конкретном экземпляре.",
     "attempts": [
       {
         "status": "failed_before_write",
@@ -2904,31 +2917,60 @@
         "needs_detail": [],
         "complete": false,
         "reason": "перелистывание отключено"
+      },
+      {
+        "status": "closed_by_user_no_receipt",
+        "issued_on": "2026-12-26",
+        "category": "3D-принтеры",
+        "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+        "command_file": "scan-dual-head.txt",
+        "region": "Вся Россия",
+        "condition": "любое",
+        "price_from": null,
+        "price_to": 25000,
+        "query": null,
+        "brands": [
+          "Snapmaker"
+        ],
+        "brand_filter": "params[197063]/multiselect-button-checkbox(22627196)/22627196",
+        "description": null,
+        "start": 1,
+        "paginate": false,
+        "target": 50,
+        "mode": "AVITO_UI",
+        "issued_for_version": "3.3.3",
+        "live_verified": false,
+        "verify": "Чистый общероссийский раздел без пути Raise3D, старого запроса и выбранной марки. Сверить путь, раздел, фильтры, цену и фактическую выдачу. Проверить Snapmaker J1, J1s и другие подходящие модели по карточкам. Подтвердить две рабочие головки, марку, полную цену и совместимость с PETG. Отделить сменные модули, запчасти, услуги и авансы. Сверить ID со всем реестром.",
+        "command_ref": "8fb48b487617df3f3a7a44cd1954e8c6317a9852",
+        "receipt": null,
+        "note": "По сообщению пользователя, подходящих вариантов в этом ценовом диапазоне нет. Перейти к следующему поиску. Квитанция Snapmaker не поступала, число просмотренных строк и полнота выдачи неизвестны. В реестр ничего не добавлено."
       }
     ],
     "next_scan": {
       "status": "issued",
+      "start": 4,
+      "target": 150,
+      "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+      "brand_filter": null,
+      "price_to": 25000,
+      "paginate": true,
+      "dedupe_with": "5593d305-c22e-424e-8437-dcaf8035d7ed",
+      "note": "Одно задание на продолжение общей выдачи. Тот же отчёт используется для поиска двухголовочных моделей, включая аппараты с ошибочно указанной маркой. Не выполнять дважды.",
       "issued_on": "2026-12-26",
       "category": "3D-принтеры",
-      "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
       "command_file": "scan-dual-head.txt",
       "region": "Вся Россия",
       "condition": "любое",
       "price_from": null,
-      "price_to": 25000,
       "query": null,
-      "brands": [
-        "Snapmaker"
-      ],
-      "brand_filter": "params[197063]/multiselect-button-checkbox(22627196)/22627196",
+      "brands": [],
       "description": null,
-      "start": 1,
-      "paginate": false,
-      "target": 50,
       "mode": "AVITO_UI",
       "issued_for_version": "3.3.3",
       "live_verified": false,
-      "verify": "Чистый общероссийский раздел без пути Raise3D, старого запроса и выбранной марки. Сверить путь, раздел, фильтры, цену и фактическую выдачу. Проверить Snapmaker J1, J1s и другие подходящие модели по карточкам. Подтвердить две рабочие головки, марку, полную цену и совместимость с PETG. Отделить сменные модули, запчасти, услуги и авансы. Сверить ID со всем реестром."
+      "previous_command_ref": "8fb48b487617df3f3a7a44cd1954e8c6317a9852",
+      "verify": "Продолжение общей выдачи. Чистый адрес /all/ без марки, прежнего запроса и выбранных производителей. Только поле верхней цены 25 000 ₽. Сверить первую фактически прочитанную страницу 4, дальнейшие номера и условия. Дедупликация по всему реестру. Среди общих результатов искать в том числе две отдельные головки при незаполненной или ошибочной марке.",
+      "shared_with": "next_scan"
     },
     "rules": "../WEB_HANDS_SEARCH.md",
     "work_min_price": 20000,
