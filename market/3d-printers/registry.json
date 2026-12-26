@@ -1288,6 +1288,75 @@
         "8177936427"
       ],
       "comment": "Подтверждена первая страница с верхней ценой 25 000 ₽ и путём /all/…/3d_printery/flashforge. Среди объявлений есть XTLW Climber 7. Сработал лимит 50, переход не запрашивался. Два элемента навигации отклонены по пути категории. Это не исключения объявлений. Наличие второй страницы не установлено."
+    },
+    "0e9cfde5-205e-42fa-b39c-d7cede05d639": {
+      "when": "2026-12-26T12:00:51.467Z",
+      "stage": "detail",
+      "status": "done",
+      "ids": [
+        "8276919736",
+        "8378703319",
+        "8282181767",
+        "8510783534",
+        "8483103060",
+        "8368850644",
+        "8239165644",
+        "8455875248",
+        "8360497219",
+        "8548308257",
+        "8177936427"
+      ],
+      "read": 11,
+      "requested": 11,
+      "delivery_fields_present": 0,
+      "unavailable": 0,
+      "reserved": [],
+      "previous_listing_receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+      "price_differences": [],
+      "closed_or_removed": 0,
+      "market_eligible": 2,
+      "source_tab_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+      "duplicate_ids": 0,
+      "new_ids": 0,
+      "first_detail_count": 11,
+      "matched_urls": 11,
+      "matched_prices": 11,
+      "idex_models": [
+        "8276919736",
+        "8378703319",
+        "8282181767"
+      ],
+      "shared_carriage": [
+        "8510783534",
+        "8548308257"
+      ],
+      "unknown_head_count_ids": [
+        "8483103060",
+        "8368850644",
+        "8239165644",
+        "8455875248",
+        "8360497219",
+        "8177936427"
+      ],
+      "confirmed_working_pairs": 0,
+      "repair_ids": [
+        "8276919736",
+        "8548308257"
+      ],
+      "requires_configuration_check": [
+        "8378703319"
+      ],
+      "prepayment_only_shipping": [
+        "8282181767"
+      ],
+      "conditional_price": [
+        {
+          "id": "8510783534",
+          "pickup": 14300,
+          "card": 15300
+        }
+      ],
+      "comment": "IDEX установлен на уровне конструкции трёх моделей. Подтверждённой проверкой работоспособности обеих головок конкретного аппарата пока не располагаем. Два лота Dreamer с общей кареткой учитываются отдельно."
     }
   },
   "listings": {
@@ -6264,6 +6333,26 @@
           "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T11:59:58.350Z",
+          "receipt": "0e9cfde5-205e-42fa-b39c-d7cede05d639",
+          "rubles": 15300,
+          "title": "FlashForge Dreamer — 3D-принтер, 2 экструдера",
+          "status": "Прочитано",
+          "model": "FlashForge Dreamer",
+          "brand": "FlashForge",
+          "area": "Москва",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Два экструдера на одной каретке. Указаны магнитный и дополнительный столы, заменённые драйверы, инструменты и около 300 г пластика. При самовывозе 14 300 ₽. Тест печати обоими соплами не приведён.",
+          "direct_delivery": null,
+          "pickup_price": 14300,
+          "dual_head_status": "common_carriage",
+          "dual_head_verified": false,
+          "architecture": "shared_carriage",
+          "working_pair_tested": false
         }
       ]
     },
@@ -6316,6 +6405,26 @@
           "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T12:00:06.085Z",
+          "receipt": "0e9cfde5-205e-42fa-b39c-d7cede05d639",
+          "rubles": 25000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "FlashForge",
+          "area": "Тула",
+          "condition": "Б/у",
+          "hours_reported": "538",
+          "summary": "538 часов. Продавец упоминает четыре цвета и два сопла в подарок. Это не устанавливает число установленных головок. Точная модель не названа.",
+          "direct_delivery": null,
+          "excluded_reason": "Нет модели и данных о печатающих узлах.",
+          "dual_head_status": "unknown",
+          "dual_head_verified": false,
+          "architecture": null,
+          "working_pair_tested": false
         }
       ]
     },
@@ -6387,6 +6496,26 @@
           "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T12:00:43.632Z",
+          "receipt": "0e9cfde5-205e-42fa-b39c-d7cede05d639",
+          "rubles": 15000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "FlashForge Dreamer",
+          "brand": "FlashForge",
+          "area": "Самара",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "После попытки замены сопла установлены на разной высоте, печатали одним. По словам продавца, пластик проходит через оба сопла. Стол не откалиброван.",
+          "direct_delivery": null,
+          "excluded_reason": "Требуются выравнивание сопел и проверка стола. Общая каретка.",
+          "dual_head_status": "common_carriage_unaligned",
+          "dual_head_verified": false,
+          "architecture": "shared_carriage",
+          "working_pair_tested": false
         }
       ]
     },
@@ -6541,6 +6670,26 @@
           "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T12:00:13.122Z",
+          "receipt": "0e9cfde5-205e-42fa-b39c-d7cede05d639",
+          "rubles": 25000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "FlashForge",
+          "area": "Ногинск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "По словам продавца, куплен полгода назад, есть чек, использовался мало. Торг.",
+          "direct_delivery": null,
+          "excluded_reason": "Модель и число головок неизвестны.",
+          "dual_head_status": "unknown",
+          "dual_head_verified": false,
+          "architecture": null,
+          "working_pair_tested": false
         }
       ]
     },
@@ -6627,6 +6776,26 @@
           "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T12:00:21.151Z",
+          "receipt": "0e9cfde5-205e-42fa-b39c-d7cede05d639",
+          "rubles": 23000,
+          "title": "3Д принтер flash forge Новый",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "FlashForge",
+          "area": "Саки",
+          "condition": "Новое",
+          "hours_reported": null,
+          "summary": "Продавец заявляет о четырёх новых аппаратах в наличии. Нужно подтвердить цену за конкретную комплектацию.",
+          "direct_delivery": null,
+          "excluded_reason": "Нет точной модели.",
+          "dual_head_status": "unknown",
+          "dual_head_verified": false,
+          "architecture": null,
+          "working_pair_tested": false
         }
       ]
     },
@@ -6645,6 +6814,27 @@
           "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T11:59:51.060Z",
+          "receipt": "0e9cfde5-205e-42fa-b39c-d7cede05d639",
+          "rubles": 17000,
+          "title": "3D Принтер FlashForge Creator Pro 2",
+          "status": "Прочитано",
+          "model": "FlashForge Creator Pro 2",
+          "brand": "FlashForge",
+          "area": "Санкт-Петербург",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Две головки. Продавец заявляет исправность, покупку в 2022 году и пример печати PLA. Магнитный стол, кабель ПК, нет верхнего колпака. Отправка только при полной предоплате. Теста обеих головок с PETG нет.",
+          "direct_delivery": null,
+          "shipping_terms": "Только с полной предоплатой по тексту карточки",
+          "top_cover_missing": true,
+          "dual_head_status": "idex_seller_claim",
+          "dual_head_verified": false,
+          "architecture": "IDEX",
+          "working_pair_tested": false
         }
       ]
     },
@@ -6697,6 +6887,26 @@
           "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T11:59:36.241Z",
+          "receipt": "0e9cfde5-205e-42fa-b39c-d7cede05d639",
+          "rubles": 22000,
+          "title": "3D принтер FlashForge creator 3",
+          "status": "Прочитано",
+          "model": "FlashForge Creator 3",
+          "brand": "FlashForge",
+          "area": "Владивосток",
+          "condition": "Б/у",
+          "hours_reported": "106",
+          "summary": "Оба сопла не нагреваются стабильно. При одной попытке одно дошло до 220 °C. Продавец прямо указывает, что без ремонта печать невозможна. 106 часов по заявлению продавца. Причина и стоимость ремонта неизвестны.",
+          "direct_delivery": null,
+          "excluded_reason": "Под ремонт, рабочего теста нет.",
+          "dual_head_status": "idex_repair",
+          "dual_head_verified": false,
+          "architecture": "IDEX",
+          "working_pair_tested": false
         }
       ]
     },
@@ -6749,6 +6959,26 @@
           "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T12:00:29.560Z",
+          "receipt": "0e9cfde5-205e-42fa-b39c-d7cede05d639",
+          "rubles": 23000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "FlashForge",
+          "area": "Санкт-Петербург",
+          "condition": "Б/у",
+          "hours_reported": "600",
+          "summary": "Продавец указывает закрытую камеру, 600 часов и обслуживание. Возможен торг.",
+          "direct_delivery": null,
+          "excluded_reason": "Модель и число головок неизвестны.",
+          "dual_head_status": "unknown",
+          "dual_head_verified": false,
+          "architecture": null,
+          "working_pair_tested": false
         }
       ]
     },
@@ -6835,6 +7065,28 @@
           "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T11:59:43.311Z",
+          "receipt": "0e9cfde5-205e-42fa-b39c-d7cede05d639",
+          "rubles": 25000,
+          "title": "3D принтер xtlw Climber 7",
+          "status": "Прочитано",
+          "model": "XTLW Climber 7",
+          "brand": "XTLW",
+          "area": "Реутов",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "В названии и тексте XTLW Climber 7, в поле марки FlashForge. Описание модели IDEX и заводского набора для сборки. Фактическая сборка, комплектность, наработка и работа обеих головок этого экземпляра неизвестны.",
+          "direct_delivery": null,
+          "excluded_reason": "Проверить шильдик, сборку, обе каретки и печать PETG.",
+          "brand_field": "FlashForge",
+          "brand_conflict": true,
+          "dual_head_status": "idex_unit_unverified",
+          "dual_head_verified": false,
+          "architecture": "IDEX",
+          "working_pair_tested": false
         }
       ]
     },
@@ -6974,6 +7226,26 @@
           "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T12:00:51.411Z",
+          "receipt": "0e9cfde5-205e-42fa-b39c-d7cede05d639",
+          "rubles": 10000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "FlashForge",
+          "area": "Усть-Лабинск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец заявляет исправность и простую настройку. Конкретную модель не назвал.",
+          "direct_delivery": null,
+          "excluded_reason": "Модель и число головок неизвестны.",
+          "dual_head_status": "unknown",
+          "dual_head_verified": false,
+          "architecture": null,
+          "working_pair_tested": false
         }
       ]
     },
@@ -7028,6 +7300,26 @@
           "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T12:00:36.835Z",
+          "receipt": "0e9cfde5-205e-42fa-b39c-d7cede05d639",
+          "rubles": 20000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "FlashForge",
+          "area": "Петрозаводск",
+          "condition": "Б/у",
+          "hours_reported": "171",
+          "summary": "Продавец сообщает о 171 часе печати и хорошем состоянии.",
+          "direct_delivery": null,
+          "excluded_reason": "Модель и число головок неизвестны.",
+          "dual_head_status": "unknown",
+          "dual_head_verified": false,
+          "architecture": null,
+          "working_pair_tested": false
         }
       ]
     }
