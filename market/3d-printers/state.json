@@ -2099,7 +2099,7 @@
       "note": "В Воронеже назван ACE Pro, в Москве за Hi с CFS просят 30 000 ₽. Разные модели и оснащение. Разница стоимости комплектов 7 401 ₽ до доставки, рыночная медиана не определена."
     }
   ],
-  "notes": "Шесть очередей из 25, 30, 9, 11, 13 и 24 карточек прочитаны. Всего 112 подробных карточек, 445 уникальных ID и 53 цены в общем отборе FDM, включая самосборы отдельными группами. Прямую покупку с доставкой подтвердить не удалось. Две головки отслеживаются в dual_head. Страницы 4–6 прочитаны полностью. Две попытки продолжения не дали новых строк. Пользователь запросил повторный проход с первой страницы. История сохранена.",
+  "notes": "Шесть очередей из 25, 30, 9, 11, 13 и 24 карточек прочитаны. Всего 112 подробных карточек, 487 уникальных ID и 53 цены в общем отборе FDM, включая самосборы отдельными группами. Прямую покупку с доставкой подтвердить не удалось. Две головки отслеживаются в dual_head. Страницы 4–6 прочитаны полностью. Новый проход с первой страницы дал 197 строк за 4 страницы. Отобраны 7 новых объявлений для проверки. История сохранена.",
   "criteria": "Рабочий принтер до 25 000 ₽ за нужную комплектацию. Рассматривать все марки. Исключить Mini из рабочего рейтинга, включая Combo и комплекты с дополнительной подачей. Сохранять их в рыночной статистике. Сравнивать автонастройку стола, установку высоты первого слоя, калибровку печати и объём ручных операций. Проверять исправность, необходимость ремонта, наработку, комплектацию и итоговую стоимость. При сопоставимых условиях предпочтителен Bambu Lab.",
   "provisional": {
     "receipt": "5593d305-c22e-424e-8437-dcaf8035d7ed",
@@ -2666,6 +2666,40 @@
         "8671746567"
       ],
       "reason": "Проверены 24 карточки. В общее сравнение добавлены шесть цен. В рыночную десятку вошли самосбор из Соснового Бора за 5 000 ₽, Ender-3 из Бора за 7 000 ₽ и Mega S из Пионерского за 8 500 ₽. Предыдущие места и цены сохранены. Для работы изменений нет. Все 24 лота дешевле 20 000 ₽, работу двух головок не подтвердил ни один продавец."
+    },
+    {
+      "day": "2026-12-26",
+      "event": "listing",
+      "receipt": "95fb57ff-76c0-4846-9e62-62b309fcba80",
+      "as_of": "2026-12-26T16:09:07.960Z",
+      "market": [
+        "8484677406",
+        "8547945955",
+        "8618905806",
+        "8537856505",
+        "8442376806",
+        "8598605704",
+        "8564884005",
+        "8189255586",
+        "8426454608",
+        "8436659099"
+      ],
+      "work": [
+        "8548010354",
+        "8573728734",
+        "8569562270",
+        "8618736595",
+        "8528676776",
+        "8619421004",
+        "8599674143",
+        "8548358881",
+        "8189255586",
+        "8649419816"
+      ],
+      "direct": [],
+      "added_market": [],
+      "removed_market": [],
+      "reason": "С первой страницы получено 197 ID, включая 42 новых. Семь новых объявлений в рабочем диапазоне ждут проверки. Без новых карточек оба рейтинга сохранены."
     }
   ],
   "work_policy": {
@@ -3113,56 +3147,117 @@
       "receipt": null,
       "items_saved": 0,
       "diagnostic_ref": "dual_head.attempts[15].diagnostic"
+    },
+    {
+      "status": "completed",
+      "start": 1,
+      "target": 150,
+      "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+      "brand_filter": null,
+      "price_to": 25000,
+      "paginate": true,
+      "dedupe_with": "d61414ea-40c0-4dba-9bec-6c7bd87ae683",
+      "note": "Собрано 197 строк за четыре полные страницы. Из них 42 новых ID. В рабочем диапазоне 32 объявления, из них семь новых. Точные описания ещё не прочитаны.",
+      "issued_on": "2026-12-26",
+      "category": "3D-принтеры",
+      "command_file": "scan.txt",
+      "region": "Вся Россия",
+      "condition": "любое",
+      "price_from": null,
+      "query": null,
+      "brands": [],
+      "description": null,
+      "mode": "priced",
+      "issued_for_version": "3.3.7",
+      "live_verified": true,
+      "previous_command_ref": "0d77db8f09709b47566a92bac0ddaf3da5c69960",
+      "verify": "Проверить firstPage=1, отсутствие выбранной марки и запроса, путь по всей России, ценовой диапазон и все принятые страницы. В данном режиме нет постраничного priceProof, отдельно сверить адрес и отчёт. Отбирать две отдельные головки по моделям и подробным карточкам. Для работы 20–25 тысяч без Mini.",
+      "category_path": "/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+      "candidate_version": "3.3.7",
+      "quantity_mode": "minimum",
+      "minimum": 150,
+      "tested_locally": {
+        "version": "3.3.7",
+        "source_tab_page": 1,
+        "first_page": 1,
+        "minimum": 150,
+        "full_page_case": {
+          "items": 151,
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "price_edits": 0,
+          "copied": true
+        },
+        "verified_on_avito": false,
+        "limitation": "В тесте без метки data-marker и подписи отмеченный чекбокс марки не был распознан. Штатный чекбокс марки на второй странице вызвал EXTRA_FILTER. Брать только исходную выдачу без марки."
+      },
+      "source_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw?f=ASgBAgECAkSoAoQKhMQX3qWaAwFFxpoMFXsiZnJvbSI6MCwidG8iOjI1MDAwfQ",
+      "source_receipt": "da8cfe34-f48d-4c84-a0a3-87db45c3a907",
+      "reported_version": null,
+      "command_ref": "2ce1a8de9316c6e962f950e2a996b2591efc583f",
+      "receipt": "95fb57ff-76c0-4846-9e62-62b309fcba80",
+      "when": "2026-12-26T16:09:07.960Z",
+      "verification_scope": "Получен живой отчёт по штатной выдаче с первой страницы. Совпадают категория, открытый адрес, фильтр и цены. Версия и подтверждение цены в адресе каждой отдельной страницы отсутствуют. Предыдущий сбой AVITO_UI этим режимом не проверен.",
+      "items_saved": 197,
+      "new_ids": 42,
+      "existing_ids": 155,
+      "details_read": 0,
+      "confirmed_dual_head_count": 0,
+      "known_idex_models": [],
+      "known_shared_carriage": [
+        "8548308257"
+      ],
+      "needs_detail": [
+        "8538313403",
+        "8643514538",
+        "8550881256",
+        "8497179620",
+        "8547838621",
+        "8645385852",
+        "8599168858"
+      ],
+      "complete": true,
+      "reason": "минимум набран",
+      "first_page": 1,
+      "last_page": 4,
+      "pages": 4,
+      "price_proof": [],
+      "scanned": 214,
+      "excluded_by_price": 15,
+      "duplicates": 2,
+      "added_by_page": [
+        50,
+        48,
+        49,
+        50
+      ]
     }
   ],
   "next_scan": {
-    "status": "issued",
-    "start": 1,
-    "target": 150,
+    "status": "pending_after_details",
+    "start": 5,
     "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
-    "brand_filter": null,
-    "price_to": 25000,
-    "paginate": true,
-    "dedupe_with": "d61414ea-40c0-4dba-9bec-6c7bd87ae683",
-    "note": "По указанию пользователя новый проход с первой страницы. Штатный режим «Цена до» для первой страницы с применённым диапазоном 0–25 000 ₽ по реальной квитанции Авито. Все марки. Строки со старыми ID сверять со всем реестром, историю сохранять.",
-    "issued_on": "2026-12-26",
     "category": "3D-принтеры",
-    "command_file": "scan.txt",
     "region": "Вся Россия",
-    "condition": "любое",
-    "price_from": null,
-    "query": null,
-    "brands": [],
-    "description": null,
-    "mode": "priced",
-    "issued_for_version": "3.3.7",
-    "live_verified": false,
-    "previous_command_ref": "0d77db8f09709b47566a92bac0ddaf3da5c69960",
-    "verify": "Проверить firstPage=1, отсутствие выбранной марки и запроса, путь по всей России, ценовой диапазон и все принятые страницы. В данном режиме нет постраничного priceProof, отдельно сверить адрес и отчёт. Отбирать две отдельные головки по моделям и подробным карточкам. Для работы 20–25 тысяч без Mini.",
-    "category_path": "/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
-    "candidate_version": "3.3.7",
-    "quantity_mode": "minimum",
+    "target": 150,
     "minimum": 150,
-    "tested_locally": {
-      "version": "3.3.7",
-      "source_tab_page": 1,
-      "first_page": 1,
-      "minimum": 150,
-      "full_page_case": {
-        "items": 151,
-        "pages": [
-          1,
-          2,
-          3
-        ],
-        "price_edits": 0,
-        "copied": true
-      },
-      "verified_on_avito": false,
-      "limitation": "В тесте без метки data-marker и подписи отмеченный чекбокс марки не был распознан. Штатный чекбокс марки на второй странице вызвал EXTRA_FILTER. Брать только исходную выдачу без марки."
-    },
-    "source_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw?f=ASgBAgECAkSoAoQKhMQX3qWaAwFFxpoMFXsiZnJvbSI6MCwidG8iOjI1MDAwfQ",
-    "source_receipt": "da8cfe34-f48d-4c84-a0a3-87db45c3a907"
+    "quantity_mode": "minimum",
+    "price_to": 25000,
+    "price_from": null,
+    "condition": "любое",
+    "brands": [],
+    "brand_filter": null,
+    "query": null,
+    "paginate": true,
+    "dedupe_with": "95fb57ff-76c0-4846-9e62-62b309fcba80",
+    "issued_for_version": null,
+    "issued_on": null,
+    "command_file": null,
+    "live_verified": false,
+    "note": "Текущий проход охватил страницы 1–4. В первую очередь проверить семь карточек. Продолжение только по команде пользователя, без повторного запуска и без сброса истории."
   },
   "current_queue": {
     "based_on": "5593d305-c22e-424e-8437-dcaf8035d7ed",
@@ -3512,7 +3607,7 @@
       }
     ],
     "work": [],
-    "remaining": "Общий раздел по всей России без марки, до 25 000 ₽. Новый проход с первой страницы. Минимум 150 объявлений. Для работы 20 000–25 000 ₽ без Mini. По Climber 7 по-прежнему нужны шильдик и проверка двух головок на PETG.",
+    "remaining": "Сначала семь новых карточек по квитанции 95fb57ff-76c0-4846-9e62-62b309fcba80. Для работы 20 000–25 000 ₽ без Mini. По Climber 7 по-прежнему нужны шильдик и проверка двух головок на PETG. Страницы 1–4 нового прохода сохранены.",
     "attempts": [
       {
         "status": "failed_before_write",
@@ -4900,57 +4995,119 @@
           "unknown": "Адрес при отказе не записан. Неизвестно, появился ли ограничивающий фильтр или служебный параметр. Проверка AVITO_UI 3.3.7 может отклонить посторонний ключ, сочетание f и pmax, повторный localPriority.",
           "live_verified": false
         }
+      },
+      {
+        "status": "completed",
+        "start": 1,
+        "target": 150,
+        "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+        "brand_filter": null,
+        "price_to": 25000,
+        "paginate": true,
+        "dedupe_with": "d61414ea-40c0-4dba-9bec-6c7bd87ae683",
+        "note": "Собрано 197 строк за четыре полные страницы. Из них 42 новых ID. В рабочем диапазоне 32 объявления, из них семь новых. Точные описания ещё не прочитаны.",
+        "issued_on": "2026-12-26",
+        "category": "3D-принтеры",
+        "command_file": "scan-dual-head.txt",
+        "region": "Вся Россия",
+        "condition": "любое",
+        "price_from": null,
+        "query": null,
+        "brands": [],
+        "description": null,
+        "mode": "priced",
+        "issued_for_version": "3.3.7",
+        "live_verified": true,
+        "previous_command_ref": "0d77db8f09709b47566a92bac0ddaf3da5c69960",
+        "verify": "Проверить firstPage=1, отсутствие выбранной марки и запроса, путь по всей России, ценовой диапазон и все принятые страницы. В данном режиме нет постраничного priceProof, отдельно сверить адрес и отчёт. Отбирать две отдельные головки по моделям и подробным карточкам. Для работы 20–25 тысяч без Mini.",
+        "shared_with": "next_scan",
+        "category_path": "/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+        "candidate_version": "3.3.7",
+        "quantity_mode": "minimum",
+        "minimum": 150,
+        "tested_locally": {
+          "version": "3.3.7",
+          "source_tab_page": 1,
+          "first_page": 1,
+          "minimum": 150,
+          "full_page_case": {
+            "items": 151,
+            "pages": [
+              1,
+              2,
+              3
+            ],
+            "price_edits": 0,
+            "copied": true
+          },
+          "verified_on_avito": false,
+          "limitation": "В тесте без метки data-marker и подписи отмеченный чекбокс марки не был распознан. Штатный чекбокс марки на второй странице вызвал EXTRA_FILTER. Брать только исходную выдачу без марки."
+        },
+        "source_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw?f=ASgBAgECAkSoAoQKhMQX3qWaAwFFxpoMFXsiZnJvbSI6MCwidG8iOjI1MDAwfQ",
+        "source_receipt": "da8cfe34-f48d-4c84-a0a3-87db45c3a907",
+        "reported_version": null,
+        "command_ref": "2ce1a8de9316c6e962f950e2a996b2591efc583f",
+        "receipt": "95fb57ff-76c0-4846-9e62-62b309fcba80",
+        "when": "2026-12-26T16:09:07.960Z",
+        "verification_scope": "Получен живой отчёт по штатной выдаче с первой страницы. Совпадают категория, открытый адрес, фильтр и цены. Версия и подтверждение цены в адресе каждой отдельной страницы отсутствуют. Предыдущий сбой AVITO_UI этим режимом не проверен.",
+        "items_saved": 197,
+        "new_ids": 42,
+        "existing_ids": 155,
+        "details_read": 0,
+        "confirmed_dual_head_count": 0,
+        "known_idex_models": [],
+        "known_shared_carriage": [
+          "8548308257"
+        ],
+        "needs_detail": [
+          "8538313403",
+          "8643514538",
+          "8550881256",
+          "8497179620",
+          "8547838621",
+          "8645385852",
+          "8599168858"
+        ],
+        "complete": true,
+        "reason": "минимум набран",
+        "first_page": 1,
+        "last_page": 4,
+        "pages": 4,
+        "price_proof": [],
+        "scanned": 214,
+        "excluded_by_price": 15,
+        "duplicates": 2,
+        "added_by_page": [
+          50,
+          48,
+          49,
+          50
+        ]
       }
     ],
     "next_scan": {
-      "status": "issued",
-      "start": 1,
-      "target": 150,
+      "status": "pending_after_details",
+      "start": 5,
       "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
-      "brand_filter": null,
-      "price_to": 25000,
-      "paginate": true,
-      "dedupe_with": "d61414ea-40c0-4dba-9bec-6c7bd87ae683",
-      "note": "По указанию пользователя новый проход с первой страницы. Штатный режим «Цена до» для первой страницы с применённым диапазоном 0–25 000 ₽ по реальной квитанции Авито. Все марки. Строки со старыми ID сверять со всем реестром, историю сохранять.",
-      "issued_on": "2026-12-26",
       "category": "3D-принтеры",
-      "command_file": "scan-dual-head.txt",
       "region": "Вся Россия",
-      "condition": "любое",
-      "price_from": null,
-      "query": null,
-      "brands": [],
-      "description": null,
-      "mode": "priced",
-      "issued_for_version": "3.3.7",
-      "live_verified": false,
-      "previous_command_ref": "0d77db8f09709b47566a92bac0ddaf3da5c69960",
-      "verify": "Проверить firstPage=1, отсутствие выбранной марки и запроса, путь по всей России, ценовой диапазон и все принятые страницы. В данном режиме нет постраничного priceProof, отдельно сверить адрес и отчёт. Отбирать две отдельные головки по моделям и подробным карточкам. Для работы 20–25 тысяч без Mini.",
-      "shared_with": "next_scan",
-      "category_path": "/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
-      "candidate_version": "3.3.7",
-      "quantity_mode": "minimum",
+      "target": 150,
       "minimum": 150,
-      "tested_locally": {
-        "version": "3.3.7",
-        "source_tab_page": 1,
-        "first_page": 1,
-        "minimum": 150,
-        "full_page_case": {
-          "items": 151,
-          "pages": [
-            1,
-            2,
-            3
-          ],
-          "price_edits": 0,
-          "copied": true
-        },
-        "verified_on_avito": false,
-        "limitation": "В тесте без метки data-marker и подписи отмеченный чекбокс марки не был распознан. Штатный чекбокс марки на второй странице вызвал EXTRA_FILTER. Брать только исходную выдачу без марки."
-      },
-      "source_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw?f=ASgBAgECAkSoAoQKhMQX3qWaAwFFxpoMFXsiZnJvbSI6MCwidG8iOjI1MDAwfQ",
-      "source_receipt": "da8cfe34-f48d-4c84-a0a3-87db45c3a907"
+      "quantity_mode": "minimum",
+      "price_to": 25000,
+      "price_from": null,
+      "condition": "любое",
+      "brands": [],
+      "brand_filter": null,
+      "query": null,
+      "paginate": true,
+      "dedupe_with": "95fb57ff-76c0-4846-9e62-62b309fcba80",
+      "issued_for_version": null,
+      "issued_on": null,
+      "command_file": null,
+      "live_verified": false,
+      "note": "Текущий проход охватил страницы 1–4. В первую очередь проверить семь карточек. Продолжение только по команде пользователя, без повторного запуска и без сброса истории.",
+      "shared_with": "next_scan"
     },
     "rules": "../WEB_HANDS_SEARCH.md",
     "work_min_price": 20000,
@@ -4962,10 +5119,12 @@
       }
     ],
     "review": {
-      "as_of_receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
-      "unique_ids": 445,
-      "last_price_in_budget": 404,
-      "unidentified_titles_to_check": [],
+      "as_of_receipt": "95fb57ff-76c0-4846-9e62-62b309fcba80",
+      "unique_ids": 487,
+      "last_price_in_budget": 446,
+      "unidentified_titles_to_check": [
+        "8538313403"
+      ],
       "read_without_model": [
         "8568081260",
         "8545875894",
@@ -5026,11 +5185,26 @@
       "needs_unit_evidence": [
         "8378703319"
       ],
-      "note": "Прочитано 24 карточки, все дешевле 20 000 ₽. Две головки не подтверждены. У Tronxy неизвестна модель, в объявлении UlTi Steel указаны четыре аппарата. У штатного Maestro Classic одна головка, в карточке описана замена дисплея. По двум головкам оба списка сохранены.",
+      "note": "Среди семи новых ID в рабочем диапазоне у одного не указана модель. Явных новых IDEX по заголовкам нет. Ранее описанный Dreamer из Самары с общей кареткой и невыставленными соплами исключён. В очереди семь карточек.",
       "custom_build_unknown_heads": [
         "8547945955",
         "8619651783",
         "8484677406"
+      ],
+      "new_in_work_price_range": [
+        "8643514538",
+        "8550881256",
+        "8538313403",
+        "8497179620",
+        "8547838621",
+        "8645385852",
+        "8599168858"
+      ],
+      "outside_work_unknown": [
+        "8705092721",
+        "8553904920",
+        "8436492634",
+        "8395923566"
       ]
     },
     "previous_reviews": [
@@ -5443,9 +5617,117 @@
           "8410887494",
           "8670881145"
         ]
+      },
+      {
+        "as_of_receipt": "98258efd-cd02-4c33-8a5f-9cb8b33275a1",
+        "unique_ids": 445,
+        "last_price_in_budget": 404,
+        "unidentified_titles_to_check": [],
+        "read_without_model": [
+          "8568081260",
+          "8545875894",
+          "8553796493",
+          "8550083449",
+          "8483103060",
+          "8368850644",
+          "8239165644",
+          "8455875248",
+          "8360497219",
+          "8177936427",
+          "8529357614",
+          "8618769069",
+          "4465160039",
+          "8475796959",
+          "8515938228",
+          "8537927013",
+          "8476528489",
+          "8601463687",
+          "8525171031",
+          "8516389434",
+          "8476669746",
+          "7628905775",
+          "8619651783",
+          "7849341815",
+          "8576224614",
+          "8591194484",
+          "8458282377",
+          "8705710746",
+          "7883650175",
+          "8550895958",
+          "8518701623"
+        ],
+        "unconfirmed_in_work_price_range": [
+          "8568081260",
+          "8483103060",
+          "8368850644",
+          "8239165644",
+          "8455875248",
+          "8360497219"
+        ],
+        "idex_models": [
+          "8276919736",
+          "8378703319",
+          "8282181767"
+        ],
+        "common_carriage": [
+          "8510783534",
+          "8548308257"
+        ],
+        "repair_unsuitable": [
+          "8276919736",
+          "8548308257",
+          "8477564372",
+          "8529357614",
+          "8613020951"
+        ],
+        "needs_unit_evidence": [
+          "8378703319"
+        ],
+        "note": "Прочитано 24 карточки, все дешевле 20 000 ₽. Две головки не подтверждены. У Tronxy неизвестна модель, в объявлении UlTi Steel указаны четыре аппарата. У штатного Maestro Classic одна головка, в карточке описана замена дисплея. По двум головкам оба списка сохранены.",
+        "custom_build_unknown_heads": [
+          "8547945955",
+          "8619651783",
+          "8484677406"
+        ]
       }
     ],
-    "next_queue": null,
+    "next_queue": {
+      "status": "issued",
+      "issued_on": "2026-12-26",
+      "command_file": "check-dual-head.txt",
+      "based_on": "95fb57ff-76c0-4846-9e62-62b309fcba80",
+      "count": 7,
+      "ids": [
+        "8538313403",
+        "8643514538",
+        "8550881256",
+        "8497179620",
+        "8547838621",
+        "8645385852",
+        "8599168858"
+      ],
+      "source_positions": [
+        148,
+        91,
+        139,
+        153,
+        177,
+        179,
+        184
+      ],
+      "listing_prices": [
+        25000,
+        21000,
+        25000,
+        21810,
+        20990,
+        21000,
+        22465
+      ],
+      "verified_details": 0,
+      "market_only": false,
+      "goal": "Семь новых ID от 20 000 до 25 000 ₽ без Mini. Сначала Красногорск без модели, далее проверить точную модификацию и доработки. Установить число отдельных головок, их независимость и исправность, пригодность для PETG, комплектацию и итоговую цену. Не считать разные цвета подачи, запасные сопла и смену прутка доказательством двух головок."
+    },
     "queue_history": [
       {
         "status": "completed",
