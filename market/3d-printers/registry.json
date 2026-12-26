@@ -1049,6 +1049,63 @@
         "8144564564"
       ],
       "comment": "Подтверждена выдача по марке и цене на первой странице. Описаний нет. Московский лот требует проверки модели и комплектации. Версия расширения и последовательность действий в отчёте не указаны."
+    },
+    "d46e594f-64f7-40fa-805c-1dd6ce9dd683": {
+      "when": "2026-12-26T11:43:28.362Z",
+      "stage": "detail",
+      "status": "done",
+      "ids": [
+        "8144564564",
+        "8272142746",
+        "8020609140",
+        "8568081260",
+        "8705093741",
+        "8545875894",
+        "8553796493",
+        "8595792461",
+        "8550083449"
+      ],
+      "read": 9,
+      "requested": 9,
+      "delivery_fields_present": 0,
+      "unavailable": 0,
+      "reserved": [],
+      "previous_listing_receipts": [
+        "e44a0e96-b313-424a-ad8d-02f1d8982ade",
+        "564c21fe-9975-4fe4-9551-608c59f2c65c",
+        "5593d305-c22e-424e-8437-dcaf8035d7ed"
+      ],
+      "price_differences": [],
+      "closed_or_removed": 0,
+      "market_eligible": 3,
+      "source_tab_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery/sovol-ASgBAgICA0SoAoQKhMQX3qWaA46HGPqNyhU?f=ASgBAgECA0SoAoQKhMQX3qWaA46HGPqNyhUBRcaaDBV7ImZyb20iOjAsInRvIjoyNTAwMH0",
+      "source_tab_note": "Адрес вкладки перед запуском. Марка Sovol не распространяется на все карточки очереди.",
+      "duplicate_ids": 0,
+      "new_ids": 0,
+      "first_detail_count": 9,
+      "matched_urls": 9,
+      "matched_prices": 9,
+      "confirmed_dual_head_count": 0,
+      "excluded_ids": [
+        "8144564564",
+        "8272142746",
+        "8020609140",
+        "8705093741",
+        "8595792461"
+      ],
+      "unknown_head_count_ids": [
+        "8568081260",
+        "8545875894",
+        "8553796493",
+        "8550083449"
+      ],
+      "conditional_price": [
+        {
+          "id": "8272142746",
+          "pickup": 24000,
+          "card": 25000
+        }
+      ]
     }
   },
   "listings": {
@@ -2648,6 +2705,25 @@
           "rubles": 20000,
           "title": "Продам зd Принтер",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T11:42:52.761Z",
+          "receipt": "d46e594f-64f7-40fa-805c-1dd6ce9dd683",
+          "rubles": 20000,
+          "title": "Продам зd Принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": null,
+          "area": "Новосибирск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Указано только рабочее поле 400 × 400 × 450 мм. Число головок, модель и исправность неизвестны.",
+          "direct_delivery": null,
+          "excluded_reason": "Модель и комплектация не установлены.",
+          "dual_head_verified": false,
+          "dual_head_status": "unconfirmed",
+          "dual_head_reason": "В карточке нет модели и данных о двух отдельных головках."
         }
       ]
     },
@@ -3833,6 +3909,24 @@
           "rubles": 20500,
           "title": "3D принтер",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T11:42:45.798Z",
+          "receipt": "d46e594f-64f7-40fa-805c-1dd6ce9dd683",
+          "rubles": 20500,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Creality K1 SE",
+          "brand": "Creality",
+          "area": "Москва",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Изменена прошивка. Заявлены обслуживание, печать PETG и ABS, пять сопел, две катушки и новая пластина взамен поцарапанной. Сушилка за доплату. Запасные сопла не подтверждают вторую головку.",
+          "direct_delivery": null,
+          "dual_head_verified": false,
+          "dual_head_status": "excluded",
+          "dual_head_reason": "Штатная модель с одним экструдером. Вторая головка в описании не указана."
         }
       ]
     },
@@ -3897,6 +3991,24 @@
           "rubles": 18000,
           "title": "3D принтер",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T11:42:59.551Z",
+          "receipt": "d46e594f-64f7-40fa-805c-1dd6ce9dd683",
+          "rubles": 18000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Flying Bear Ghost 6",
+          "brand": "Flying Bear",
+          "area": "Санкт-Петербург",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "По тексту заменены стол и дверца, есть пластик и запчасти. Возможна проверка на месте. Вторую головку продавец не указал.",
+          "direct_delivery": null,
+          "dual_head_verified": false,
+          "dual_head_status": "excluded",
+          "dual_head_reason": "Штатная модель с одним экструдером. Вторая головка в описании не указана."
         }
       ]
     },
@@ -4064,6 +4176,25 @@
           "rubles": 5600,
           "title": "3D принтер",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T11:43:28.305Z",
+          "receipt": "d46e594f-64f7-40fa-805c-1dd6ce9dd683",
+          "rubles": 5600,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": null,
+          "area": "Тула",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заявлены исправность, область печати 330 × 300 × 350 мм и 1 кг пластика. Модель и число головок не указаны.",
+          "direct_delivery": null,
+          "excluded_reason": "Модель и конструкция не установлены.",
+          "dual_head_verified": false,
+          "dual_head_status": "unconfirmed",
+          "dual_head_reason": "В карточке нет модели и данных о двух отдельных головках."
         }
       ]
     },
@@ -4271,6 +4402,25 @@
           "rubles": 15000,
           "title": "3D принтер",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T11:43:06.921Z",
+          "receipt": "d46e594f-64f7-40fa-805c-1dd6ce9dd683",
+          "rubles": 15000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Flying Bear",
+          "area": "Курган",
+          "condition": "Новое",
+          "hours_reported": null,
+          "summary": "В поле состояния указан новый, в тексте почти новый. Модель и конструкция головок отсутствуют.",
+          "direct_delivery": null,
+          "excluded_reason": "Модель неизвестна, состояние требует уточнения.",
+          "dual_head_verified": false,
+          "dual_head_status": "unconfirmed",
+          "dual_head_reason": "В карточке нет модели и данных о двух отдельных головках."
         }
       ]
     },
@@ -4688,6 +4838,26 @@
           "title": "3D принтер",
           "status": "Выдача",
           "dual_head_verified": false
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T11:42:38.673Z",
+          "receipt": "d46e594f-64f7-40fa-805c-1dd6ce9dd683",
+          "rubles": 25000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Elegoo Mars 5 Ultra 9K",
+          "brand": "Elegoo",
+          "area": "Санкт-Петербург",
+          "condition": "Новое",
+          "hours_reported": null,
+          "summary": "Фотополимерный принтер. В поле цены 25 000 ₽. При самовывозе продавец указывает 24 000 ₽.",
+          "direct_delivery": null,
+          "excluded_reason": "Другая технология печати. Для PLA и PETG в прутке не подходит.",
+          "pickup_price": 24000,
+          "dual_head_verified": false,
+          "dual_head_status": "excluded",
+          "dual_head_reason": "Фотополимерная печать."
         }
       ]
     },
@@ -4704,6 +4874,25 @@
           "rubles": 10000,
           "title": "3D принтер",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T11:43:14.069Z",
+          "receipt": "d46e594f-64f7-40fa-805c-1dd6ce9dd683",
+          "rubles": 10000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Flying Bear",
+          "area": "Москва",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец упоминает восемь принтеров и новые боковые стенки. Модель, цена за единицу и число головок не указаны. Упоминание Bambu Lab относится к переходу на другую технику.",
+          "direct_delivery": null,
+          "excluded_reason": "Неясны модель и цена одного аппарата.",
+          "dual_head_verified": false,
+          "dual_head_status": "unconfirmed",
+          "dual_head_reason": "В карточке нет модели и данных о двух отдельных головках."
         }
       ]
     },
@@ -4766,6 +4955,25 @@
           "rubles": 6500,
           "title": "3D принтер",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T11:43:21.184Z",
+          "receipt": "d46e594f-64f7-40fa-805c-1dd6ce9dd683",
+          "rubles": 6500,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Creality Ender-3",
+          "brand": "Creality",
+          "area": "Самара",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец сообщает об ухудшении качества печати, причина неизвестна. Только самовывоз, отправки нет. Модификация не указана.",
+          "direct_delivery": false,
+          "excluded_reason": "Есть проблема с печатью. Объём ремонта неизвестен.",
+          "dual_head_verified": false,
+          "dual_head_status": "excluded",
+          "dual_head_reason": "Нестабильная печать. Сведений о двух головках нет."
         }
       ]
     },
@@ -5770,6 +5978,24 @@
           "title": "3D принтер",
           "status": "Выдача",
           "dual_head_verified": false
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T11:42:31.690Z",
+          "receipt": "d46e594f-64f7-40fa-805c-1dd6ce9dd683",
+          "rubles": 25000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Sovol SV06",
+          "brand": "Sovol",
+          "area": "Москва",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "По словам продавца, аппарат работает, стол греется, подача пластика исправна, есть следы использования. Переделка под вторую головку не указана.",
+          "direct_delivery": null,
+          "dual_head_verified": false,
+          "dual_head_status": "excluded",
+          "dual_head_reason": "Штатная модель с одним экструдером. Вторая головка в описании не указана."
         }
       ]
     },
