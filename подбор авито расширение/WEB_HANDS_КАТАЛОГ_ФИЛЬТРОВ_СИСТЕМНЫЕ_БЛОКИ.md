@@ -65,3 +65,41 @@
 Снимок фиксирует закрытые multiselect-поля; **вариант «16 ГБ» и его marker не присутствуют в отчёте**. Поле params[163309]/multiselect-outline-input/input — text, а не чекбокс выбора 16 ГБ. На открытом фильтре скриншот показывает отдельный список с чекбоксами и внутреннее поле «Введите название». Попытки ввести 16 ГБ в этот text и отметить нераскрытый пункт 16 ГБ закончились ошибками. Не повторять эти команды. Для автоматического переключения нужно получить фактический доступный чекбокс из открытого списка, проверить его подпись и marker; до этого возможен только ручной выбор пользователем. Не конструировать marker, URL или значения фильтра из предположений.
 
 Отчёт диагностический, без карточек: накопительный реестр и ТОП-10 не изменены.
+
+## Дополнение: раскрытый список ОЗУ, 26.12.2026 03:26:05.062 UTC
+
+Отчёт 91d36019-74f6-4903-90ef-f31cef88a1e7, 81 элемент, раздел «Системные блоки». Фактически доступны следующие чекбоксы (все checked=false, disabled=false):
+
+| Вариант | data-marker |
+|---|---|
+| Менее 1 ГБ | params[163309]/multiselect-button-checkbox(3268611)/3268611 |
+| 1 ГБ | params[163309]/multiselect-button-checkbox(3262525)/3262525 |
+| 2 ГБ | params[163309]/multiselect-button-checkbox(3262526)/3262526 |
+| 3 ГБ | params[163309]/multiselect-button-checkbox(3262527)/3262527 |
+| 4 ГБ | params[163309]/multiselect-button-checkbox(3262528)/3262528 |
+| 5 ГБ | params[163309]/multiselect-button-checkbox(3268612)/3268612 |
+| 6 ГБ | params[163309]/multiselect-button-checkbox(3262529)/3262529 |
+| 7 ГБ | params[163309]/multiselect-button-checkbox(3268613)/3268613 |
+| 8 ГБ | params[163309]/multiselect-button-checkbox(3262530)/3262530 |
+| 9 ГБ | params[163309]/multiselect-button-checkbox(3268614)/3268614 |
+| 10 ГБ | params[163309]/multiselect-button-checkbox(3268615)/3268615 |
+| 11 ГБ | params[163309]/multiselect-button-checkbox(3268616)/3268616 |
+| 12 ГБ | params[163309]/multiselect-button-checkbox(3262531)/3262531 |
+| 13 ГБ | params[163309]/multiselect-button-checkbox(3268617)/3268617 |
+| 14 ГБ | params[163309]/multiselect-button-checkbox(3268618)/3268618 |
+| 15 ГБ | params[163309]/multiselect-button-checkbox(3268619)/3268619 |
+| 16 ГБ | params[163309]/multiselect-button-checkbox(3262532)/3262532 |
+| 17 ГБ | params[163309]/multiselect-button-checkbox(3268620)/3268620 |
+| 18 ГБ | params[163309]/multiselect-button-checkbox(3268621)/3268621 |
+| 19 ГБ | params[163309]/multiselect-button-checkbox(3268622)/3268622 |
+| 20 ГБ | params[163309]/multiselect-button-checkbox(3268623)/3268623 |
+| 21 ГБ | params[163309]/multiselect-button-checkbox(3268624)/3268624 |
+| 22 ГБ | params[163309]/multiselect-button-checkbox(3268625)/3268625 |
+| 23 ГБ | params[163309]/multiselect-button-checkbox(3268626)/3268626 |
+| 24 ГБ | params[163309]/multiselect-button-checkbox(3262533)/3262533 |
+| 25 ГБ | params[163309]/multiselect-button-checkbox(3268627)/3268627 |
+| 26 ГБ | params[163309]/multiselect-button-checkbox(3268628)/3268628 |
+| 27 ГБ | params[163309]/multiselect-button-checkbox(3268629)/3268629 |
+| 28 ГБ | params[163309]/multiselect-button-checkbox(3268630)/3268630 |
+
+**16 ГБ: params[163309]/multiselect-button-checkbox(3262532)/3262532**. Это именно checkbox. Снимок показывает варианты до 28 ГБ, но не подтверждает, что список исчерпан; требуется полноценный обход длинных списков. Сведения из начального закрытого снимка не являются полным каталогом. Новых лотов нет.
