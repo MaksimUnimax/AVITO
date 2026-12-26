@@ -4,7 +4,7 @@ WEB_HANDS_V3
 Путь категории: /all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw
 Фильтры:
 price-to/input = 25000
-Количество: 150
-Со страницы: 1
+Минимум: 150
+Со страницы: 4
 Листать страницы: да
 END_WEB_HANDS

@@ -2524,6 +2524,81 @@
         "8547945955"
       ],
       "comment": "На страницах 1–4 цена подтверждена по адресу. В сохранённом адресе нет запроса и выбранной марки. Отдельные адреса переходов и версия расширения в отчёте отсутствуют. На странице 4 из 50 записей сохранены первые 4 до достижения лимита. Другие 46 не входят в квитанцию. Из 30 новых ID только A1 mini и лазерный гравёр в диапазоне 20 000–25 000 ₽. Состояние двух известных FlashForge взято из прежних карточек."
+    },
+    "a740dd2f-eb63-4eee-b5cc-27ba1f71dd80": {
+      "when": "2026-12-26T14:56:38.364Z",
+      "stage": "detail",
+      "status": "done",
+      "ids": [
+        "8477564372",
+        "8645589436",
+        "8442789420",
+        "8529357614",
+        "8426454608",
+        "8618769069",
+        "8475978206",
+        "4465160039",
+        "8475796959",
+        "8515938228",
+        "8537927013",
+        "8564884005",
+        "8547945955"
+      ],
+      "read": 13,
+      "requested": 13,
+      "delivery_fields_present": 0,
+      "unavailable": 0,
+      "reserved": [],
+      "previous_listing_receipt": "da8cfe34-f48d-4c84-a0a3-87db45c3a907",
+      "price_differences": [],
+      "closed_or_removed": 0,
+      "market_eligible": 5,
+      "market_eligible_ids": [
+        "8645589436",
+        "8442789420",
+        "8426454608",
+        "8564884005",
+        "8547945955"
+      ],
+      "source_tab_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw?f=ASgBAgECAkSoAoQKhMQX3qWaAwFFxpoMFXsiZnJvbSI6MCwidG8iOjI1MDAwfQ&p=4",
+      "duplicate_ids": 0,
+      "new_ids": 0,
+      "first_detail_count": 13,
+      "matched_urls": 13,
+      "matched_prices": 13,
+      "matched_titles": 13,
+      "idex_models": [],
+      "shared_carriage": [],
+      "unknown_head_count_ids": [
+        "8529357614",
+        "8618769069",
+        "4465160039",
+        "8475796959",
+        "8515938228",
+        "8537927013",
+        "8547945955"
+      ],
+      "without_model": [
+        "8529357614",
+        "8618769069",
+        "4465160039",
+        "8475796959",
+        "8515938228",
+        "8537927013"
+      ],
+      "confirmed_working_pairs": 0,
+      "repair_ids": [
+        "8477564372",
+        "8529357614"
+      ],
+      "requires_configuration_check": [
+        "8547945955"
+      ],
+      "condition_conflicts": [
+        "8442789420"
+      ],
+      "below_work_minimum": 13,
+      "comment": "Совпали все 13 ID, ссылки, порядок, цены и названия. Точная модель неизвестна у шести лотов, ещё у одного указана только основа самосбора. Подтверждения двух головок нет. Пять цен добавлены в общую историю FDM, самосбор учитывается отдельной группой. Для всех цен из этой очереди рабочий порог не достигнут."
     }
   },
   "listings": {
@@ -4014,6 +4089,24 @@
           "rubles": 5868,
           "title": "3D-принтер Anycubic",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T14:56:22.444Z",
+          "receipt": "a740dd2f-eb63-4eee-b5cc-27ba1f71dd80",
+          "rubles": 5868,
+          "title": "3D-принтер Anycubic",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Anycubic",
+          "area": "Москва",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заявлена готовность к печати. На платформе царапины. Продавец указывает остаток синего пластика.",
+          "direct_delivery": null,
+          "excluded_reason": "Модель не установлена.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -4694,6 +4787,25 @@
           "rubles": 4999,
           "title": "3D принтер MakerBot Replicator pabh65",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T14:55:05.221Z",
+          "receipt": "a740dd2f-eb63-4eee-b5cc-27ba1f71dd80",
+          "rubles": 4999,
+          "title": "3D принтер MakerBot Replicator pabh65",
+          "status": "Прочитано",
+          "model": "MakerBot Replicator+",
+          "brand": "MakerBot",
+          "area": "Москва",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "В начале описания прямо указано отсутствие печатающей головки. В перечне характеристик указана одна штатная головка. Печать в текущей комплектации невозможна.",
+          "direct_delivery": null,
+          "excluded_reason": "Отсутствует печатающая головка.",
+          "dual_head_status": "incomplete_or_repair",
+          "dual_head_verified": false,
+          "missing_head": true
         }
       ]
     },
@@ -4820,6 +4932,23 @@
           "rubles": 9500,
           "title": "3D принтер creality ender 3 + апгрейды",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T14:56:30.235Z",
+          "receipt": "a740dd2f-eb63-4eee-b5cc-27ba1f71dd80",
+          "rubles": 9500,
+          "title": "3D принтер creality ender 3 + апгрейды",
+          "status": "Прочитано",
+          "model": "Creality Ender-3 с экструдером Sprite",
+          "brand": "Creality",
+          "area": "Новосибирск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец заменил экструдер на Sprite и установил второй винт оси Z, датчик автокалибровки, тихую плату и опоры. Заявлена печать PETG и PLA. Второй винт Z не подтверждает вторую головку.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false
         }
       ]
     },
@@ -5654,6 +5783,24 @@
           "rubles": 16000,
           "title": "3D принтер flsun",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T14:56:00.052Z",
+          "receipt": "a740dd2f-eb63-4eee-b5cc-27ba1f71dd80",
+          "rubles": 16000,
+          "title": "3D принтер flsun",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Flsun",
+          "area": "Великий Новгород (по адресу объявления)",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец называет марку и заявляет отличное состояние. Точная модель и число головок не указаны.",
+          "direct_delivery": null,
+          "excluded_reason": "Модель не установлена.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -5864,6 +6011,24 @@
           "rubles": 6000,
           "title": "3D-принтер на базе prusa bear mk3s",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T14:56:38.307Z",
+          "receipt": "a740dd2f-eb63-4eee-b5cc-27ba1f71dd80",
+          "rubles": 6000,
+          "title": "3D-принтер на базе prusa bear mk3s",
+          "status": "Прочитано",
+          "model": "Самосбор на базе Prusa Bear MK3S",
+          "brand": "Другой",
+          "area": "Воткинск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец заявляет исправность, отдаёт запчасти и кронштейн. Точная сборка и число головок не описаны. Цена относится к самосбору, заводское происхождение не подтверждено.",
+          "direct_delivery": null,
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false,
+          "custom_build": true
         }
       ]
     },
@@ -5944,6 +6109,24 @@
           "rubles": 8990,
           "title": "3D принтер anycubic 2",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T14:56:14.619Z",
+          "receipt": "a740dd2f-eb63-4eee-b5cc-27ba1f71dd80",
+          "rubles": 8990,
+          "title": "3D принтер anycubic 2",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Anycubic",
+          "area": "Ижевск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заявлена работоспособность, в комплекте катушки. Цифра 2 в заголовке не позволяет определить серию или число головок.",
+          "direct_delivery": null,
+          "excluded_reason": "Модель не установлена.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -5960,6 +6143,24 @@
           "rubles": 10020,
           "title": "3d-принтер Elegoo бу",
           "status": "Выдача"
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T14:56:07.445Z",
+          "receipt": "a740dd2f-eb63-4eee-b5cc-27ba1f71dd80",
+          "rubles": 10020,
+          "title": "3d-принтер Elegoo бу",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Elegoo",
+          "area": "Разметелево",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец заявляет исправность и готовность к работе. Точная модель и технология печати неизвестны.",
+          "direct_delivery": null,
+          "excluded_reason": "Модель не установлена.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -8755,6 +8956,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T14:55:13.036Z",
+          "receipt": "a740dd2f-eb63-4eee-b5cc-27ba1f71dd80",
+          "rubles": 17000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Bambu Lab A1 CN",
+          "brand": "Bambu Lab",
+          "area": "Наро-Фоминск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "По заявлению продавца всё работает, есть коробка и документы. Версия CN. Продавец готов отправить аппарат. Условия привязки и доставки не указаны.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false,
+          "shipping_terms": "Продавец готов отправить. Условия не указаны."
         }
       ]
     },
@@ -8808,6 +9027,25 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T14:55:20.721Z",
+          "receipt": "a740dd2f-eb63-4eee-b5cc-27ba1f71dd80",
+          "rubles": 16000,
+          "title": "3D принтер с оригинальной упаковкой",
+          "status": "Прочитано",
+          "model": "Creality Ender-3 V3 SE",
+          "brand": "Creality",
+          "area": "Ойсхара",
+          "condition": "Новое",
+          "hours_reported": null,
+          "summary": "Продавец указал состояние «Новое», но описал два месяца использования и две израсходованные катушки PLA и PETG. Учитывается как б/у.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false,
+          "condition_conflict": true,
+          "assessed_condition": "Б/у"
         }
       ]
     },
@@ -8894,6 +9132,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T14:55:29.004Z",
+          "receipt": "a740dd2f-eb63-4eee-b5cc-27ba1f71dd80",
+          "rubles": 8390,
+          "title": "3D принтер область печати 400х400",
+          "status": "Прочитано",
+          "model": null,
+          "brand": "Wanhao",
+          "area": "Орехово-Зуевский г. о.",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Поле 400 × 400 мм. Моторы оси Z дёргаются. Продавец прямо пишет о необходимости ремонта.",
+          "direct_delivery": null,
+          "excluded_reason": "Неисправна ось Z. Точная модель неизвестна.",
+          "dual_head_status": "incomplete_or_repair",
+          "dual_head_verified": false
         }
       ]
     },
@@ -9016,6 +9272,24 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T14:55:44.670Z",
+          "receipt": "a740dd2f-eb63-4eee-b5cc-27ba1f71dd80",
+          "rubles": 7500,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": null,
+          "brand": null,
+          "area": "Челябинск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Продавец не указал модель, комплектацию и работоспособность.",
+          "direct_delivery": null,
+          "excluded_reason": "Недостаточно данных.",
+          "dual_head_status": "unconfirmed",
+          "dual_head_verified": false
         }
       ]
     },
@@ -9119,6 +9393,23 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T14:55:36.527Z",
+          "receipt": "a740dd2f-eb63-4eee-b5cc-27ba1f71dd80",
+          "rubles": 10000,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Anycubic Kobra 2 Neo",
+          "brand": "Anycubic",
+          "area": "Холмск",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "У продавца указано Cobra 2 Neo. В комплекте две новые пластины, запасной хотенд, десять сопел и пластик. Запасной хотенд не подтверждает наличие второй установленной головки.",
+          "direct_delivery": null,
+          "dual_head_status": "no_evidence_of_two_heads",
+          "dual_head_verified": false
         }
       ]
     },
@@ -9205,6 +9496,25 @@
           "status": "Выдача",
           "dual_head_verified": false,
           "needs_detail": true
+        },
+        {
+          "stage": "detail",
+          "timestamp": "2026-12-26T14:55:52.388Z",
+          "receipt": "a740dd2f-eb63-4eee-b5cc-27ba1f71dd80",
+          "rubles": 6900,
+          "title": "3D принтер",
+          "status": "Прочитано",
+          "model": "Anycubic Photon S",
+          "brand": "Anycubic",
+          "area": "Санкт-Петербург",
+          "condition": "Б/у",
+          "hours_reported": null,
+          "summary": "Заявлены исправность и наличие коробки. Photon S использует фотополимерную смолу.",
+          "direct_delivery": null,
+          "excluded_reason": "Не подходит для печати прутком PETG.",
+          "dual_head_status": "resin",
+          "dual_head_verified": false,
+          "source": "https://store.anycubic.com/collections/end-of-life/products/anycubic-photon-s"
         }
       ]
     }
