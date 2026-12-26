@@ -1980,7 +1980,7 @@
     "verified_ids": [],
     "market": [],
     "work": [],
-    "remaining": "Начать с модели Sovol SV04. Учесть варианты SV-04 и SV 04. Следующие проходы запланированы отдельно для FlashForge Creator Pro 2, JGMAKER Artist D, Tenlog TL-D3 Pro и других подходящих моделей. Запуск очередного прохода после проверки результата текущего.",
+    "remaining": "По всей России до 25 000 ₽, все марки. Охват не подтверждён. Не повторять связку «Запрос» и цены в 3.3.1 с другой моделью. До нового задания проверить сохранение категории и цены при изменении формы, затем сверить с журналом. Среди моделей для проверки остаются Sovol SV04 (SV-04, SV 04), FlashForge Creator Pro 2, JGMAKER Artist D и Tenlog TL-D3 Pro.",
     "attempts": [
       {
         "status": "failed_before_write",
@@ -2039,26 +2039,132 @@
         "receipt": "564c21fe-9975-4fe4-9551-608c59f2c65c",
         "when": "2026-12-26T10:38:19.906Z",
         "note": "Условие по слову IDEX в отчёте не доказывает соответствие товаров. Не повторять этот проход без изменения способа проверки."
+      },
+      {
+        "status": "failed_during_fill",
+        "issued_on": "2026-12-26",
+        "category": "3D-принтеры",
+        "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+        "command_file": "scan-dual-head.txt",
+        "region": "Вся Россия",
+        "condition": "любое",
+        "price_from": null,
+        "price_to": 25000,
+        "query": "SV04",
+        "brand_filter": null,
+        "description": null,
+        "start": 1,
+        "paginate": false,
+        "target": 50,
+        "verify": "Сверить общероссийский раздел, запрос SV04 в основной строке поиска и цену до 25 000 ₽. Отсутствие других марок и запросов в адресе и форме. Проверить состав выдачи и карточки полных аппаратов с двумя независимыми головками. Исключить детали и авансы. Проверить ID по всему реестру.",
+        "command_ref": "0ee80753f57ed7664e4d15d1cda57aafa0f58099",
+        "diagnostic": {
+          "category": "3D-принтеры",
+          "fields": [
+            {
+              "action": "fill",
+              "at": 1798282318938,
+              "before": "",
+              "committed": true,
+              "expected": "SV04",
+              "immediate": "SV04",
+              "kind": "text",
+              "marker": "search-form/suggest/input",
+              "name": "Поиск",
+              "observed": [
+                {
+                  "actual": "SV04",
+                  "ms": 967
+                }
+              ],
+              "step": 1,
+              "target": "Поиск",
+              "trace": {
+                "accepted": true,
+                "afterCommit": "SV04",
+                "afterInput": "SV04",
+                "before": "",
+                "events": [
+                  {
+                    "event": "change",
+                    "inputType": "",
+                    "trusted": true,
+                    "value": "SV04"
+                  },
+                  {
+                    "event": "blur",
+                    "inputType": "",
+                    "trusted": true,
+                    "value": ""
+                  },
+                  {
+                    "event": "input",
+                    "inputType": "insertText",
+                    "trusted": true,
+                    "value": "SV04"
+                  }
+                ],
+                "focused": "",
+                "method": "insertText",
+                "replaced": false
+              },
+              "transient": false
+            },
+            {
+              "action": "fill",
+              "at": 1798282320490,
+              "before": "",
+              "expected": "25000",
+              "immediate": "",
+              "kind": "text",
+              "marker": "price-to/input",
+              "name": "Цена до",
+              "observed": [],
+              "step": 2,
+              "target": "Цена до",
+              "trace": {
+                "accepted": true,
+                "afterCommit": "",
+                "afterInput": "",
+                "before": "",
+                "events": [
+                  {
+                    "event": "input",
+                    "inputType": "insertText",
+                    "trusted": true,
+                    "value": "25000"
+                  },
+                  {
+                    "event": "blur",
+                    "inputType": "",
+                    "trusted": true,
+                    "value": ""
+                  },
+                  {
+                    "event": "input",
+                    "inputType": "",
+                    "trusted": false,
+                    "value": ""
+                  }
+                ],
+                "focused": "",
+                "method": "insertText",
+                "replaced": false
+              },
+              "transient": false
+            }
+          ],
+          "message": "«Цена до» — ожидалось 25000, на странице не найдено. Сохранение остановлено.",
+          "reason": "FIELD",
+          "samples": [],
+          "stage": "fill",
+          "version": "3.3.1"
+        },
+        "items_saved": 0,
+        "note": "Поиск SV04 подтверждён только в поле ввода. Цену ввели, но не удалось повторно прочитать. На снимке видны 25 000 ₽, путь «Главная → SV04» и посторонние товары. Причина расхождения не установлена. Сбор не начался."
       }
     ],
-    "next_scan": {
-      "status": "issued",
-      "issued_on": "2026-12-26",
-      "category": "3D-принтеры",
-      "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
-      "command_file": "scan-dual-head.txt",
-      "region": "Вся Россия",
-      "condition": "любое",
-      "price_from": null,
-      "price_to": 25000,
-      "query": "SV04",
-      "brand_filter": null,
-      "description": null,
-      "start": 1,
-      "paginate": false,
-      "target": 50,
-      "verify": "Сверить общероссийский раздел, запрос SV04 в основной строке поиска и цену до 25 000 ₽. Отсутствие других марок и запросов в адресе и форме. Проверить состав выдачи и карточки полных аппаратов с двумя независимыми головками. Исключить детали и авансы. Проверить ID по всему реестру."
-    },
+    "next_scan": null,
     "rules": "../WEB_HANDS_SEARCH.md",
     "work_min_price": 20000,
     "previous_ranges": [
