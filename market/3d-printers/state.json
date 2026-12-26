@@ -1967,8 +1967,8 @@
     }
   ],
   "dual_head": {
-    "price_from": 20000,
-    "price_to": 50000,
+    "price_from": null,
+    "price_to": 25000,
     "region": "Вся Россия",
     "condition": "любое",
     "separate_heads_required": true,
@@ -1980,7 +1980,7 @@
     "verified_ids": [],
     "market": [],
     "work": [],
-    "remaining": "Составить перечень точных моделей и вариантов написания. Учитывать варианты с разными головками без слова IDEX. Сверить применимость фильтров с живой выдачей, отделять кандидатов от подтверждённых аппаратов.",
+    "remaining": "Начать с модели Sovol SV04. Учесть варианты SV-04 и SV 04. Следующие проходы запланированы отдельно для FlashForge Creator Pro 2, JGMAKER Artist D, Tenlog TL-D3 Pro и других подходящих моделей. Запуск очередного прохода после проверки результата текущего.",
     "attempts": [
       {
         "status": "failed_before_write",
@@ -2041,7 +2041,32 @@
         "note": "Условие по слову IDEX в отчёте не доказывает соответствие товаров. Не повторять этот проход без изменения способа проверки."
       }
     ],
-    "next_scan": null,
-    "rules": "../WEB_HANDS_SEARCH.md"
+    "next_scan": {
+      "status": "issued",
+      "issued_on": "2026-12-26",
+      "category": "3D-принтеры",
+      "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+      "command_file": "scan-dual-head.txt",
+      "region": "Вся Россия",
+      "condition": "любое",
+      "price_from": null,
+      "price_to": 25000,
+      "query": "SV04",
+      "brand_filter": null,
+      "description": null,
+      "start": 1,
+      "paginate": false,
+      "target": 50,
+      "verify": "Сверить общероссийский раздел, запрос SV04 в основной строке поиска и цену до 25 000 ₽. Отсутствие других марок и запросов в адресе и форме. Проверить состав выдачи и карточки полных аппаратов с двумя независимыми головками. Исключить детали и авансы. Проверить ID по всему реестру."
+    },
+    "rules": "../WEB_HANDS_SEARCH.md",
+    "work_min_price": 20000,
+    "previous_ranges": [
+      {
+        "price_from": 20000,
+        "price_to": 50000,
+        "as_of": "b5a6115d13ebffa34703116434e097d8b00712cf"
+      }
+    ]
   }
 }
