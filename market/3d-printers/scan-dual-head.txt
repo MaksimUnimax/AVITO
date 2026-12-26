@@ -1,10 +1,2 @@
-WEB_HANDS_V3
-Режим: AVITO_UI
-Категория: 3D-принтеры
-Фильтры:
-params[197063]/multiselect-button-checkbox(22627197)/22627197 = да
-price-to/input = 25000
-Количество: 50
-Со страницы: 1
-Листать страницы: нет
-END_WEB_HANDS
+Архив 3.3.1. Проверка Sovol и 25 000 ₽ остановлена при смене пути. Сбор не начался.
+https://github.com/MaksimUnimax/AVITO/blob/0c509e0d17d3dc374cf5bba157e5f3dc847d23cf/market/3d-printers/scan-dual-head.txt

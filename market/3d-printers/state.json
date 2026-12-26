@@ -1980,7 +1980,7 @@
     "verified_ids": [],
     "market": [],
     "work": [],
-    "remaining": "После проверки первой страницы Sovol продолжить по другим маркам, включая FlashForge, BCN3D, Raise3D и Snapmaker. Учесть модели без отметки производителя, в том числе JGMAKER Artist D и Tenlog TL-D3 Pro. Связку «Запрос» и цены 3.3.1 не повторять.",
+    "remaining": "Sovol не проверен. Не повторять задание на 3.3.1. До выдачи следующего задания проверить обработку смены адреса во время заполнения. Сохранить поиск FlashForge, BCN3D, Raise3D, Snapmaker и других марок. Проверить также лоты без указания производителя и модели.",
     "attempts": [
       {
         "status": "failed_before_write",
@@ -2162,31 +2162,152 @@
         },
         "items_saved": 0,
         "note": "Поиск SV04 подтверждён только в поле ввода. Цену ввели, но не удалось повторно прочитать. На снимке видны 25 000 ₽, путь «Главная → SV04» и посторонние товары. Причина расхождения не установлена. Сбор не начался."
+      },
+      {
+        "status": "failed_during_fill",
+        "issued_on": "2026-12-26",
+        "category": "3D-принтеры",
+        "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+        "command_file": "scan-dual-head.txt",
+        "region": "Вся Россия",
+        "condition": "любое",
+        "price_from": null,
+        "price_to": 25000,
+        "query": null,
+        "brands": [
+          "Sovol"
+        ],
+        "brand_filter": "params[197063]/multiselect-button-checkbox(22627197)/22627197",
+        "description": null,
+        "start": 1,
+        "paginate": false,
+        "target": 50,
+        "mode": "AVITO_UI",
+        "verify": "Сверить общероссийскую категорию, отсутствие старого запроса, один выбранный флажок Sovol и верхнюю границу 25 000 ₽. Отобрать в том числе SV04, SV-04 и SV 04. Проверять по карточкам два отдельных печатающих узла, состояние и цену комплекта. Удалить повторы по всему реестру.",
+        "live_verified": false,
+        "command_ref": "0c509e0d17d3dc374cf5bba157e5f3dc847d23cf",
+        "diagnostic": {
+          "category": "3D-принтеры",
+          "fields": [
+            {
+              "action": "toggle",
+              "at": 1798283026406,
+              "before": false,
+              "binding": [
+                {
+                  "byId": false,
+                  "controlMarker": "params[197063]/multiselect-button-checkbox(22627197)/?",
+                  "labelConflict": false,
+                  "markerKind": "same-option",
+                  "nested": true,
+                  "reciprocal": true,
+                  "sameForm": true
+                }
+              ],
+              "expected": true,
+              "immediate": true,
+              "kind": "checkbox",
+              "marker": "params[197063]/multiselect-button-checkbox(22627197)/22627197",
+              "name": "Sovol",
+              "observed": [
+                {
+                  "actual": true,
+                  "ms": 403,
+                  "ok": true,
+                  "phase": "заполнение"
+                }
+              ],
+              "target": "data-marker='params[197063]/multiselect-button-checkbox(22627197)/22627197'"
+            },
+            {
+              "action": "fill",
+              "at": 1798283026406,
+              "before": "",
+              "expected": "25000",
+              "immediate": "",
+              "kind": "text",
+              "marker": "price-to/input",
+              "name": "Цена до",
+              "observed": [
+                {
+                  "actual": "25 000",
+                  "ms": 403,
+                  "ok": true,
+                  "phase": "заполнение"
+                }
+              ],
+              "target": "data-marker='price-to/input'",
+              "trace": {
+                "accepted": true,
+                "afterCommit": "",
+                "afterInput": "",
+                "before": "",
+                "events": [
+                  {
+                    "event": "input",
+                    "inputType": "insertText",
+                    "trusted": true,
+                    "value": "25000"
+                  },
+                  {
+                    "event": "blur",
+                    "inputType": "",
+                    "trusted": true,
+                    "value": ""
+                  },
+                  {
+                    "event": "input",
+                    "inputType": "",
+                    "trusted": false,
+                    "value": ""
+                  }
+                ],
+                "focused": "",
+                "method": "insertText",
+                "replaced": false
+              }
+            }
+          ],
+          "message": "Изменился регион или раздел формы. Заполнение остановлено.",
+          "readiness": {
+            "attempts": 9,
+            "code": "CHANGED",
+            "documentState": "",
+            "elapsedMs": 1989,
+            "operation": "snapshot",
+            "submissions": 0,
+            "submitAttempts": 0,
+            "tabState": "complete",
+            "writeAttempts": 1,
+            "writes": 1
+          },
+          "reason": "CHANGED",
+          "requestedMarkers": [
+            "params[197063]/multiselect-button-checkbox(22627197)/22627197",
+            "price-to/input"
+          ],
+          "samples": [
+            {
+              "at": 1798283026809,
+              "ok": [
+                true,
+                true
+              ],
+              "phase": "заполнение",
+              "values": [
+                true,
+                "25 000"
+              ]
+            }
+          ],
+          "stage": "fill",
+          "version": "3.3.1"
+        },
+        "items_saved": 0,
+        "note": "Флажок и цена совпали в одном снимке через 403 мс. Путь изменился до применения. Невозможно установить, была ли это ветка марки или другая выдача. Сохранённых объявлений нет."
       }
     ],
-    "next_scan": {
-      "status": "issued",
-      "issued_on": "2026-12-26",
-      "category": "3D-принтеры",
-      "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
-      "command_file": "scan-dual-head.txt",
-      "region": "Вся Россия",
-      "condition": "любое",
-      "price_from": null,
-      "price_to": 25000,
-      "query": null,
-      "brands": [
-        "Sovol"
-      ],
-      "brand_filter": "params[197063]/multiselect-button-checkbox(22627197)/22627197",
-      "description": null,
-      "start": 1,
-      "paginate": false,
-      "target": 50,
-      "mode": "AVITO_UI",
-      "verify": "Сверить общероссийскую категорию, отсутствие старого запроса, один выбранный флажок Sovol и верхнюю границу 25 000 ₽. Отобрать в том числе SV04, SV-04 и SV 04. Проверять по карточкам два отдельных печатающих узла, состояние и цену комплекта. Удалить повторы по всему реестру.",
-      "live_verified": false
-    },
+    "next_scan": null,
     "rules": "../WEB_HANDS_SEARCH.md",
     "work_min_price": 20000,
     "previous_ranges": [
