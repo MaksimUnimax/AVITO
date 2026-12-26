@@ -4,6 +4,6 @@ WEB_HANDS_V3
 price-to/input = 25000
 params[197063]/multiselect-button-checkbox(22627178)/22627178 = нет
 Количество: 150
-Со страницы: 1
+Со страницы: 4
 Листать страницы: да
 END_WEB_HANDS
