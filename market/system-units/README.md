@@ -1,12 +1,18 @@
 # Системные блоки до 15 000 ₽ · 2026-12-26
 
-Срез на указанную дату, Asia/Qyzylorda. Уникальных объявлений в реестре — 631, с подробными карточками — 107. Для сравнения вручную отобрано конфигураций — 25.
+Срез на указанную дату, Asia/Qyzylorda. Уникальных объявлений в реестре — 631, с подробными карточками — 108. Для сравнения вручную отобрано конфигураций — 26.
 
-Отдельная выборка с 16 ГБ и прежней нижней границей 8 000 ₽ не охватывает весь рынок до 15 000 ₽.
+**Проверка 26 декабря, 10:04–10:06 (UTC+5).** Из 15 карточек открылись 14. [Dell OptiPlex 5040](https://www.avito.ru/schelkovo/nastolnye_kompyutery/sistemnyy_blok_dell_optiplex_5040_8649769641) недоступен. Его прежняя цена 10 000 ₽ остаётся в истории. В 14 открывшихся карточках поле доставки пустое. Отчёт не показывает, была ли на странице кнопка «Купить с доставкой».
 
-Проверено за день по очереди **0 из 15**. Последний полный обход — ещё не было.
+Два изменения в десятке по цене. [HP ProDesk с 16 ГБ](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_16256gb_8497441196) вошёл на 9-е место после проверки SSD 256 ГБ и состояния. [i5-6400T с 32 ГБ и GTX 560](https://www.avito.ru/apatity/nastolnye_kompyutery/kompyuter_intel_core_i5_32_gb_ozu_ssd_8551015442) занял 10-е место. Цена того же лота снизилась с 9 999 до 8 999 ₽ (−10,0%). Сравнимых предложений для оценки перепродажи этой сборки пока нет.
 
-[Проверить оставшиеся карточки](check.txt) · [Новые предложения](scan.txt) · [Правила расчёта](../README.md) · [Журнал](state.json)
+Выборка пока охватывает лишь часть предложений по России. Следующая партия — 50 системных блоков до 15 000 ₽ без нижней границы и ограничения по ОЗУ.
+
+Доставка, комиссии, подготовка и торг пока неизвестны. Указанная разница цен задаёт предел суммарных расходов при продаже по цене аналога. Для рабочей медианы нужны три независимых продавца.
+
+Проверено за день по очереди **15 из 15**. Последний полный обход — 2026-12-26.
+
+[Новые предложения](scan.txt) · [Правила расчёта](../README.md) · [Журнал](state.json)
 
 ## ТОП-10 доступных к покупке
 
@@ -14,8 +20,9 @@
 
 ## Сигналы за день
 
-- [HP ProDesk i5-6500 · 16/256](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_16256gb_8497441196) за **8 690 ₽**. Ориентир [10 500 ₽](https://www.avito.ru/moskva/nastolnye_kompyutery/lenovo_m910s_8684949108) · аналогов 1. Разница 1 810 ₽ (17,2%). В заголовке HP 16/256, пока неизвестны тип диска, состояние и доставка.
-- [HP ProDesk 600 G2 i5-6500 · 8/256](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_8256gb_8548213623) за **6 990 ₽**. Ориентир [9 000 ₽](https://www.avito.ru/vologda/nastolnye_kompyutery/intel_core_i5_ddr4-8_gb._ssd-240_8608714812) · аналогов 1. Разница 2 010 ₽ (22,3%). ПК HP с 8 ГБ и SSD 256. У аналога SSD 240–256, доставка требует согласования.
+- [HP ProDesk 600 G2 i5-6500 · 16/256](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_16256gb_8497441196) за **8 690 ₽**. Ориентир [10 500 ₽](https://www.avito.ru/moskva/nastolnye_kompyutery/lenovo_m910s_8684949108) · аналогов 1. Разница 1 810 ₽ (17,2%). SSD 256 ГБ подтверждён. У HP сильные царапины, у Lenovo в Москве заявлен целый корпус. Разницу может поглотить скидка за внешний вид. Отправку нужно согласовать.
+- [HP ProDesk 600 G2 i5-6500 · 8/256](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_8256gb_8548213623) за **6 990 ₽**. Ориентир [9 000 ₽](https://www.avito.ru/vologda/nastolnye_kompyutery/intel_core_i5_ddr4-8_gb._ssd-240_8608714812) · аналогов 1. Разница 2 010 ₽ (22,3%). В Санкт-Петербурге заявлено 9 шт. Цена за один. Уточнить состояние и отправку. В Вологде другой HP с SSD 240–256 ГБ.
+- [i3-10100 · 8/256, новый](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/novyy_sistemnyy_blok_i3_10100_ssd_256gb_8gb_ddr4_8376298908) за **13 000 ₽**. Ориентир [14 449 ₽](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/sistemnyy_blok_i3-10100_8_gb_ssd.m2_256_gb_8371997689) · аналогов 1. Разница 1 449 ₽ (10,0%). Оба объявления из Санкт-Петербурга. У аналога указан M.2 без уточнения интерфейса. Вероятный дубль того же продавца за 13 000 ₽ исключён.
 
 По одному или двум аналогам вывод предварительный. Разница в цене не равна прибыли.
 
@@ -33,8 +40,8 @@
 | 6 | [HP ProDesk 600 G2 i5-6500](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_8256gb_8548213623) · 8 ГБ · SSD 256 | 6 990 ₽ | 2026-12-25 | нужно согласовать отправку |
 | 7 | [HP EliteDesk 800 G1 i7-4790](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/hp_elitedesk_i7_12256gb_8613398312) · 12 ГБ · SSD 256 | 7 490 ₽ | 2026-12-25 | царапины, отправка по согласованию |
 | 8 | [HP 280 G2 MT i5-6600K](https://www.avito.ru/moskva/nastolnye_kompyutery/ofisnyy_kompyuter_hp_280_g2_mt_business_i5-6600k_8587785334) · 8 ГБ · SSD 480 + HDD 1000 | 8 200 ₽ | 2026-12-26 | уточнить плату и состояние дисков |
-| 9 | [HP ProDesk i5-6500](https://www.avito.ru/vologda/nastolnye_kompyutery/intel_core_i5_ddr4-8_gb._ssd-240_8608714812) · 8 ГБ · SSD 240–256 | 9 000 ₽ | 2026-12-25 | уточнить ёмкость, доплата за 16 ГБ |
-| 10 | [i3-8100 Slim](https://www.avito.ru/moskva/nastolnye_kompyutery/i3-8100_b360m_ddr4_8gb_slim_8641707000) · 8 ГБ · HDD 500 | 9 300 ₽ | 2026-12-25 | скидка по 30.12, продавец исключает доставку |
+| 9 | [HP ProDesk 600 G2 i5-6500](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_16256gb_8497441196) · 16 ГБ · SSD 256 | 8 690 ₽ | 2026-12-26 | сильные царапины, отправка по согласованию |
+| 10 | [i5-6400T + GTX 560](https://www.avito.ru/apatity/nastolnye_kompyutery/kompyuter_intel_core_i5_32_gb_ozu_ssd_8551015442) · 32 ГБ · SSD 120 + HDD 250 | 8 999 ₽ | 2026-12-26 | GTX 560, условия отправки требуют уточнения |
 
 ### Снятые ориентиры
 

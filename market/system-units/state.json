@@ -6,7 +6,7 @@
   "comparable_days": 30,
   "min_other_sellers": 3,
   "last_prompt": "2026-12-26",
-  "last_full_check": null,
+  "last_full_check": "2026-12-26",
   "registry_at_start": "2026-12-26T04:40:54.582Z",
   "ids": [
     "8497441196",
@@ -25,7 +25,173 @@
     "8526046680",
     "8649769641"
   ],
-  "checks": [],
+  "checks": [
+    {
+      "id": "8497441196",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": true,
+      "verified": null,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Сильные царапины. Продавец заявляет исправность обоих ПК, цену за один и две недели на проверку. Отправку нужно согласовать."
+    },
+    {
+      "id": "8548213623",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Продавец заявляет 9 шт. и две недели на проверку. Уточнить состояние экземпляра и отправку."
+    },
+    {
+      "id": "8613398312",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Царапины. Продавец заявляет 2 шт. и две недели на проверку. Отправку нужно согласовать."
+    },
+    {
+      "id": "8587785334",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Номера платы в параметрах и описании расходятся. Проверить диски. Цена прежняя."
+    },
+    {
+      "id": "8551015442",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Снижение с 9 999 ₽ до 8 999 ₽. Условие отправки о полной оплате требует уточнения."
+    },
+    {
+      "id": "8685283849",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Две планки по 4 ГБ. Модель платы выбрана условно. Уточнить комплектность и питание."
+    },
+    {
+      "id": "8565076209",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "В описании указаны две цены, 13 500 и 14 000 ₽. В заголовке SSD 256, в тексте 240 ГБ. Исключён до уточнения."
+    },
+    {
+      "id": "7325967645",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "В описании MSI H310M, в параметрах ASUS PRIME H310I-PLUS. GTX 1650 за отдельную плату. Исключён до уточнения."
+    },
+    {
+      "id": "8376298908",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": true,
+      "verified": null,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Заявлен новый ПК. Модель платы не указана. Почтой России продавец не отправляет."
+    },
+    {
+      "id": "4286068028",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "В описании указаны две цены, 13 500 и 13 900 ₽, и разное количество. Исключён до уточнения."
+    },
+    {
+      "id": "8645482650",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": true,
+      "verified": true,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Заявлен исправным. Память DDR3, дополнительно HDD 500 ГБ. Тесты при самовывозе."
+    },
+    {
+      "id": "8591229913",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Уточнить модель процессора и число потоков. Отправка по России заявлена словами."
+    },
+    {
+      "id": "8415504948",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": true,
+      "verified": null,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Заявлены хорошее состояние и оригинальный блок питания 90 Вт."
+    },
+    {
+      "id": "8526046680",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": true,
+      "verified": true,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "В комплекте RX 570 4 ГБ. Продавец заявляет исправность. Уточнить состояние дисков."
+    },
+    {
+      "id": "8649769641",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "active": false,
+      "verified": false,
+      "direct": false,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Объявление недоступно. Предыдущая цена 10 000 ₽ сохранена в истории. Причина недоступности неизвестна."
+    }
+  ],
   "announced": [
     {
       "id": "8497441196",
@@ -34,8 +200,11 @@
       "reference_price": 10500,
       "day": "2026-12-26",
       "confidence": "one_reference",
-      "note": "В заголовке HP 16/256, пока неизвестны тип диска, состояние и доставка.",
-      "name": "HP ProDesk i5-6500 · 16/256"
+      "note": "SSD 256 ГБ подтверждён. У HP сильные царапины, у Lenovo в Москве заявлен целый корпус. Разницу может поглотить скидка за внешний вид. Отправку нужно согласовать.",
+      "name": "HP ProDesk 600 G2 i5-6500 · 16/256",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "n": 1,
+      "reference_receipt": "a0020ee6-fc52-47db-b842-e26fc319859f"
     },
     {
       "id": "8548213623",
@@ -44,8 +213,24 @@
       "reference_price": 9000,
       "day": "2026-12-26",
       "confidence": "one_reference",
-      "note": "ПК HP с 8 ГБ и SSD 256. У аналога SSD 240–256, доставка требует согласования.",
-      "name": "HP ProDesk 600 G2 i5-6500 · 8/256"
+      "note": "В Санкт-Петербурге заявлено 9 шт. Цена за один. Уточнить состояние и отправку. В Вологде другой HP с SSD 240–256 ГБ.",
+      "name": "HP ProDesk 600 G2 i5-6500 · 8/256",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "n": 1,
+      "reference_receipt": "93b372d8-508c-4c33-9fe7-572eaa0cc654"
+    },
+    {
+      "id": "8376298908",
+      "price": 13000,
+      "reference_id": "8371997689",
+      "reference_price": 14449,
+      "day": "2026-12-26",
+      "confidence": "one_reference",
+      "n": 1,
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "reference_receipt": "a0020ee6-fc52-47db-b842-e26fc319859f",
+      "name": "i3-10100 · 8/256, новый",
+      "note": "Оба объявления из Санкт-Петербурга. У аналога указан M.2 без уточнения интерфейса. Вероятный дубль того же продавца за 13 000 ₽ исключён."
     }
   ],
   "archive": [
@@ -145,7 +330,8 @@
       "group": "used-oem-i5-6500-8-ssd240-256",
       "price": 6990,
       "receipt": "21dd63be-36a5-49b7-8ff4-5f4cbb3f4d64",
-      "at": "2026-12-25T10:16:00.550Z"
+      "at": "2026-12-25T10:16:00.550Z",
+      "seller": "seller-8548213623"
     },
     {
       "id": "8613398312",
@@ -178,7 +364,8 @@
       "group": "used-oem-i5-6500-8-ssd240-256",
       "price": 9000,
       "receipt": "93b372d8-508c-4c33-9fe7-572eaa0cc654",
-      "at": "2026-12-25T08:27:21.593Z"
+      "at": "2026-12-25T08:27:21.593Z",
+      "seller": "seller-8608714812"
     },
     {
       "id": "8641707000",
@@ -244,7 +431,8 @@
       "group": "used-oem-i5-6500-16-ssd240-256",
       "price": 10500,
       "receipt": "a0020ee6-fc52-47db-b842-e26fc319859f",
-      "at": "2026-12-25T07:24:26.543Z"
+      "at": "2026-12-25T07:24:26.543Z",
+      "seller": "seller-8684949108"
     },
     {
       "id": "8649769641",
@@ -299,7 +487,8 @@
       "group": "new-i3-10100-8-ssd256",
       "price": 13000,
       "receipt": "a0020ee6-fc52-47db-b842-e26fc319859f",
-      "at": "2026-12-25T07:23:09.724Z"
+      "at": "2026-12-25T07:23:09.724Z",
+      "seller": "seller-8376298908"
     },
     {
       "id": "8336854903",
@@ -310,7 +499,8 @@
       "group": "new-i3-10100-8-ssd256",
       "price": 13000,
       "receipt": "a0020ee6-fc52-47db-b842-e26fc319859f",
-      "at": "2026-12-25T07:23:17.007Z"
+      "at": "2026-12-25T07:23:17.007Z",
+      "seller": "seller-8376298908"
     },
     {
       "id": "8371997689",
@@ -321,7 +511,8 @@
       "group": "new-i3-10100-8-ssd256",
       "price": 14449,
       "receipt": "a0020ee6-fc52-47db-b842-e26fc319859f",
-      "at": "2026-12-25T07:24:40.675Z"
+      "at": "2026-12-25T07:24:40.675Z",
+      "seller": "seller-8371997689"
     },
     {
       "id": "8415504948",
@@ -355,9 +546,143 @@
       "price": 14000,
       "receipt": "313f291d-3cdc-4f2a-9a30-4e8f5903194b",
       "at": "2026-12-26T03:08:47.917Z"
+    },
+    {
+      "id": "8497441196",
+      "name": "HP ProDesk 600 G2 i5-6500",
+      "ram": 16,
+      "disk": "SSD 256",
+      "comment": "сильные царапины, отправка по согласованию",
+      "group": null,
+      "price": 8690,
+      "at": "2026-12-26T05:04:55.816Z",
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "seller": "seller-8548213623"
+    },
+    {
+      "id": "8548213623",
+      "name": "HP ProDesk 600 G2 i5-6500",
+      "ram": 8,
+      "disk": "SSD 256",
+      "comment": "нужно согласовать отправку",
+      "group": "used-oem-i5-6500-8-ssd240-256",
+      "price": 6990,
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "at": "2026-12-26T05:05:05.493Z",
+      "seller": "seller-8548213623"
+    },
+    {
+      "id": "8613398312",
+      "name": "HP EliteDesk 800 G1 i7-4790",
+      "ram": 12,
+      "disk": "SSD 256",
+      "comment": "царапины, отправка по согласованию",
+      "group": null,
+      "price": 7490,
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "at": "2026-12-26T05:05:13.887Z",
+      "seller": "seller-8548213623"
+    },
+    {
+      "id": "8587785334",
+      "name": "HP 280 G2 MT i5-6600K",
+      "ram": 8,
+      "disk": "SSD 480 + HDD 1000",
+      "comment": "уточнить плату и состояние дисков",
+      "group": null,
+      "price": 8200,
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "at": "2026-12-26T05:05:21.717Z",
+      "seller": "seller-8587785334"
+    },
+    {
+      "id": "8551015442",
+      "name": "i5-6400T + GTX 560",
+      "ram": 32,
+      "disk": "SSD 120 + HDD 250",
+      "comment": "GTX 560, условия отправки требуют уточнения",
+      "group": null,
+      "price": 8999,
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "at": "2026-12-26T05:05:28.651Z",
+      "seller": "seller-8551015442"
+    },
+    {
+      "id": "8685283849",
+      "name": "Brenuc N5C Ryzen 5 7430U",
+      "ram": 8,
+      "disk": "NVMe 128",
+      "comment": "проверить БП и охлаждение",
+      "group": null,
+      "price": 10000,
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "at": "2026-12-26T05:05:35.639Z",
+      "seller": "seller-8685283849"
+    },
+    {
+      "id": "8376298908",
+      "name": "i3-10100",
+      "ram": 8,
+      "disk": "NVMe 256",
+      "comment": "модель платы не указана, Почтой России не отправляют",
+      "group": "new-i3-10100-8-ssd256",
+      "price": 13000,
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "at": "2026-12-26T05:05:57.513Z",
+      "seller": "seller-8376298908"
+    },
+    {
+      "id": "8645482650",
+      "name": "i7-6700 + GTX 650",
+      "ram": 16,
+      "disk": "SSD 250 + HDD 500",
+      "comment": "DDR3, проверить БП",
+      "group": null,
+      "price": 10400,
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "at": "2026-12-26T05:06:12.269Z",
+      "seller": "seller-8645482650"
+    },
+    {
+      "id": "8591229913",
+      "name": "HP 290 G1 i7-7700",
+      "ram": 8,
+      "disk": "SSD 240",
+      "comment": "проверить данные о процессоре и доставку",
+      "group": null,
+      "price": 14000,
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "at": "2026-12-26T05:06:20.550Z",
+      "seller": "seller-8565076209"
+    },
+    {
+      "id": "8415504948",
+      "name": "Dell OptiPlex 5060 i5-8500T",
+      "ram": 8,
+      "disk": "NVMe 256",
+      "comment": "энергоэкономичная версия процессора",
+      "group": null,
+      "price": 14000,
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "at": "2026-12-26T05:06:27.578Z",
+      "seller": "seller-8415504948"
+    },
+    {
+      "id": "8526046680",
+      "name": "Legion T530 Ryzen 5 2400G + RX 570",
+      "ram": 8,
+      "disk": "SSD 128 + HDD 932",
+      "comment": "проверить БП и состояние дисков",
+      "group": null,
+      "price": 14000,
+      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+      "at": "2026-12-26T05:06:35.410Z",
+      "seller": "seller-8526046680"
     }
   ],
   "scan_count": 50,
   "registry": "../подбор авито расширение/WORK_РЕЕСТР_ОБЪЯВЛЕНИЙ.json",
-  "notes": "Отдельная выборка с 16 ГБ и прежней нижней границей 8 000 ₽ не охватывает весь рынок до 15 000 ₽."
+  "notes": "**Проверка 26 декабря, 10:04–10:06 (UTC+5).** Из 15 карточек открылись 14. [Dell OptiPlex 5040](https://www.avito.ru/schelkovo/nastolnye_kompyutery/sistemnyy_blok_dell_optiplex_5040_8649769641) недоступен. Его прежняя цена 10 000 ₽ остаётся в истории. В 14 открывшихся карточках поле доставки пустое. Отчёт не показывает, была ли на странице кнопка «Купить с доставкой».\n\nДва изменения в десятке по цене. [HP ProDesk с 16 ГБ](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_16256gb_8497441196) вошёл на 9-е место после проверки SSD 256 ГБ и состояния. [i5-6400T с 32 ГБ и GTX 560](https://www.avito.ru/apatity/nastolnye_kompyutery/kompyuter_intel_core_i5_32_gb_ozu_ssd_8551015442) занял 10-е место. Цена того же лота снизилась с 9 999 до 8 999 ₽ (−10,0%). Сравнимых предложений для оценки перепродажи этой сборки пока нет.\n\nВыборка пока охватывает лишь часть предложений по России. Следующая партия — 50 системных блоков до 15 000 ₽ без нижней границы и ограничения по ОЗУ.\n\nДоставка, комиссии, подготовка и торг пока неизвестны. Указанная разница цен задаёт предел суммарных расходов при продаже по цене аналога. Для рабочей медианы нужны три независимых продавца.",
+  "last_full_check_receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
+  "last_full_check_at": "2026-12-26T05:06:42.027Z"
 }
