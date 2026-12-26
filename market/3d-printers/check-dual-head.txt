@@ -1,13 +1,15 @@
 WEB_HANDS_V3
 Режим: AVITO_UI
 Очередь:
-https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_8144564564
-https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_8272142746
-https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_8020609140
-https://www.avito.ru/novosibirsk/orgtehnika_i_rashodniki/prodam_zd_printer_8568081260
-https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_8705093741
-https://www.avito.ru/kurgan/orgtehnika_i_rashodniki/3d_printer_8545875894
-https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_8553796493
-https://www.avito.ru/samara/orgtehnika_i_rashodniki/3d_printer_8595792461
-https://www.avito.ru/tula/orgtehnika_i_rashodniki/3d_printer_8550083449
+https://www.avito.ru/vladivostok/orgtehnika_i_rashodniki/3d_printer_flashforge_creator_3_8276919736
+https://www.avito.ru/reutov/orgtehnika_i_rashodniki/3d_printer_xtlw_climber_7_8378703319
+https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_flashforge_creator_pro_2_8282181767
+https://www.avito.ru/moskva/orgtehnika_i_rashodniki/flashforge_dreamer_3d-printer_2_ekstrudera_8510783534
+https://www.avito.ru/tula/orgtehnika_i_rashodniki/3d_printer_8483103060
+https://www.avito.ru/noginsk/orgtehnika_i_rashodniki/3d_printer_8368850644
+https://www.avito.ru/saki/orgtehnika_i_rashodniki/3d_printer_flash_forge_novyy_8239165644
+https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_8455875248
+https://www.avito.ru/petrozavodsk/orgtehnika_i_rashodniki/3d_printer_8360497219
+https://www.avito.ru/samara/orgtehnika_i_rashodniki/3d_printer_8548308257
+https://www.avito.ru/ust-labinsk/orgtehnika_i_rashodniki/3d_printer_8177936427
 END_WEB_HANDS

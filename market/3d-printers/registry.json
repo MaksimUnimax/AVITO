@@ -1106,6 +1106,188 @@
           "card": 25000
         }
       ]
+    },
+    "25e965ed-3af7-4427-a0b8-34c0cbb889c7": {
+      "category": "3D-принтеры",
+      "complete": true,
+      "controls": [],
+      "duplicates": 0,
+      "empty": false,
+      "excludedByPrice": 8,
+      "filters": [
+        {
+          "label": "FlashForge",
+          "marker": "params[197063]/multiselect-button-checkbox(22627185)/22627185",
+          "value": true
+        },
+        {
+          "label": "Цена до",
+          "marker": "price-to/input",
+          "value": "25000"
+        }
+      ],
+      "firstPage": 1,
+      "historySkipped": 0,
+      "lastPage": 1,
+      "pages": 1,
+      "pagination": [
+        {
+          "added": 50,
+          "duplicates": 0,
+          "excluded": 8,
+          "old": 0,
+          "page": 1,
+          "rejected": {
+            "category": 2
+          },
+          "scanned": 58,
+          "skipped": 0,
+          "via": ""
+        }
+      ],
+      "reason": "количество набрано",
+      "requested": 50,
+      "scanned": 58,
+      "skipped": 0,
+      "url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery/flashforge-ASgBAgICA0SoAoQKhMQX3qWaA46HGOKNyhU?f=ASgBAgECA0SoAoQKhMQX3qWaA46HGOKNyhUBRcaaDBV7ImZyb20iOjAsInRvIjoyNTAwMH0",
+      "when": "2026-12-26T11:52:14.850Z",
+      "stage": "listing",
+      "status": "brand_and_budget_confirmed_first_page",
+      "intended_scope": "Вся Россия, FlashForge до 25 000 ₽ за готовый аппарат, поиск двух отдельных печатающих головок",
+      "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
+      "ids": [
+        "8599674143",
+        "8548358881",
+        "8525906676",
+        "8510783534",
+        "8434000118",
+        "8568407297",
+        "8566586673",
+        "8483103060",
+        "8336697409",
+        "8538709934",
+        "7665838749",
+        "8500301701",
+        "8548308257",
+        "8535863354",
+        "8549469037",
+        "8643578354",
+        "8460430414",
+        "8549933391",
+        "8441967469",
+        "8288733246",
+        "8685192086",
+        "8368850644",
+        "8355979572",
+        "8420963326",
+        "8302390668",
+        "8137220526",
+        "8239165644",
+        "8282181767",
+        "8465995163",
+        "3966278347",
+        "8276919736",
+        "4221127519",
+        "8391875283",
+        "8455875248",
+        "8126351372",
+        "8247269518",
+        "8526786820",
+        "8645473578",
+        "8378703319",
+        "8672991345",
+        "8331577578",
+        "8263030977",
+        "7900566641",
+        "8141718454",
+        "8411346781",
+        "8555635871",
+        "8177936427",
+        "8420313818",
+        "8542150343",
+        "8360497219"
+      ],
+      "existing_ids": 5,
+      "new_ids": 45,
+      "changed_prices": 0,
+      "price_changes": [],
+      "unchanged_observations": {
+        "8599674143": {
+          "timestamp": "2026-12-26T11:52:14.193Z",
+          "rubles": 24990,
+          "title": "Flashforge ad5x 3D принтер",
+          "status": "Выдача"
+        },
+        "8548358881": {
+          "timestamp": "2026-12-26T11:52:14.193Z",
+          "rubles": 14990,
+          "title": "3D-принтер FlashForge Adventurer 5M",
+          "status": "Выдача"
+        },
+        "8525906676": {
+          "timestamp": "2026-12-26T11:52:14.194Z",
+          "rubles": 20500,
+          "title": "3D принтер FlashForge adventurer 5m",
+          "status": "Выдача"
+        },
+        "8434000118": {
+          "timestamp": "2026-12-26T11:52:14.194Z",
+          "rubles": 15240,
+          "title": "Лазерный гравер с чпу А1 формат",
+          "status": "Выдача"
+        },
+        "8538709934": {
+          "timestamp": "2026-12-26T11:52:14.196Z",
+          "rubles": 9880,
+          "title": "3Д принтер flashforge adventurer 3 с видеокамерой",
+          "status": "Выдача"
+        }
+      },
+      "include_as_dual_head": false,
+      "confirmed_dual_head_count": 0,
+      "description_count": 0,
+      "model_idex_candidates": [
+        "8276919736",
+        "8378703319",
+        "8282181767"
+      ],
+      "common_carriage_candidates": [
+        "8510783534"
+      ],
+      "no_model_in_title": [
+        "8483103060",
+        "8368850644",
+        "8239165644",
+        "8455875248",
+        "8360497219",
+        "8548308257",
+        "8177936427"
+      ],
+      "not_printers": [
+        "8434000118",
+        "8441967469",
+        "8420963326",
+        "8137220526",
+        "8645473578",
+        "8331577578",
+        "8263030977",
+        "7900566641"
+      ],
+      "other_model_count": 31,
+      "needs_detail": [
+        "8276919736",
+        "8378703319",
+        "8282181767",
+        "8510783534",
+        "8483103060",
+        "8368850644",
+        "8239165644",
+        "8455875248",
+        "8360497219",
+        "8548308257",
+        "8177936427"
+      ],
+      "comment": "Подтверждена первая страница с верхней ценой 25 000 ₽ и путём /all/…/3d_printery/flashforge. Среди объявлений есть XTLW Climber 7. Сработал лимит 50, переход не запрашивался. Два элемента навигации отклонены по пути категории. Это не исключения объявлений. Наличие второй страницы не установлено."
     }
   },
   "listings": {
@@ -6064,6 +6246,788 @@
           "title": "Sovol SH01 Сушилка",
           "status": "Выдача",
           "dual_head_verified": false
+        }
+      ]
+    },
+    "8510783534": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/flashforge_dreamer_3d-printer_2_ekstrudera_8510783534",
+      "title": "FlashForge Dreamer — 3D-принтер, 2 экструдера",
+      "classification": "два экструдера на общей каретке, нужна карточка",
+      "model_from_title": "FlashForge Dreamer",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.194Z",
+          "rubles": 15300,
+          "title": "FlashForge Dreamer — 3D-принтер, 2 экструдера",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false,
+          "needs_detail": true
+        }
+      ]
+    },
+    "8568407297": {
+      "url": "https://www.avito.ru/balashiha/orgtehnika_i_rashodniki/3d-printer_flashforge_adventurer_5m_8568407297",
+      "title": "3D-принтер Flashforge Adventurer 5M",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.195Z",
+          "rubles": 15000,
+          "title": "3D-принтер Flashforge Adventurer 5M",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8566586673": {
+      "url": "https://www.avito.ru/chaykovskiy/orgtehnika_i_rashodniki/3d_printer_flashforge_adventurer_5m_8566586673",
+      "title": "3D принтер flashforge adventurer 5m",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.195Z",
+          "rubles": 16900,
+          "title": "3D принтер flashforge adventurer 5m",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8483103060": {
+      "url": "https://www.avito.ru/tula/orgtehnika_i_rashodniki/3d_printer_8483103060",
+      "title": "3D принтер",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.195Z",
+          "rubles": 25000,
+          "title": "3D принтер",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false,
+          "needs_detail": true
+        }
+      ]
+    },
+    "8336697409": {
+      "url": "https://www.avito.ru/rodionovo-nesvetayskaya/orgtehnika_i_rashodniki/3d_printer_adventurer_5m_8336697409",
+      "title": "3D принтер adventurer 5m",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.196Z",
+          "rubles": 17000,
+          "title": "3D принтер adventurer 5m",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "7665838749": {
+      "url": "https://www.avito.ru/podolsk/orgtehnika_i_rashodniki/3d_printer_flashforge_finder_3_7665838749",
+      "title": "3D Принтер FlashForge Finder 3",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Finder 3",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.196Z",
+          "rubles": 21990,
+          "title": "3D Принтер FlashForge Finder 3",
+          "status": "Выдача",
+          "area": "Московская обл., Подольск",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8500301701": {
+      "url": "https://www.avito.ru/samara/orgtehnika_i_rashodniki/flashforge_adventurer_3_3d-printer_8500301701",
+      "title": "FlashForge Adventurer 3 — 3D-принтер",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 3",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.197Z",
+          "rubles": 5500,
+          "title": "FlashForge Adventurer 3 — 3D-принтер",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8548308257": {
+      "url": "https://www.avito.ru/samara/orgtehnika_i_rashodniki/3d_printer_8548308257",
+      "title": "3D принтер",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.197Z",
+          "rubles": 15000,
+          "title": "3D принтер",
+          "status": "Выдача",
+          "area": "Самара",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false,
+          "needs_detail": true
+        }
+      ]
+    },
+    "8535863354": {
+      "url": "https://www.avito.ru/kamyshin/orgtehnika_i_rashodniki/3d_printer_flashforge_adventurer_5m_8535863354",
+      "title": "3D принтер Flashforge Adventurer 5М",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.200Z",
+          "rubles": 20000,
+          "title": "3D принтер Flashforge Adventurer 5М",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8549469037": {
+      "url": "https://www.avito.ru/balashiha/orgtehnika_i_rashodniki/printer_flashforge_ad5x_8549469037",
+      "title": "Принтер flashforge ad5x",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge AD5X",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.201Z",
+          "rubles": 20000,
+          "title": "Принтер flashforge ad5x",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8643578354": {
+      "url": "https://www.avito.ru/krasnodar/orgtehnika_i_rashodniki/3d_printer_flashforge_5m_pro_8643578354",
+      "title": "3D принтер Flashforge 5m pro",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M Pro",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.201Z",
+          "rubles": 19600,
+          "title": "3D принтер Flashforge 5m pro",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8460430414": {
+      "url": "https://www.avito.ru/abakan/orgtehnika_i_rashodniki/3d-printer_flashforge_ad5x_8460430414",
+      "title": "3D-принтер Flashforge AD5X",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge AD5X",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.201Z",
+          "rubles": 25000,
+          "title": "3D-принтер Flashforge AD5X",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8549933391": {
+      "url": "https://www.avito.ru/voronezhskaya_oblast_otradnoe/orgtehnika_i_rashodniki/3d_printer_flashforge_ad5x_8549933391",
+      "title": "3D принтер Flashforge AD5X",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge AD5X",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.202Z",
+          "rubles": 23500,
+          "title": "3D принтер Flashforge AD5X",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8441967469": {
+      "url": "https://www.avito.ru/schelkovo/orgtehnika_i_rashodniki/remen_zubchaty_gt2_8441967469",
+      "title": "Ремень зубчаты GT2",
+      "classification": "не принтер по заголовку",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.202Z",
+          "rubles": 274,
+          "title": "Ремень зубчаты GT2",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8288733246": {
+      "url": "https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_flashforge_adventurer_5m_1_plastik_8288733246",
+      "title": "3D принтер flashforge adventurer 5m + 1 пластик",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.202Z",
+          "rubles": 19808,
+          "title": "3D принтер flashforge adventurer 5m + 1 пластик",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8685192086": {
+      "url": "https://www.avito.ru/ryazan/orgtehnika_i_rashodniki/3d_printer_flashforge_5m_pro_8685192086",
+      "title": "3D принтер Flashforge 5m pro",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M Pro",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.203Z",
+          "rubles": 20500,
+          "title": "3D принтер Flashforge 5m pro",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8368850644": {
+      "url": "https://www.avito.ru/noginsk/orgtehnika_i_rashodniki/3d_printer_8368850644",
+      "title": "3D принтер",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.203Z",
+          "rubles": 25000,
+          "title": "3D принтер",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false,
+          "needs_detail": true
+        }
+      ]
+    },
+    "8355979572": {
+      "url": "https://www.avito.ru/tynda/orgtehnika_i_rashodniki/3d_printer_flashforge_adventurer_5m_8355979572",
+      "title": "3D принтер flashforge adventurer 5m",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.203Z",
+          "rubles": 18000,
+          "title": "3D принтер flashforge adventurer 5m",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8420963326": {
+      "url": "https://www.avito.ru/korenovsk/orgtehnika_i_rashodniki/sushilka_dlya_filamenta_plastika_3d_printera_8420963326",
+      "title": "Сушилка для филамента пластика 3D принтера",
+      "classification": "не принтер по заголовку",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.204Z",
+          "rubles": 4599,
+          "title": "Сушилка для филамента пластика 3D принтера",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8302390668": {
+      "url": "https://www.avito.ru/efremov/orgtehnika_i_rashodniki/3d_printer_novyy_ad5m_8302390668",
+      "title": "3D принтер новый AD5M",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.204Z",
+          "rubles": 20000,
+          "title": "3D принтер новый AD5M",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8137220526": {
+      "url": "https://www.avito.ru/kirishi/orgtehnika_i_rashodniki/flashforge_ad5x_bambu-mod_golova_obduv_320c_8137220526",
+      "title": "Flashforge AD5X Bambu-Mod: голова, обдув, 320C",
+      "classification": "не принтер по заголовку",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.205Z",
+          "rubles": 4790,
+          "title": "Flashforge AD5X Bambu-Mod: голова, обдув, 320C",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8239165644": {
+      "url": "https://www.avito.ru/saki/orgtehnika_i_rashodniki/3d_printer_flash_forge_novyy_8239165644",
+      "title": "3Д принтер flash forge Новый",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.205Z",
+          "rubles": 23000,
+          "title": "3Д принтер flash forge Новый",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false,
+          "needs_detail": true
+        }
+      ]
+    },
+    "8282181767": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_flashforge_creator_pro_2_8282181767",
+      "title": "3D Принтер FlashForge Creator Pro 2",
+      "classification": "кандидат IDEX по модели, нужна карточка",
+      "model_from_title": "FlashForge Creator Pro 2",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.205Z",
+          "rubles": 17000,
+          "title": "3D Принтер FlashForge Creator Pro 2",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false,
+          "needs_detail": true
+        }
+      ]
+    },
+    "8465995163": {
+      "url": "https://www.avito.ru/tambov/orgtehnika_i_rashodniki/3d_printer_flashforge_ad5x_8465995163",
+      "title": "3D принтер flashforge ad5x",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge AD5X",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.205Z",
+          "rubles": 22000,
+          "title": "3D принтер flashforge ad5x",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "3966278347": {
+      "url": "https://www.avito.ru/novoaltaysk/orgtehnika_i_rashodniki/novyy_3d_printer_flashforge_adventurer_5m_3966278347",
+      "title": "Новый 3D принтер FlashForge Adventurer 5M",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.206Z",
+          "rubles": 20990,
+          "title": "Новый 3D принтер FlashForge Adventurer 5M",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8276919736": {
+      "url": "https://www.avito.ru/vladivostok/orgtehnika_i_rashodniki/3d_printer_flashforge_creator_3_8276919736",
+      "title": "3D принтер FlashForge creator 3",
+      "classification": "кандидат IDEX по модели, нужна карточка",
+      "model_from_title": "FlashForge Creator 3",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.206Z",
+          "rubles": 22000,
+          "title": "3D принтер FlashForge creator 3",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false,
+          "needs_detail": true
+        }
+      ]
+    },
+    "4221127519": {
+      "url": "https://www.avito.ru/ust-donetskiy/orgtehnika_i_rashodniki/3d-printer_flashforge_adventurer_5m_4221127519",
+      "title": "3D-принтер Flashforge Adventurer 5M",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.206Z",
+          "rubles": 22000,
+          "title": "3D-принтер Flashforge Adventurer 5M",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8391875283": {
+      "url": "https://www.avito.ru/aleksin/orgtehnika_i_rashodniki/3d_printer_adventurer_5m_8391875283",
+      "title": "3D принтер adventurer 5m",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.207Z",
+          "rubles": 18000,
+          "title": "3D принтер adventurer 5m",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8455875248": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_8455875248",
+      "title": "3D принтер",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.207Z",
+          "rubles": 23000,
+          "title": "3D принтер",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false,
+          "needs_detail": true
+        }
+      ]
+    },
+    "8126351372": {
+      "url": "https://www.avito.ru/syktyvkar/orgtehnika_i_rashodniki/3d_printer_flashforge_adventurer_5m_8126351372",
+      "title": "3D принтер FlаshForge Аdventurеr 5m",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.207Z",
+          "rubles": 19975,
+          "title": "3D принтер FlаshForge Аdventurеr 5m",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8247269518": {
+      "url": "https://www.avito.ru/volzhsk/orgtehnika_i_rashodniki/3d-printer_flashforge_adventure_5m_ff_ad5m_8247269518",
+      "title": "3D-принтер Flashforge Adventure 5M, FF AD5M",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.208Z",
+          "rubles": 18000,
+          "title": "3D-принтер Flashforge Adventure 5M, FF AD5M",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8526786820": {
+      "url": "https://www.avito.ru/perm/orgtehnika_i_rashodniki/3d_printer_flashforge_adventure_5m_8526786820",
+      "title": "3D принтер FlashForge Adventure 5M",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.208Z",
+          "rubles": 20000,
+          "title": "3D принтер FlashForge Adventure 5M",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8645473578": {
+      "url": "https://www.avito.ru/malahovka/orgtehnika_i_rashodniki/sushilka_dlya_3d_plastika_flashforge_vds_8645473578",
+      "title": "Сушилка для 3Д пластика flashforge vds",
+      "classification": "не принтер по заголовку",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.208Z",
+          "rubles": 19990,
+          "title": "Сушилка для 3Д пластика flashforge vds",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8378703319": {
+      "url": "https://www.avito.ru/reutov/orgtehnika_i_rashodniki/3d_printer_xtlw_climber_7_8378703319",
+      "title": "3D принтер xtlw Climber 7",
+      "classification": "кандидат IDEX по модели, нужна карточка",
+      "model_from_title": "XTLW Climber 7",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.208Z",
+          "rubles": 25000,
+          "title": "3D принтер xtlw Climber 7",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false,
+          "needs_detail": true
+        }
+      ]
+    },
+    "8672991345": {
+      "url": "https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d_printer_flashforge_adventurer_5m_8672991345",
+      "title": "3D принтер flashforge adventurer 5m",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.209Z",
+          "rubles": 17000,
+          "title": "3D принтер flashforge adventurer 5m",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8331577578": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/kley_dlya_3d_printera_flashforge_8331577578",
+      "title": "Клей для 3D принтера Flashforge",
+      "classification": "не принтер по заголовку",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.209Z",
+          "rubles": 500,
+          "title": "Клей для 3D принтера Flashforge",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8263030977": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/paneli_dlya_flashforge_adventurer_5m_8263030977",
+      "title": "Панели для Flashforge Adventurer 5M",
+      "classification": "не принтер по заголовку",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.209Z",
+          "rubles": 1500,
+          "title": "Панели для Flashforge Adventurer 5M",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "7900566641": {
+      "url": "https://www.avito.ru/volgograd/orgtehnika_i_rashodniki/paneli_dlya_korpusa_flashforge_ad5x_adventurer_5m_7900566641",
+      "title": "Панели для корпуса flashforge ad5x, adventurer 5m",
+      "classification": "не принтер по заголовку",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.210Z",
+          "rubles": 2300,
+          "title": "Панели для корпуса flashforge ad5x, adventurer 5m",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8141718454": {
+      "url": "https://www.avito.ru/cheboksary/orgtehnika_i_rashodniki/3d-printer_flashforge_adventurer_5m3kg_plastika_8141718454",
+      "title": "3D-принтер FlashForge Adventurer 5M+3кг пластика",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.210Z",
+          "rubles": 19800,
+          "title": "3D-принтер FlashForge Adventurer 5M+3кг пластика",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8411346781": {
+      "url": "https://www.avito.ru/gatchina/orgtehnika_i_rashodniki/3d-printer_flashforge_adventurer_5m_pro_8411346781",
+      "title": "3д-принтер Flashforge Adventurer 5M Pro",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M Pro",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.210Z",
+          "rubles": 15000,
+          "title": "3д-принтер Flashforge Adventurer 5M Pro",
+          "status": "Выдача",
+          "area": "Ленинградская обл., Гатчинский муниципальный округ, Гатчина",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8555635871": {
+      "url": "https://www.avito.ru/penza/orgtehnika_i_rashodniki/3d-printer_flashforge_adventurer_5m_8555635871",
+      "title": "3D-принтер FlashForge Adventurer 5M",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.211Z",
+          "rubles": 11000,
+          "title": "3D-принтер FlashForge Adventurer 5M",
+          "status": "Выдача",
+          "area": "Пензенская обл., Пенза",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8177936427": {
+      "url": "https://www.avito.ru/ust-labinsk/orgtehnika_i_rashodniki/3d_printer_8177936427",
+      "title": "3D принтер",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.211Z",
+          "rubles": 10000,
+          "title": "3D принтер",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false,
+          "needs_detail": true
+        }
+      ]
+    },
+    "8420313818": {
+      "url": "https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_flashforge_adventurer_3_8420313818",
+      "title": "3D принтер flashforge adventurer 3",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 3",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.211Z",
+          "rubles": 10000,
+          "title": "3D принтер flashforge adventurer 3",
+          "status": "Выдача",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8542150343": {
+      "url": "https://www.avito.ru/krasnoyarsk/orgtehnika_i_rashodniki/3d-printer_flashforge_adventurer_5m_s_obshivkoy_8542150343",
+      "title": "3D-принтер Flashforge Adventurer 5M с обшивкой",
+      "classification": "другая модель по заголовку",
+      "model_from_title": "FlashForge Adventurer 5M",
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.211Z",
+          "rubles": 21000,
+          "title": "3D-принтер Flashforge Adventurer 5M с обшивкой",
+          "status": "Выдача",
+          "area": "Красноярский край, Красноярск",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false
+        }
+      ]
+    },
+    "8360497219": {
+      "url": "https://www.avito.ru/petrozavodsk/orgtehnika_i_rashodniki/3d_printer_8360497219",
+      "title": "3D принтер",
+      "classification": "нужно уточнить модель или способ печати",
+      "model_from_title": null,
+      "observations": [
+        {
+          "stage": "listing",
+          "timestamp": "2026-12-26T11:52:14.212Z",
+          "rubles": 20000,
+          "title": "3D принтер",
+          "status": "Выдача",
+          "area": "Республика Карелия, Петрозаводский г.о., Петрозаводск",
+          "receipt": "25e965ed-3af7-4427-a0b8-34c0cbb889c7",
+          "dual_head_verified": false,
+          "needs_detail": true
         }
       ]
     }
