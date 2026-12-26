@@ -1,6 +1,8 @@
 # 3D-принтеры до 25 000 ₽ · 26 декабря 2026 года
 
-**Для двухцветной печати первым проверил бы [Anycubic Kobra 3 + ACE Pro · Воронеж](https://www.avito.ru/voronezh/orgtehnika_i_rashodniki/3d_printer_anycubic_cobra_3_combo_8528676776) за 22 599 ₽.** Продавец прямо указал ACE Pro в комплекте. На доставку и возможные расходы в пределах бюджета остаётся 2 401 ₽. Для второго одноцветного принтера с минимумом перенастройки в первую очередь стоит проверить [A1 · Саратов](https://www.avito.ru/saratov/orgtehnika_i_rashodniki/bambu_lab_a1_8548010354) за 18 000 ₽ и [A1 EU · Челябинск](https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8573728734) за 16 500 ₽. Блок AMS lite в этих предложениях не подтверждён.
+**Первым проверил бы [Bambu Lab A1 · Саратов](https://www.avito.ru/saratov/orgtehnika_i_rashodniki/bambu_lab_a1_8548010354) за 18 000 ₽.** Автокалибровка и привычные профили упрощают запуск второго принтера. Важное условие первого места — подтверждение гарантии DNS. Если чек или гарантия не подтвердятся, [Bambu Lab A1 EU · Челябинск](https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8573728734) за 16 500 ₽ при сопоставимом состоянии выгоднее. При самовывозе продавец предлагает 15 000 ₽.
+
+**Ни в одной из 55 карточек не подтверждены отдельные печатающие головки для разных цветов.** У [Anycubic Kobra 3 + ACE Pro · Воронеж](https://www.avito.ru/voronezh/orgtehnika_i_rashodniki/3d_printer_anycubic_cobra_3_combo_8528676776) за 22 599 ₽ есть подача разного цвета через одно сопло. При каждой смене прутка часть пластика уходит на [очистку сопла](https://wiki.anycubic.com/de/home/knowledge-sharing/waste-disposal). ACE Pro избавляет от ручной смены катушек. При выборе второго принтера для повседневной работы важнее автоматизация калибровок, состояние и цена.
 
 **30 из 30 карточек прочитаны** с 14:30:25 до 14:34:08 (UTC+5). Совпали ID, адреса и порядок. Из новых карточек 23 вошли в историю сравнимых цен, семь отложены. Обе очереди вместе дают 55 подробных карточек и 37 ценовых предложений. Прямая покупка с доставкой не подтверждена ни у одного лота. У всех 55 карточек поле доставки пустое.
 
@@ -8,7 +10,7 @@
 
 | Объявление | Что следует из описания | Решение |
 |---|---|---|
-| [Anycubic Kobra 3 + ACE Pro · Воронеж](https://www.avito.ru/voronezh/orgtehnika_i_rashodniki/3d_printer_anycubic_cobra_3_combo_8528676776) | 22 599 ₽ с ACE Pro. Наработка в часах не указана. Заводской коробки нет. | Проверить печать в два цвета и упаковку для перевозки. |
+| [Anycubic Kobra 3 + ACE Pro · Воронеж](https://www.avito.ru/voronezh/orgtehnika_i_rashodniki/3d_printer_anycubic_cobra_3_combo_8528676776) | 22 599 ₽ с ACE Pro. Наработка в часах не указана. Заводской коробки нет. | Подача разного цвета через одно сопло. Проверить переключение и упаковку для перевозки. |
 | [Creality Hi · Москва](https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d_printer_creality_hi_combo_ru_cfs_8599473203) | В поле 20 931 ₽. За принтер с камерой и принадлежностями просят 20 000 ₽, с CFS — 30 000 ₽. | Полный комплект на 5 000 ₽ выше бюджета и на 7 401 ₽ дороже Kobra 3 с ACE Pro. Разница относится к разным моделям и комплектациям. |
 | [FlashForge AD5X · Санкт-Петербург](https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d-printer_flashforge_ad5x_8619028490) | 19 000 ₽. Заявлены закрытая камера и исправность. Нет списка принадлежностей. | Если IFS включён и исправен, на 3 599 ₽ дешевле Kobra 3. Пока сравниваем цену самого принтера. |
 | [FlashForge AD5X · Тюмень](https://www.avito.ru/tyumen/orgtehnika_i_rashodniki/flashforge_ad5x_3d_printer_8599674143) | 24 990 ₽. Меньше недели использования, заявлены полный комплект, чек и гарантия. | [Руководство по распаковке](https://wiki.flashforge.com/en/ad5x/manual/unboxing) описывает установку IFS. Нужен тест именно этого блока. Запас до лимита 10 ₽. |
@@ -21,22 +23,26 @@
 
 ## ТОП-10 для работы
 
-Для двухцветной печати учитываем фактический состав комплекта. Для одноцветной работы особенно важны автоматическая настройка первого слоя, повторяемость и привычные профили печати. Ни одной Mini в рабочем списке. Семь предложений других производителей и три полноразмерных Bambu Lab A1.
+Сначала оцениваем автоматическую настройку стола и высоты первого слоя, калибровку печати и объём ручных действий. Затем сравниваем состояние, стоимость и условия получения. Возможности модели сверены с документацией внизу отчёта. Наработка, гарантия и комплектация указаны со слов продавцов.
 
-| № | Предложение | Цена | Часы | Почему в подборке и что проверить |
+| № | Предложение | Цена | Часы | Обоснование места и что проверить |
 |---:|---|---:|---:|---|
-| 1 | [Anycubic Kobra 3 + ACE Pro · Воронеж](https://www.avito.ru/voronezh/orgtehnika_i_rashodniki/3d_printer_anycubic_cobra_3_combo_8528676776) | 22 599 ₽ | н/д | ACE Pro включён в цену. Коробки нет, отправка по договорённости. Проверить хотэнд и смену двух цветов. |
-| 2 | [A1 · Саратов](https://www.avito.ru/saratov/orgtehnika_i_rashodniki/bambu_lab_a1_8548010354) | 18 000 ₽ | н/д | Привычные настройки. Продавец сообщает о покупке в DNS в июле и действующей гарантии. Нужны чек и счётчик. |
-| 3 | [A1 EU · Челябинск](https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8573728734) | 16 500 ₽ | н/д | Только принтер. При самовывозе 15 000 ₽, почти как доработанный 5M. Почтой России не отправляет. |
-| 4 | [FlashForge AD5X · Тюмень](https://www.avito.ru/tyumen/orgtehnika_i_rashodniki/flashforge_ad5x_3d_printer_8599674143) | 24 990 ₽ | н/д | Использовался меньше недели, заявлены чек, гарантия и полный комплект. Подтвердить IFS. |
-| 5 | [Creality SPARKX i7 · Кочубеевское](https://www.avito.ru/kochubeevskoe/orgtehnika_i_rashodniki/3d_printer_creality_sparkx_i7_8569562270) | 20 500 ₽ | до 250 | Автоматическая настройка первого слоя. Четыре аппарата с коробками, заявлена гарантия. Уточнить цену за один и его комплектацию. |
-| 6 | [Creality K1C 2025 · Рославль](https://www.avito.ru/roslavl/orgtehnika_i_rashodniki/3d-printer_creality_k1c_2025_zakrytyy_korpus_8618736595) | 20 000 ₽ | н/д | Закрытый корпус, обслуживание, коробка и заводской комплект. Проверить ревизию, часы и автотест. LiDAR не подтверждён. |
-| 7 | [Bambu Lab A1 EU · Москва](https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8619421004) | 25 000 ₽ | н/д | Запечатанный, обещаны чек и гарантия. На 7 000 ₽ дороже саратовского. На доставку запаса нет. AMS lite не указан. |
-| 8 | [FlashForge Adventurer 5M · Арзамас](https://www.avito.ru/arzamas/orgtehnika_i_rashodniki/3d-printer_flashforge_adventurer_5m_8548358881) | 14 990 ₽ | н/д | Z-Mod, датчик движения прутка, новые шестерни и изменённое сопло. Проверить калибровку после доработок и счётчик. |
-| 9 | [Anycubic Kobra 2 · Пермь](https://www.avito.ru/perm/orgtehnika_i_rashodniki/3d_printer_anycubic_kobra_2_8189255586) | 10 000 ₽ | н/д | В сборе, с запасными соплами. Долго стоял без работы. Нужны холодный запуск и первый слой. |
-| 10 | [QIDI Q1 Pro · Волгоград](https://www.avito.ru/volgograd/orgtehnika_i_rashodniki/3d_printer_qidi_q1_pro_8649419816) | 23 000 ₽ | 100 | Оригинальная комплектация и малая заявленная наработка. Без коробки, только самовывоз. |
+| 1 | [Bambu Lab A1 · Саратов](https://www.avito.ru/saratov/orgtehnika_i_rashodniki/bambu_lab_a1_8548010354) | 18 000 ₽ | н/д | Привычные профили A1. Принтер автоматически выравнивает стол, настраивает высоту сопла, компенсацию вибраций и давление в сопле. Продавец заявляет гарантию DNS. Проверить чек, серийный номер и часы. AMS lite в комплекте не подтверждён. |
+| 2 | [Bambu Lab A1 EU · Челябинск](https://www.avito.ru/chelyabinsk/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8573728734) | 16 500 ₽ | н/д | Та же автоматизация на 1 500 ₽ дешевле. При самовывозе 15 000 ₽. Только принтер, гарантия и часы неизвестны. Почтой России не отправляет. |
+| 3 | [Creality SPARKX i7 · Кочубеевское](https://www.avito.ru/kochubeevskoe/orgtehnika_i_rashodniki/3d_printer_creality_sparkx_i7_8569562270) | 20 500 ₽ | до 250 | Автоматическая настройка зазора между соплом и столом. Заявлены гарантия и наработка до 250 часов. В продаже четыре аппарата. Сверить цену за один, счётчик и комплект конкретного экземпляра. |
+| 4 | [Creality K1C 2025 · Рославль](https://www.avito.ru/roslavl/orgtehnika_i_rashodniki/3d-printer_creality_k1c_2025_zakrytyy_korpus_8618736595) | 20 000 ₽ | н/д | Автокалибровка и закрытый корпус. Обслужен, есть заводской комплект и коробка. Наработка неизвестна. Проверить ревизию и автотест. LiDAR не подтверждён. |
+| 5 | [Anycubic Kobra 3 + ACE Pro · Воронеж](https://www.avito.ru/voronezh/orgtehnika_i_rashodniki/3d_printer_anycubic_cobra_3_combo_8528676776) | 22 599 ₽ | н/д | LeviQ 3.0 и настройка Z. Подача разного цвета через ACE Pro, одно сопло. Блок входит в цену. На 4 599 ₽ дороже саратовского A1. Часы неизвестны, коробки нет. |
+| 6 | [Bambu Lab A1 EU · Москва](https://www.avito.ru/moskva/orgtehnika_i_rashodniki/3d-printer_bambu_lab_a1_eu_8619421004) | 25 000 ₽ | н/д | Заявлены новый запечатанный A1 EU, чек и гарантия. Та же автоматизация, что у лидера, на 7 000 ₽ дороже. AMS lite не указан. Доставка может вывести за бюджет. |
+| 7 | [FlashForge AD5X · Тюмень](https://www.avito.ru/tyumen/orgtehnika_i_rashodniki/flashforge_ad5x_3d_printer_8599674143) | 24 990 ₽ | н/д | Автонастройка стола и Z. Со слов продавца, использовался меньше недели, есть чек и гарантия. Подача разного цвета возможна с IFS, наличие блока уточнить. До лимита 10 ₽. |
+| 8 | [FlashForge Adventurer 5M · Арзамас](https://www.avito.ru/arzamas/orgtehnika_i_rashodniki/3d-printer_flashforge_adventurer_5m_8548358881) | 14 990 ₽ | н/д | Автовыравнивание и низкая цена. Установлены Z-Mod и изменённое сопло. Нужен тест первого слоя после доработок. Всего на 10 ₽ дешевле A1 в Челябинске при самовывозе. |
+| 9 | [Anycubic Kobra 2 · Пермь](https://www.avito.ru/perm/orgtehnika_i_rashodniki/3d_printer_anycubic_kobra_2_8189255586) | 10 000 ₽ | н/д | LeviQ 2.0 с автоматической настройкой Z. Принтер в сборе с запасными соплами. Долго стоял без работы, нужны холодный запуск и тест первого слоя. |
+| 10 | [QIDI Q1 Pro · Волгоград](https://www.avito.ru/volgograd/orgtehnika_i_rashodniki/3d_printer_qidi_q1_pro_8649419816) | 23 000 ₽ | 100 | Автовыравнивание, заявлены 100 часов и штатная комплектация. Без коробки, только самовывоз в Волгограде. Проверить счётчик и калибровку при осмотре. |
 
-### Как проверить лидера
+### Что проверить у двух первых A1
+
+У обоих продавцов запросить показания счётчика и видео холодного запуска с автокалибровкой и первым слоем в центре и по углам стола. У саратовского A1 дополнительно сверить чек DNS и серийный номер. У челябинского уточнить условия получения за 15 000 ₽ и стоимость поездки.
+
+### Что проверить у Kobra 3 с ACE Pro
 
 1. Уточнить часы на счётчике и снять крупным планом хотэнд. [Anycubic сообщала о протечках на части хотэндов Kobra 3](https://store.anycubic.com/blogs/news/announcement-regarding-free-replacement-of-the-quick-release-hotend-for-anycubic-kobra-3). Сведений о таком дефекте у этого аппарата нет.
 2. Запросить одно непрерывное видео с выравниванием, первым слоем в центре и по углам, двумя автоматическими сменами материала на PLA через ACE Pro и завершённой деталью. Уточнить наличие трубок, кабелей и оснастки для подключения.
@@ -44,20 +50,26 @@
 
 ## Рыночный ТОП-10 по цене
 
-Минимум по каждому ID среди прочитанных предложений с понятной базовой комплектацией. При равной цене порядок определяется по ID. Бронь и Mini сохраняются в рыночной истории. Условные скидки вынесены в примечания. Цены заголовков без прочитанной карточки места не получают.
+Позиции сохранились. Для каждого объявления берём минимальную цену за всю историю проверки карточки. При равной цене сортируем по ID. Бронь и Mini остаются в ценовой истории. Условные скидки и возможные расходы указаны отдельно. Тип подачи на место по цене не влияет.
 
-| № | Предложение | Цена | Часы | Условия и оговорки |
+| № | Предложение | Цена | Часы | Что входит в цену и какие есть ограничения |
 |---:|---|---:|---:|---|
-| 1 | [Elegoo Neptune 3 Pro · Киров](https://www.avito.ru/kirovskaya_oblast_kirov/orgtehnika_i_rashodniki/3d-printer_elegoo_neptune_3_pro_8618905806) | 6 500 ₽ | ≈50 | Заявлена исправность. Только принтер без остальных принадлежностей. Продавец готов отправить через Авито. Проверить комплект для запуска и настройку Z. |
-| 2 | [Anycubic Kobra 2 Neo · Всеволожск](https://www.avito.ru/vsevolozhsk/orgtehnika_i_rashodniki/3d_printer_anycubic_cobra_2_neo_8442376806) | 8 500 ₽ | н/д | Забронирован. Продавец сообщает об исправности и полном заводском комплекте. Только для истории цен. |
-| 3 | [Anycubic Kobra 2 · Пермь](https://www.avito.ru/perm/orgtehnika_i_rashodniki/3d_printer_anycubic_kobra_2_8189255586) | 10 000 ₽ | н/д | В сборе, настроен, запасные сопла. Давно не используется. До покупки нужен холодный запуск с выравниванием стола и тестом первого слоя. |
-| 4 | [Anycubic Kobra 2 Neo · Санкт-Петербург](https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_anycubic_cobra_2_neo_8436659099) | 10 000 ₽ | н/д | Три месяца использования. Есть дефект пластины. Продавец предлагает скидку 1 000 ₽ при самовывозе в день обращения. Проверить поверхность и первый слой. |
-| 5 | [Creality Ender-3 V3 SE · Альметьевск](https://www.avito.ru/almetevsk/orgtehnika_i_rashodniki/3d_printer_creality_ender_3_v3_se_8599804437) | 10 976 ₽ | н/д | Пара месяцев использования, поцарапана поверхность стола. Есть коробка и комплект. Отправка через Авито, кроме СДЭК. Проверить первый слой, возможна замена пластины. |
-| 6 | [Elegoo Neptune 4 · Ульяновск](https://www.avito.ru/ulyanovsk/orgtehnika_i_rashodniki/3d_printer_elegoo_neptune_4_8685461360) | 11 000 ₽ | н/д | Частое использование. После перегрева заменена часть двигателей, добавлено охлаждение. По словам продавца, сейчас исправен. Оригинальные детали прилагаются. |
-| 7 | [A1 mini EU · Севастополь](https://www.avito.ru/sevastopol/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_8671746567) | 13 890 ₽ | 800 | Продавец сообщает об исправности. Комплект и отправка не описаны. |
-| 8 | [A1 mini · Братск](https://www.avito.ru/bratsk/orgtehnika_i_rashodniki/3d_printer_bambulab_a1_mini_8705633441) | 14 000 ₽ | н/д | Использовался меньше месяца, без AMS. Часы и версию уточнить. |
-| 9 | [FlashForge Adventurer 5M · Арзамас](https://www.avito.ru/arzamas/orgtehnika_i_rashodniki/3d-printer_flashforge_adventurer_5m_8548358881) | 14 990 ₽ | н/д | Z-Mod с Klipper, датчик движения прутка, новые шестерни и изменённое сопло. Обещано обслуживание. Проверить калибровку после доработок и счётчик. |
-| 10 | [Elegoo Neptune 4 Pro · Стройкерамика](https://www.avito.ru/samara/orgtehnika_i_rashodniki/elegoo_neptune_4_pro_8565340540) | 15 500 ₽ | 430 | Заявлена исправность, добавлен Wi-Fi, есть запасные сопла и инструменты. Без упаковки. Для серии характерна ручная настройка зазора. |
+| 1 | [Elegoo Neptune 3 Pro · Киров](https://www.avito.ru/kirovskaya_oblast_kirov/orgtehnika_i_rashodniki/3d-printer_elegoo_neptune_3_pro_8618905806) | 6 500 ₽ | ≈50 | Минимальная цена за заявленный рабочий аппарат. Только принтер, около 50 часов. Проверить, что потребуется для запуска и настройки Z. |
+| 2 | [Anycubic Kobra 2 Neo · Всеволожск](https://www.avito.ru/vsevolozhsk/orgtehnika_i_rashodniki/3d_printer_anycubic_cobra_2_neo_8442376806) | 8 500 ₽ | н/д | Забронирован. Продавец заявляет исправность и полный комплект. Цена сохранена для истории рынка. |
+| 3 | [Anycubic Kobra 2 · Пермь](https://www.avito.ru/perm/orgtehnika_i_rashodniki/3d_printer_anycubic_kobra_2_8189255586) | 10 000 ₽ | н/д | В сборе, запасные сопла. При равной цене с Kobra 2 Neo стоит выше по ID. Проверить первый слой после простоя. |
+| 4 | [Anycubic Kobra 2 Neo · Санкт-Петербург](https://www.avito.ru/sankt-peterburg/orgtehnika_i_rashodniki/3d_printer_anycubic_cobra_2_neo_8436659099) | 10 000 ₽ | н/д | Дефект пластины. При самовывозе в день обращения продавец готов снизить цену до 9 000 ₽. В рейтинге обычная цена. |
+| 5 | [Creality Ender-3 V3 SE · Альметьевск](https://www.avito.ru/almetevsk/orgtehnika_i_rashodniki/3d_printer_creality_ender_3_v3_se_8599804437) | 10 976 ₽ | н/д | Полный комплект, поцарапан стол. Возможна дополнительная трата на пластину. Продавец предлагает отправку через Авито, кроме СДЭК. |
+| 6 | [Elegoo Neptune 4 · Ульяновск](https://www.avito.ru/ulyanovsk/orgtehnika_i_rashodniki/3d_printer_elegoo_neptune_4_8685461360) | 11 000 ₽ | н/д | После перегрева заменена часть двигателей и добавлено охлаждение. Продавец заявляет исправность. Проверить длительной печатью. |
+| 7 | [Bambu Lab A1 mini EU · Севастополь](https://www.avito.ru/sevastopol/orgtehnika_i_rashodniki/bambu_lab_a1_mini_eu_8671746567) | 13 890 ₽ | 800 | Заявлено 800 часов. Комплект и отправка неизвестны. Mini учитывается только в истории рынка. |
+| 8 | [Bambu Lab A1 mini · Братск](https://www.avito.ru/bratsk/orgtehnika_i_rashodniki/3d_printer_bambulab_a1_mini_8705633441) | 14 000 ₽ | н/д | По описанию использовался меньше месяца, без AMS. Часы уточнить. Mini исключена из рабочего отбора. |
+| 9 | [FlashForge Adventurer 5M · Арзамас](https://www.avito.ru/arzamas/orgtehnika_i_rashodniki/3d-printer_flashforge_adventurer_5m_8548358881) | 14 990 ₽ | н/д | Изменены прошивка и сопло. Учитываем цену аппарата, а перед покупкой проверяем автокалибровку после доработок. |
+| 10 | [Elegoo Neptune 4 Pro · Стройкерамика](https://www.avito.ru/samara/orgtehnika_i_rashodniki/elegoo_neptune_4_pro_8565340540) | 15 500 ₽ | 430 | 430 часов, добавлен Wi-Fi, есть запасные сопла. Нет упаковки. При настройке зазора нужны ручные действия. |
+
+## Обозначения цвета
+
+- **Многоцветная печать** — только при наличии нескольких отдельных печатающих головок. У каждой свой цвет, при переходе на другой цвет пруток в головке менять не нужно.
+- **Подача разного цвета** — разные прутки по очереди поступают в одну головку. Примеры — Kobra 3 с ACE Pro, A1 с AMS lite, AD5X с IFS и Creality Hi с CFS.
+- Количество катушек и слово Combo не подтверждают наличие нескольких головок. Для каждого объявления отдельно отмечаем, входит ли блок подачи в цену. Если данных о комплектации нет, указываем, что требуется проверка.
 
 ## Критерии для работы
 
@@ -121,12 +133,12 @@
 | Модель | Функции и ограничения |
 |---|---|
 | FlashForge Adventurer 5M | Автоматическая настройка стола и Z по датчику давления. [Область 220 × 220 × 220 мм](https://en.fss.flashforge.com/10000/software/b7d33c3374d4ac67fac5a50e9328c567.pdf#page=7). Проверить первый слой после прогрева. [FlashForge](https://www.flashforge.com/a/docs/preview/layout_1/adventurer-5m-series/introduction-to-adventurer-5m-series). |
-| FlashForge AD5X | Автоматическая настройка стола и Z. [Смена материала через IFS](https://www.flashforge.com/a/docs/ad5x/automatic-filament-loading). Проверить наличие блока и смену двух цветов. [FlashForge](https://www.flashforge.com/a/docs/ad5x/introduction-to-ad5x). |
-| Creality Hi Combo CFS | Автовыравнивание, 260 × 260 × 300 мм. В московском объявлении комплект с CFS стоит 30 000 ₽. [Creality](https://www.creality.com/ae/products/creality-hi-combo). |
+| FlashForge AD5X | Автоматическая настройка стола и Z. [Подача разного цвета через IFS](https://www.flashforge.com/a/docs/ad5x/automatic-filament-loading). Проверить наличие блока и смену двух цветов. [FlashForge](https://www.flashforge.com/a/docs/ad5x/introduction-to-ad5x). |
+| Creality Hi Combo CFS | Автовыравнивание, 260 × 260 × 300 мм. Подача разного цвета через CFS. Комплект в Москве стоит 30 000 ₽. [Creality](https://www.creality.com/ae/products/creality-hi-combo). |
 | Creality K1C 2025 | Для K1C указаны автоматическая настройка стола и Z, тест компенсации вибраций. Сверить ревизию 2025 и результаты самопроверки. [Creality](https://www.creality.com/products/k1c-carbon-3d-printer). |
 | Creality SPARKX i7 | Датчик автоматически определяет зазор между соплом и столом. Уточнить версию и подачу материала. [Creality](https://wiki.creality.com/en/sparkx/i7/replace-leveling-sensor). |
 | QIDI Q1 Pro | Автовыравнивание, 245 × 245 × 240 мм. Проверить настройку высоты первого слоя и состояние камеры. [QIDI](https://qidi3d.com/products/q1-pro-3d-printer). |
-| Anycubic Kobra 3 Combo | LeviQ 3.0, настройка Z и калибровка подачи. В Воронеже [ACE Pro](https://store.anycubic.com/products/anycubic-kobra-3) указан в составе. [Anycubic](https://help.anycubic.com/en/fdm-3d-printer/kobra-3-combo/quick-start-guide). |
+| Anycubic Kobra 3 Combo | LeviQ 3.0, настройка Z и калибровка подачи. Подача разного цвета через одно сопло. В Воронеже [ACE Pro](https://store.anycubic.com/products/anycubic-kobra-3) указан в составе. [Anycubic](https://help.anycubic.com/en/fdm-3d-printer/kobra-3-combo/quick-start-guide). |
 | Anycubic Kobra 2 Neo | [LeviQ 2.0 и автоматический Z](https://store.anycubic.com/blogs/3d-printing-guides/kobra-2-pro-vs-kobra-2-neo). Возможна ручная доводка первого слоя. [Anycubic](https://store.anycubic.com/blogs/3d-printing-guides/quick-start-guide-for-anycubic-kobra-2-neo). |
 | Creality Ender-3 V3 SE | CR Touch и автоматический Z. Сверить обозначение SE, проверить повторяемость первого слоя. [Creality](https://store.creality.com/uk/blogs/tutorial/ender-series-3d-printer-comparison). |
 | Creality Ender-3 V3 | Автокалибровка. Сверить точную версию V3, в том числе у предложения с пометкой «2026». [Creality](https://www.creality.com/compare/compare-ender-3-v3-series). |
@@ -144,6 +156,8 @@
 
 ## История и продолжение сбора
 
+После уточнения терминов 26 декабря A1 из Саратова поднялся со второго места на первое, Kobra 3 с ACE Pro перешла с первого на пятое. Состав обеих десяток и цены сохранены. Новых наблюдений при пересмотре не добавлялось.
+
 В реестре 177 уникальных объявлений, 255 наблюдений. Прочитано 55 карточек. Состав и порядок обоих рейтингов на каждую дату сохранены в журнале.
 
 | Время UTC+5 | Этап | Результат | Квитанция |
@@ -156,4 +170,4 @@
 
 Продолжить в [общем разделе 3D-принтеров](https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw) с четвёртой страницы. В прошлую выборку попали только две её позиции. Верхняя цена 25 000 ₽, все производители, до 150 объявлений, повторы сверить по ID. Рост количества объявлений считать после удаления повторов.
 
-[Задание](scan.txt) · [Реестр](registry.json) · [Журнал и снимки](state.json) · [Предыдущий отчёт](https://github.com/MaksimUnimax/AVITO/blob/69e93dcaff0f09c9adf609478af362237f017326/market/3d-printers/README.md)
+[Задание](scan.txt) · [Реестр](registry.json) · [Журнал и снимки](state.json) · [Предыдущий отчёт](https://github.com/MaksimUnimax/AVITO/blob/32aed655712f0db5031b365982fcd73e4b95e0fe/market/3d-printers/README.md)
