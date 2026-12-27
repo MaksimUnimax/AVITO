@@ -119,6 +119,87 @@ def rub(value):
     return 'н/д' if value is None else f'{value:,.0f} ₽'.replace(',', ' ')
 
 
+def scan_command(s):
+    if not s.get('monitoring'):
+        return (f"WEB_HANDS_V3\nКатегория: {s['category']}\nЦена до: {s['max_price']}\n"
+                f"Количество: {s['scan_count']}\nСо страницы: 1\nEND_WEB_HANDS")
+    # The priced reader removes known IDs before reaching the limit.
+    # Sample the already filtered and sorted tab instead.
+    task = s.get('next_scan', {})
+    start = s['monitoring']['default_start']
+    if task.get('status') == 'issued':
+        start = task.get('start', start)
+    return (f"WEB_HANDS_V3\nРежим: COLLECT_RESULTS\nКатегория: {s['category']}\n"
+            f"Количество: {s['scan_count']}\nСо страницы: {start}\n"
+            "Листать страницы: да\nEND_WEB_HANDS")
+
+
+def listing_id(url):
+    """Public Web Hands links end in the lot number, even after numeric title tokens."""
+    parsed = urlsplit(url)
+    slug = parsed.path.rstrip('/').rsplit('/', 1)[-1]
+    _, separator, key = slug.rpartition('_')
+    if (parsed.scheme != 'https' or parsed.netloc not in ('www.avito.ru', 'avito.ru')
+            or not separator or not key.isascii() or not key.isdecimal() or not 6 <= len(key) <= 14):
+        raise ValueError('Проверить конечный ID объявления Авито')
+    return key
+
+
+def sample_lines(s, reports, day):
+    """Rebuild the pre-receipt ID set in append order, including older detail reports."""
+    policy = s.get('monitoring')
+    if not policy:
+        return []
+    zone = ZoneInfo(s['timezone'])
+    cutoff = date.fromisoformat(day)
+    seen, receipts = set(), set()
+    started, previous, lines = False, None, []
+    for row in reports:
+        key = row['receipt']
+        if key in receipts:
+            continue
+        receipts.add(key)
+        if 'items' in row:
+            ids = {listing_id(x['url']) for x in row['items']}
+        else:
+            ids = {str(k) for k in row['order_ids']}
+        total, new = len(ids), len(ids - seen)
+        seen.update(ids)
+        if not started:
+            started = key == policy['since_receipt']
+            continue
+        if row.get('stage') != 'filtered':
+            continue
+        stamp = datetime.fromisoformat(row['when'].replace('Z', '+00:00')).astimezone(zone)
+        if stamp.date() > cutoff:
+            continue
+        start = row.get('firstPage')
+        label = f"**Обновление выдачи {stamp:%d.%m %H:%M} UTC+5** · со страницы {start or 'н/д'}."
+        share = 100 * new / total if total else None
+        if total:
+            pct = f"{share:.1f}".replace('.', ',')
+            counts = f"Новых для базы {new} из {total} ({pct}%). Уже встречались {total-new}."
+        else:
+            counts = "Нет ID для расчёта доли."
+        lines = [label, counts]
+        valid = (row.get('category') == s['category'] and row.get('requested') == s['scan_count']
+                 and row.get('sort_verified') is True and row.get('scope_verified') is True
+                 and row.get('historySkipped') == 0 and not row.get('retained')
+                 and not row.get('previousReceipt') and not row.get('minimum'))
+        if not valid:
+            lines.append("Сбор вне серии. Проверить порядок, условия и исключение известных ID.")
+        elif not row.get('complete') or total != s['scan_count']:
+            lines.append("Неполная или нестандартная партия. Для динамики не используется.")
+        elif start != policy['default_start']:
+            lines.append("Отдельный замер. Первые страницы пропущены.")
+        else:
+            if previous is not None:
+                delta = f"{share-previous:+.1f}".replace('.', ',')
+                lines.append(f"Изменение к прошлому сопоставимому сбору {delta} п. п.")
+            previous = share
+    return [' '.join(lines), ''] if lines else []
+
+
 def report(s, data, result, day):
     db = data['listings']
     def link(key, label):
@@ -134,7 +215,7 @@ def report(s, data, result, day):
              f"Уникальных объявлений в реестре — {len(db)}, "
              f"с подробными карточками — {sum(any(o['stage']=='detail' for o in r['observations']) for r in db.values())}. "
              f"Для сравнения вручную отобрано конфигураций — {entries}.",
-             '', s.get('notes',''), '',
+             '', *sample_lines(s, data.get('reports', []), day), s.get('notes',''), '',
              f"Проверено за день по очереди **{n-remain} из {n}**. Последний полный обход — {end}.",
              '', ('[Проверить оставшиеся карточки](check.txt) · ' if remain else '') +
              '[Новые предложения](scan.txt) · [Правила расчёта](../README.md) · [Журнал](state.json)',
@@ -208,8 +289,7 @@ def main():
     data = json.loads((args.registry or root/s['registry']).read_text(encoding='utf-8'))
     result = evaluate(s, data['listings'], day)
     queue = command(data['listings'], result['pending'])
-    scan = (f"WEB_HANDS_V3\nКатегория: {s['category']}\nЦена до: {s['max_price']}\n"
-            f"Количество: {s['scan_count']}\nСо страницы: 1\nEND_WEB_HANDS")
+    scan = scan_command(s)
     dashboard = report(s, data, result, day)
     if args.write:
         for name, body in [('README.md', dashboard), ('check.txt', queue), ('scan.txt', scan)]:

@@ -1716,9 +1716,9 @@
       "seller": "seller-7608579196"
     }
   ],
-  "scan_count": 50,
+  "scan_count": 200,
   "registry": "../подбор авито расширение/WORK_РЕЕСТР_ОБЪЯВЛЕНИЙ.json",
-  "notes": "**27 декабря 2026, 09:01:13 UTC+5.** Закрыта очередь `38fd389a-288a-44c7-9081-492adaab75a1` по выдаче `a2622568-24f5-481b-9373-951c2c317918`. Все 30 ссылок совпали по ID и порядку. Прочитано 28 карточек, из них 27 впервые и одна повторно. Цены всех 28 совпали с последними наблюдениями. Два ранее отобранных системника недоступны. Итого за день по двум очередям 53 прочитанных карточки и 7 недоступных, без пропусков. Реестр вырос со 123 до 150 подробных карточек, число уникальных объявлений осталось 666. Добавлены цены десяти новых конфигураций и одно повторное наблюдение.\n\n**История цен.** [AMD A6-7400K](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_amd_a6_i_16_gb_4191780588) с 16 ГБ и HDD 500 ГБ за 3 800 ₽ стал самым дешёвым полным ПК в выборке. Прежний минимум был 5 000 ₽. Разница 1 200 ₽ (24%) относится к разным конфигурациям. [Athlon X4 840](https://www.avito.ru/angarsk/nastolnye_kompyutery/sistemnyy_blok_4yadra4_gb_ddr37770_1_gb320_gb_7990963102) стоит 4 999 ₽ за наличные и 5 999 ₽ переводом. Объём ОЗУ 4 ГБ, увеличение до 8 ГБ стоит ещё 700 ₽. [Lenovo i3-2130](https://www.avito.ru/ulyanovsk/nastolnye_kompyutery/lenovo_i3_8gb_gt430-1gb_ssd-120_7896733288) с 8 ГБ, SSD 120 и GT 430 занял место в десятке за 6 000 ₽. Данных для нового вывода о выгоде относительно сопоставимых предложений независимых продавцов нет.\n\n**Цены комплектов.** За [ПК из Челябинска](https://www.avito.ru/chelyabinsk/nastolnye_kompyutery/pk_na_ssd_c_22_dlya_gta5_na_fullhd_1_8404657538) с i3-2100, 8 ГБ, SSD 120 и HDD 160 просят 8 000 ₽ вместе с монитором 22″ и периферией. В прежнем заголовке упоминался монитор 24″ за 9 000 ₽. [FX-6300 за 6 990 ₽](https://www.avito.ru/nizhniy_novgorod/nastolnye_kompyutery/kompyuter_amd_8546876256) тоже продаётся с монитором. У [Xeon за 3 900 ₽](https://www.avito.ru/lyubertsy/nastolnye_kompyutery/super_xeon_x3430_16_gb_ssd_120gb_8533793221) в комплекте монитор и периферия, а обозначения CPU расходятся. Цены отдельных системников неизвестны.\n\n**Что нужно уточнить.** В [HP за 14 399 ₽](https://www.avito.ru/biysk/nastolnye_kompyutery/ryzen_3_5300ggtx_1060ssdhdd_4622147522) продавец указывает Ryzen 3 5300G, 8 ГБ (2×4), SSD 120 и HDD 500. В заголовке стоит GTX 1060, в описании и параметрах указана P106-100 с выводом через встроенную графику. Для платы [Erica3 87D6](https://support.hp.com/id-en/document/c06955259) HP указывает UDIMM, продавец пишет SO-DIMM. 5300G в перечне апгрейдов Erica3 отсутствует, при этом есть у [Erica6](https://support.hp.com/lv-en/document/c07093984). До фото платы и снимков CPU-Z и GPU-Z лот оставлен на проверку. У [Ryzen 3 3200G за 8 000 ₽](https://www.avito.ru/pokrov/nastolnye_kompyutery/domashniy_pk_8610371271) не указан накопитель. У [Xeon E5-2650 v2 за 8 000 ₽](https://www.avito.ru/habarovsk/nastolnye_kompyutery/sistemnyy_blok_8705753413) расходятся RX 550 и RX 560.\n\n**Продолжение.** Вся Россия, системные блоки до 15 000 ₽, 50 объявлений с третьей страницы. В предыдущем проходе с третьей страницы успели добавить 15 записей до общего лимита 50. Сохранить историю.",
+  "notes": "**27 декабря 2026, 09:01:13 UTC+5.** Закрыта очередь `38fd389a-288a-44c7-9081-492adaab75a1` по выдаче `a2622568-24f5-481b-9373-951c2c317918`. Все 30 ссылок совпали по ID и порядку. Прочитано 28 карточек, из них 27 впервые и одна повторно. Цены всех 28 совпали с последними наблюдениями. Два ранее отобранных системника недоступны. Итого за день по двум очередям 53 прочитанных карточки и 7 недоступных, без пропусков. Реестр вырос со 123 до 150 подробных карточек, число уникальных объявлений осталось 666. Добавлены цены десяти новых конфигураций и одно повторное наблюдение.\n\n**История цен.** [AMD A6-7400K](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_amd_a6_i_16_gb_4191780588) с 16 ГБ и HDD 500 ГБ за 3 800 ₽ стал самым дешёвым полным ПК в выборке. Прежний минимум был 5 000 ₽. Разница 1 200 ₽ (24%) относится к разным конфигурациям. [Athlon X4 840](https://www.avito.ru/angarsk/nastolnye_kompyutery/sistemnyy_blok_4yadra4_gb_ddr37770_1_gb320_gb_7990963102) стоит 4 999 ₽ за наличные и 5 999 ₽ переводом. Объём ОЗУ 4 ГБ, увеличение до 8 ГБ стоит ещё 700 ₽. [Lenovo i3-2130](https://www.avito.ru/ulyanovsk/nastolnye_kompyutery/lenovo_i3_8gb_gt430-1gb_ssd-120_7896733288) с 8 ГБ, SSD 120 и GT 430 занял место в десятке за 6 000 ₽. Данных для нового вывода о выгоде относительно сопоставимых предложений независимых продавцов нет.\n\n**Цены комплектов.** За [ПК из Челябинска](https://www.avito.ru/chelyabinsk/nastolnye_kompyutery/pk_na_ssd_c_22_dlya_gta5_na_fullhd_1_8404657538) с i3-2100, 8 ГБ, SSD 120 и HDD 160 просят 8 000 ₽ вместе с монитором 22″ и периферией. В прежнем заголовке упоминался монитор 24″ за 9 000 ₽. [FX-6300 за 6 990 ₽](https://www.avito.ru/nizhniy_novgorod/nastolnye_kompyutery/kompyuter_amd_8546876256) тоже продаётся с монитором. У [Xeon за 3 900 ₽](https://www.avito.ru/lyubertsy/nastolnye_kompyutery/super_xeon_x3430_16_gb_ssd_120gb_8533793221) в комплекте монитор и периферия, а обозначения CPU расходятся. Цены отдельных системников неизвестны.\n\n**Что нужно уточнить.** В [HP за 14 399 ₽](https://www.avito.ru/biysk/nastolnye_kompyutery/ryzen_3_5300ggtx_1060ssdhdd_4622147522) продавец указывает Ryzen 3 5300G, 8 ГБ (2×4), SSD 120 и HDD 500. В заголовке стоит GTX 1060, в описании и параметрах указана P106-100 с выводом через встроенную графику. Для платы [Erica3 87D6](https://support.hp.com/id-en/document/c06955259) HP указывает UDIMM, продавец пишет SO-DIMM. 5300G в перечне апгрейдов Erica3 отсутствует, при этом есть у [Erica6](https://support.hp.com/lv-en/document/c07093984). До фото платы и снимков CPU-Z и GPU-Z лот оставлен на проверку. У [Ryzen 3 3200G за 8 000 ₽](https://www.avito.ru/pokrov/nastolnye_kompyutery/domashniy_pk_8610371271) не указан накопитель. У [Xeon E5-2650 v2 за 8 000 ₽](https://www.avito.ru/habarovsk/nastolnye_kompyutery/sistemnyy_blok_8705753413) расходятся RX 550 и RX 560.\n\n**Следующий сбор.** [Системные блоки по всей России до 15 000 ₽](https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D?f=ASgBAgECAUS02xKMqY0DAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9). В открытой выдаче выбрать сортировку по дате, новые сверху. Одним заданием собрать 200 уникальных ID с автоматическим перелистыванием. Разовый старт со страницы 3 пропускает первые две страницы новой сортировки. Дальше каждый новый замер начинать со страницы 1. В базе перед запуском 666 ID. Результат ещё не поступил.",
   "last_full_check_receipt": "38fd389a-288a-44c7-9081-492adaab75a1",
   "last_full_check_at": "2026-12-27T04:01:13.306Z",
   "work_min_price": 8000,
@@ -1808,7 +1808,7 @@
   "next_scan": {
     "status": "issued",
     "issued_on": "2026-12-27",
-    "mode": "priced",
+    "mode": "COLLECT_RESULTS",
     "region": "Вся Россия",
     "category": "Системные блоки",
     "price_to": 15000,
@@ -1817,7 +1817,7 @@
     "query": null,
     "brand": null,
     "condition": "любое",
-    "target": 50,
+    "target": 200,
     "quantity_mode": "exact",
     "paginate": true,
     "source_url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D?f=ASgBAgECAUS02xKMqY0DAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9",
@@ -1834,17 +1834,21 @@
       "archive": "WebHands-Avito-3.3.7.zip",
       "sha256": "6847f90ff2bb933d2afcae36f95cedc9f54293a9021a1fbb1536ceb9d0e9a623",
       "parsed": {
-        "type": "priced",
+        "type": "results",
         "category": "Системные блоки",
-        "hi": 15000,
-        "quantity": 50,
+        "quantity": 200,
         "start": 3,
         "paginate": true,
         "minimum": false
       },
       "live_verified": false
     },
-    "note": "Страницы 1 и 2 пройдены, на третьей предыдущая выдача остановилась на 15 добавленных позициях по общему лимиту 50. Ещё 30 строк не распределены в счётчиках. Продолжаем с третьей страницы с сохранением истории. Команда проверена локально, результата этого запуска ещё нет."
+    "note": "Разовый старт со страницы 3 по просьбе владельца. Сначала в открытой выдаче проверить Россию, цену до 15 000 ₽ и выбрать сортировку по дате, новые сверху. Собрать 200 уникальных ID одним заданием, сохраняя известные. Следующий самостоятельный замер начинать со страницы 1.",
+    "sorted_by": "newest_first",
+    "sort_verified": false,
+    "price_filter_source": "open_results",
+    "history_exclusion": false,
+    "purpose": "one_time_page_3"
   },
   "current_queue": {
     "status": "completed",
@@ -2344,6 +2348,47 @@
         }
       ],
       "next_start": 3
+    },
+    {
+      "status": "superseded",
+      "issued_on": "2026-12-27",
+      "mode": "priced",
+      "region": "Вся Россия",
+      "category": "Системные блоки",
+      "price_to": 15000,
+      "price_from": null,
+      "ram": null,
+      "query": null,
+      "brand": null,
+      "condition": "любое",
+      "target": 50,
+      "quantity_mode": "exact",
+      "paginate": true,
+      "source_url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D?f=ASgBAgECAUS02xKMqY0DAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9",
+      "clean_category_url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D",
+      "source_catalog": "подбор авито расширение/WEB_HANDS_КАТАЛОГ_ФИЛЬТРОВ_СИСТЕМНЫЕ_БЛОКИ.md",
+      "command_file": "scan.txt",
+      "issued_for_version": "3.3.7",
+      "start": 3,
+      "previous_matching_report": "22",
+      "previous_matching_report_receipt": "a2622568-24f5-481b-9373-951c2c317918",
+      "baseline_unique": 666,
+      "baseline_details": 150,
+      "local_check": {
+        "archive": "WebHands-Avito-3.3.7.zip",
+        "sha256": "6847f90ff2bb933d2afcae36f95cedc9f54293a9021a1fbb1536ceb9d0e9a623",
+        "parsed": {
+          "type": "priced",
+          "category": "Системные блоки",
+          "hi": 15000,
+          "quantity": 50,
+          "start": 3,
+          "paginate": true,
+          "minimum": false
+        },
+        "live_verified": false
+      },
+      "note": "Заменено до запуска по указанию владельца 27.12.2026. Старое задание на 50 не использовать."
     }
   ],
   "queue_history": [
@@ -2613,5 +2658,16 @@
         "buy_count": 0
       }
     }
-  ]
+  ],
+  "monitoring": {
+    "since_receipt": "38fd389a-288a-44c7-9081-492adaab75a1",
+    "default_start": 1,
+    "sort": "newest_first",
+    "sort_label": "По дате",
+    "source": "COLLECT_RESULTS",
+    "keep_known": true,
+    "metric": "new_ids_vs_all_prior_receipts",
+    "scope": "Вся Россия, системные блоки до 15 000 ₽",
+    "date": "2026-12-27"
+  }
 }

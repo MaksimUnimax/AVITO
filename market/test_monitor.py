@@ -1,7 +1,79 @@
 import unittest
-from monitor import evaluate, command, report
+from monitor import evaluate, command, report, scan_command, sample_lines, listing_id
 
 DAY = '2026-12-26'
+
+
+class TestSystemUnitMonitoring(unittest.TestCase):
+    def setUp(self):
+        self.state = dict(category='Системные блоки', scan_count=200, timezone='Asia/Qyzylorda',
+                          monitoring=dict(since_receipt='base', default_start=1),
+                          next_scan=dict(status='issued', start=3))
+        self.reports = [
+            dict(stage='unfiltered', receipt='archive', order_ids=['1']),
+            dict(stage='detail', receipt='base', order_ids=['2']),
+        ]
+
+    def batch(self, receipt, ids, **changes):
+        item = dict(stage='filtered', receipt=receipt, order_ids=ids, requested=200,
+                    when=DAY+'T11:00:00Z', historySkipped=0, complete=True, firstPage=1,
+                    sort_verified=True, scope_verified=True, category=self.state['category'])
+        self.reports.append(dict(item, **changes))
+
+    def output(self):
+        return ' '.join(sample_lines(self.state, self.reports, DAY))
+
+    def test_exact_paged_sample_without_history_filter(self):
+        self.assertEqual(scan_command(self.state), '\n'.join([
+            'WEB_HANDS_V3', 'Режим: COLLECT_RESULTS', 'Категория: Системные блоки',
+            'Количество: 200', 'Со страницы: 3', 'Листать страницы: да', 'END_WEB_HANDS']))
+        self.state['next_scan']['status'] = 'completed'
+        self.assertIn('Со страницы: 1', scan_command(self.state))
+        self.assertIn('Цена до: 50', scan_command(dict(category='Другое', scan_count=5, max_price=50)))
+
+    def test_against_all_previous_ids_without_double_count(self):
+        self.assertEqual(self.output(), '')
+        self.batch('first', [str(i) for i in range(1,201)] + ['200'], firstPage=3)
+        self.batch('first', ['3'])
+        self.reports.append(dict(stage='detail', receipt='check', order_ids=['201']))
+        self.assertIn('198 из 200', self.output())
+        self.assertIn('99,0%', self.output())
+        self.assertIn('страницы 3', self.output())
+        self.batch('second', [str(i) for i in range(100,300)])
+        self.assertIn('98 из 200', self.output())
+        self.assertIn('49,0%', self.output())
+        self.assertNotIn('п. п.', self.output())
+
+    def test_only_matched_full_first_page_samples_compared(self):
+        self.batch('first', [str(i) for i in range(1,201)])
+        self.batch('next', [str(i) for i in range(101,301)])
+        self.assertIn('100 из 200', self.output())
+        self.assertIn('-49,0 п. п.', self.output())
+
+    def test_partial_and_zero_dont_invent_200(self):
+        self.batch('partial', ['1','2','3','3'], complete=False)
+        self.assertIn('1 из 3', self.output())
+        self.assertIn('33,3%', self.output())
+        self.batch('empty', [], complete=False)
+        self.assertNotIn('%', self.output())
+
+    def test_ineligible_receipts_are_labelled(self):
+        for i, change in enumerate([dict(sort_verified=False), dict(scope_verified=False),
+                                    dict(historySkipped=6), dict(retained=1), dict(requested=50)]):
+            self.batch(str(i), ['1','2','3'], **change)
+            self.assertIn('вне серии', self.output())
+        self.batch('future', ['1','2','3'], when=DAY+'T23:59:00Z')
+        self.assertIn('вне серии', self.output())
+
+    def test_numeric_title_is_not_the_listing_id(self):
+        base = 'https://www.avito.ru/test/nastolnye_kompyutery/'
+        url = base+'ssd_120240_8159991670'
+        self.assertEqual(listing_id(url+'?x=3'), '8159991670')
+        self.reports[0]['order_ids'].append('8159991670')
+        self.batch('raw', ['120240'], items=[dict(url=url), dict(url=base+'pc_8159991670')])
+        self.assertIn('0 из 1', self.output())
+        with self.assertRaises(ValueError):
+            listing_id(base+'pc_120240_ssd')
 
 class TestMarket(unittest.TestCase):
     def setUp(self):
