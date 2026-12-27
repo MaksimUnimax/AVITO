@@ -39,6 +39,7 @@ class TestSystemUnitMonitoring(unittest.TestCase):
 Категория: Системные блоки
 Сортировка: По дате
 Маркер сортировки: sort/custom-option(104)
+Проверить меню: да
 Цена до: 15000
 Количество: 200
 Со страницы: 3
@@ -101,16 +102,55 @@ END_WEB_HANDS"""
         expected = """WEB_HANDS_V3
 Режим: INSPECT_FILTERS
 Категория: Системные блоки
-Исключить: params[160625]; params[160635]
 END_WEB_HANDS"""
         self.assertEqual(scan_command(self.state), expected)
         self.assertEqual(task['start'], 3)
-        task['sort_form']['exclude'].append('sort')
+        for old in ([], ['sort'], None):
+            task['sort_form']['exclude'] = old
+            self.assertEqual(scan_command(self.state), expected)
+
+    def test_incomplete_optional_list_does_not_invalidate_verified_sort(self):
+        import json
+        from pathlib import Path
+        from monitor import check_sort_menu
+        form = self.inspected_sort()
+        data = json.loads((Path(__file__).parent / 'system-units' / form['file']).read_text(encoding='utf-8'))
+        data['complete'] = False
+        cat = data['catalog']
+        cat.update(scope='all', excluded=[], complete=False,
+                   issues=[dict(key='params[160635]', reason='Поле отключено')])
+        self.assertEqual(check_sort_menu(form, data), form['marker'])
+        for key in ('sort', 'sort/title', 'limit', ''):
+            cat['issues'][0]['key'] = key
+            with self.assertRaises(ValueError):
+                check_sort_menu(form, data)
+        cat['issues'][0]['key'] = 'params[160635]'
+        cat['fields'][0]['complete'] = False
         with self.assertRaises(ValueError):
-            scan_command(self.state)
-        task['sort_form']['exclude'] = []
+            check_sort_menu(form, data)
+
+    def test_already_read_sort_after_opening_another_list(self):
+        import json
+        from pathlib import Path
+        from monitor import check_sort_menu
+        form = self.inspected_sort()
+        data = json.loads((Path(__file__).parent / 'system-units' / form['file']).read_text(encoding='utf-8'))
+        rows = data['controls'][0]['items']
+        rows[1]['expanded'] = False
         with self.assertRaises(ValueError):
-            scan_command(self.state)
+            check_sort_menu(form, data)
+        data['catalog'].update(scope='all', excluded=[], issues=[],
+                               index=[dict(kind='sort', key='sort', marker='sort/title')])
+        for row in rows:
+            if row.get('group') == 'Сортировка':
+                row['catalogKey'] = 'sort'
+        self.assertEqual(check_sort_menu(form, data), form['marker'])
+        rows[-1]['catalogKey'] = 'other'
+        with self.assertRaises(ValueError):
+            check_sort_menu(form, data)
+        rows.pop()
+        with self.assertRaises(ValueError):
+            check_sort_menu(form, data)
 
     def test_no_fallback_to_default_order(self):
         self.state['monitoring'].update(source='AVITO_UI', sort='default')

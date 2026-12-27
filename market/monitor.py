@@ -121,7 +121,7 @@ def rub(value):
 
 
 def check_sort_menu(form, receipt):
-    """Match the inspected menu to the set of options supported by Web Hands 3.3.9."""
+    """Match the inspected menu to the set of options supported by Web Hands 3.3.10."""
     catalog = receipt.get('catalog', {})
     fields = [f for f in catalog.get('fields', []) if f.get('kind') == 'sort']
     controls = [c for group in receipt.get('controls', []) for c in group.get('items', [])]
@@ -129,16 +129,29 @@ def check_sort_menu(form, receipt):
     choices = [c for c in controls if c.get('group') == 'Сортировка' and c not in titles]
     expected = dict(zip(('sort/custom-option(' + k + ')' for k in ('101', '1', '2', '104', '172297_desc')),
                         ('По умолчанию', 'Дешевле', 'Дороже', 'По дате', 'По размеру скидки')))
+    # A missing optional list does not invalidate a fully read menu.
+    partial = (catalog.get('scope') == 'all' and catalog.get('excluded') == []
+               and catalog.get('complete') is False and receipt.get('complete') is False
+               and isinstance(catalog.get('issues'), list) and bool(catalog['issues'])
+               and all(isinstance(issue, dict) and issue.get('key') and issue.get('reason')
+                       and issue['key'] not in ('sort', 'sort/title', 'limit')
+                       for issue in catalog['issues']))
+    # Opening another control may close an already inspected sort menu.
+    # Require the full index and five independent option records in that case.
+    walked = (catalog.get('scope') == 'all' and catalog.get('excluded') == []
+              and [x.get('marker') for x in catalog.get('index', []) if x.get('kind') == 'sort'] == ['sort/title']
+              and not any(i.get('key') in ('sort', 'sort/title') for i in catalog.get('issues', []))
+              and all(c.get('catalogKey') == 'sort' for c in titles + choices))
     if (form.get('status') != 'inspected' or form.get('key') != 'sort'
             or form.get('expected_label') != 'По дате' or form.get('marker') != 'sort/custom-option(104)'
             or form.get('complete') is not True or form.get('optionCount') != len(expected)
             or not form.get('receipt') or form.get('receipt') != receipt.get('receipt')
             or receipt.get('category') != 'Системные блоки' or receipt.get('items') != []
-            or receipt.get('complete') is not True or catalog.get('complete') is not True
+            or (not partial and (receipt.get('complete') is not True or catalog.get('complete') is not True))
             or catalog.get('stage') != 'contents' or catalog.get('truncated') is not False
             or len(fields) != 1 or fields[0].get('marker') != 'sort/title'
             or fields[0].get('complete') is not True or fields[0].get('optionCount') != len(expected)
-            or len(titles) != 1 or titles[0].get('expanded') is not True
+            or len(titles) != 1 or (titles[0].get('expanded') is not True and not walked)
             or titles[0].get('disabled') is not False or titles[0].get('type') != 'button'
             or len(choices) != len(expected) or {c.get('marker'): c.get('label') for c in choices} != expected
             or any(c.get('type') != 'checkbox' or c.get('disabled') is not False
@@ -158,13 +171,9 @@ def scan_command(s):
     if task.get('status') == 'blocked_sort_title':
         return ''
     if task.get('status') == 'awaiting_sort_form':
-        form = task.get('sort_form', {})
-        excluded = form.get('exclude')
-        if (form.get('key') != 'sort' or not isinstance(excluded, list) or not excluded
-                or not all(isinstance(k, str) and re.fullmatch(r'params\[[0-9]+\]', k) for k in excluded)):
-            raise ValueError('Сверить список исключаемых полей с каталогом до осмотра сортировки')
+        # A previous targeted receipt is evidence, never today's exclusions.
         return '\n'.join(['WEB_HANDS_V3', 'Режим: INSPECT_FILTERS', f"Категория: {s['category']}",
-                          'Исключить: ' + '; '.join(excluded), 'END_WEB_HANDS'])
+                          'END_WEB_HANDS'])
     start = s['monitoring']['default_start']
     if task.get('status') == 'issued':
         start = task.get('start', start)
@@ -179,7 +188,7 @@ def scan_command(s):
         marker = check_sort_menu(form, json.loads(path.read_text(encoding='utf-8')))
         return '\n'.join([
             'WEB_HANDS_V3', 'Режим: AVITO_UI', f"Категория: {s['category']}",
-            'Сортировка: По дате', f'Маркер сортировки: {marker}',
+            'Сортировка: По дате', f'Маркер сортировки: {marker}', 'Проверить меню: да',
             f"Цена до: {s['max_price']}", f"Количество: {s['scan_count']}",
             f"Со страницы: {start}", 'Листать страницы: да', 'END_WEB_HANDS'])
     return (f"WEB_HANDS_V3\nРежим: COLLECT_RESULTS\nКатегория: {s['category']}\n"
