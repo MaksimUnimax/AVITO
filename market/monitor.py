@@ -155,6 +155,8 @@ def scan_command(s):
     # The priced reader removes known IDs before reaching the limit.
     # The date command verifies the current filtered tab without rebuilding the query.
     task = s.get('next_scan', {})
+    if task.get('status') == 'blocked_sort_title':
+        return ''
     if task.get('status') == 'awaiting_sort_form':
         form = task.get('sort_form', {})
         excluded = form.get('exclude')
@@ -269,7 +271,8 @@ def report(s, data, result, day):
              '', *sample_lines(s, data.get('reports', []), day), s.get('notes',''), '',
              f"Проверено за день по очереди **{n-remain} из {n}**. Последний полный обход — {end}.",
              '', ('[Проверить оставшиеся карточки](check.txt) · ' if remain else '') +
-             '[Текущее задание](scan.txt) · [Правила расчёта](../README.md) · [Журнал](state.json)',
+             ('Сбор приостановлен · ' if s.get('next_scan', {}).get('status') == 'blocked_sort_title'
+              else '[Текущее задание](scan.txt) · ') + '[Правила расчёта](../README.md) · [Журнал](state.json)',
              '', '## Покупка с доставкой', '']
     if result['buy']:
         lines += ['| № | Системник | Цена | Продавцов для сравнения | Медиана | Разница после затрат |',

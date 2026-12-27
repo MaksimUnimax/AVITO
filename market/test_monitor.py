@@ -84,6 +84,15 @@ END_WEB_HANDS"""
             with self.subTest(change=change), self.assertRaises(ValueError):
                 check_sort_menu(form, broken)
 
+    def test_failed_title_does_not_repeat_or_advance(self):
+        self.state['monitoring'].update(source='AVITO_UI', sort='newest_first')
+        task = self.state['next_scan']
+        task.update(status='blocked_sort_title', sort_form=self.inspected_sort())
+        self.assertEqual(scan_command(self.state), '')
+        self.assertEqual(task['start'], 3)
+        task.update(status='issued')
+        self.assertIn('Со страницы: 3', scan_command(self.state))
+
     def test_missing_sort_must_inspect_before_scanning(self):
         self.state['monitoring'].update(source='AVITO_UI', sort='newest_first')
         task = self.state['next_scan']
