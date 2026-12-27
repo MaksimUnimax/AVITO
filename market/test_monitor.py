@@ -31,6 +31,23 @@ class TestSystemUnitMonitoring(unittest.TestCase):
         self.assertIn('Со страницы: 1', scan_command(self.state))
         self.assertIn('Цена до: 50', scan_command(dict(category='Другое', scan_count=5, max_price=50)))
 
+    def test_sort_is_an_action_before_collection(self):
+        self.state['monitoring'].update(source='AVITO_UI', sort='newest_first')
+        expected = """WEB_HANDS_V3
+Режим: AVITO_UI
+Шаги:
+Нажми "data-marker='sort/title'"
+Нажми "По дате"
+Подожди 2 секунды
+Нажми "data-marker='sort/title'"
+Собери до 200 видимых объявлений
+Со страницы: 3
+Листать страницы: да
+END_WEB_HANDS"""
+        self.assertEqual(scan_command(self.state), expected)
+        self.state['next_scan']['status'] = 'completed'
+        self.assertEqual(scan_command(self.state), expected.replace('Со страницы: 3', 'Со страницы: 1'))
+
     def test_against_all_previous_ids_without_double_count(self):
         self.assertEqual(self.output(), '')
         self.batch('first', [str(i) for i in range(1,201)] + ['200'], firstPage=3)

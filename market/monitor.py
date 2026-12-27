@@ -124,11 +124,20 @@ def scan_command(s):
         return (f"WEB_HANDS_V3\nКатегория: {s['category']}\nЦена до: {s['max_price']}\n"
                 f"Количество: {s['scan_count']}\nСо страницы: 1\nEND_WEB_HANDS")
     # The priced reader removes known IDs before reaching the limit.
-    # Sample the already filtered and sorted tab instead.
+    # Keep the current price-filtered tab. Naming a category in AVITO_UI resets it.
     task = s.get('next_scan', {})
     start = s['monitoring']['default_start']
     if task.get('status') == 'issued':
         start = task.get('start', start)
+    if s['monitoring'].get('source') == 'AVITO_UI':
+        if s['monitoring'].get('sort') != 'newest_first':
+            raise ValueError('Неизвестный порядок сортировки')
+        # Reopen the menu for visual confirmation. A click can have no effect.
+        sort = "Нажми \"data-marker='sort/title'\""
+        return '\n'.join([
+            'WEB_HANDS_V3', 'Режим: AVITO_UI', 'Шаги:', sort, 'Нажми "По дате"',
+            'Подожди 2 секунды', sort, f"Собери до {s['scan_count']} видимых объявлений",
+            f"Со страницы: {start}", 'Листать страницы: да', 'END_WEB_HANDS'])
     return (f"WEB_HANDS_V3\nРежим: COLLECT_RESULTS\nКатегория: {s['category']}\n"
             f"Количество: {s['scan_count']}\nСо страницы: {start}\n"
             "Листать страницы: да\nEND_WEB_HANDS")
