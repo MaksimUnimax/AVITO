@@ -1,16 +1,18 @@
 # Системные блоки до 15 000 ₽ · 2026-12-27
 
-Срез на указанную дату, Asia/Qyzylorda. Уникальных объявлений в реестре — 641, с подробными карточками — 108. Для сравнения вручную отобрано конфигураций — 26.
+Срез на указанную дату, Asia/Qyzylorda. Уникальных объявлений в реестре — 641, с подробными карточками — 123. Для сравнения вручную отобрано конфигураций — 32.
 
-**Сбор 27 декабря, 08:10 UTC+5.** Квитанция `092fa042-81be-4795-895d-eaf9c13584da` по всей России, только цена до 15 000 ₽. 116 строк просмотрено на страницах 1–2, сохранено 50 уникальных ID. 16 исключено по цене, 20 пропущено локальной историей, один дубль. 29 строк не распределены в счётчиках второй страницы, остановка по лимиту. В отчёте 40 известных ID и 10 новых, 20 ранее прочитанных карточек, новых detail нет. Гарнитура Huawei FreeArc исключена из ПК.
+**27 декабря 2026, 08:26 UTC+5.** Очередь `2c6a1152-7730-4c6b-bcf7-259823cce99c` после выдачи `092fa042-81be-4795-895d-eaf9c13584da` закрыта. Все 30 ссылок совпали по ID и порядку. Прочитано 25 карточек, включая 15 впервые и 10 повторно. Во всех 25 цена совпала с последним наблюдением. Ещё 5 объявлений получили статус «Недоступно», причина неизвестна. Новых ID из очереди нет. Для сравнения цен добавлено шесть комплектов.
 
-**Ценовые изменения в выдаче:** [HP ProDesk 400 G5 MT](https://www.avito.ru/tula/nastolnye_kompyutery/prodesk_400_g5_mt_8542061284) 9 741 → 8 595 ₽ (−11,8%). В прежней карточке 4 ГБ, HDD500, GT1030, спорный CPU i3-8100/T. [Beelink U59 Pro](https://www.avito.ru/suvorovskaya/nastolnye_kompyutery/mini_pk_u59_pro_beelink_4yadra_ddr4_do_16gb_m2_2lan_8272409252) 6 500 → 5 000 ₽ (−23,1%), комплект пока не установлен, ниже порога WORK. ПК i5-4430 вырос с 10 800 до 12 000 ₽; гарнитура Huawei подешевела с 7 446 до 7 435 ₽. Это цены выдачи, не проверенные цены полного комплекта. Сигнал о сравнении с независимыми аналогами пока не установлен.
+**Две снизившиеся цены.** [HP ProDesk 400 G5 MT](https://www.avito.ru/tula/nastolnye_kompyutery/prodesk_400_g5_mt_8542061284) подешевел с 9 741 до 8 595 ₽. Описание и параметры расходятся по процессору (i3-8100 и i3-8100T), 4 ГБ ОЗУ и HDD 500 ГБ. [Beelink U59 Pro](https://www.avito.ru/suvorovskaya/nastolnye_kompyutery/mini_pk_u59_pro_beelink_4yadra_ddr4_do_16gb_m2_2lan_8272409252) за 5 000 ₽ шумит или имеет неисправную кнопку. Исправная база стоит 6 500 ₽, с 8 ГБ и SSD 128 ГБ выходит 11 500 ₽, с 16 ГБ и тем же SSD — 14 500 ₽. Блок питания нужен отдельно в обоих случаях. Эти лоты исключены до уточнения. Новая выгода по независимым аналогам не установлена.
 
-**Очередь 30 карточек.** 14 повторных ежедневных проверок прежних доступных рыночных/рабочих кандидатов и 16 выбранных лотов из новой выдачи (включая ProDesk со сниженной ценой). Вчерашний явно недоступный Dell 5040 исключён. Новых подтверждений доставки нет. Оба рейтинга прежние до чтения карточек.
+**Отдельные комплектации.** У [i5-3570](https://www.avito.ru/yaroslavl/nastolnye_kompyutery/sistemnik_i5-35704gbssd120gb_garantiya_8330110190) замена SSD 120 на HDD 500 снижает цену на 1 000 ₽ до расчётных 4 990 ₽. В рейтинге сохранён базовый комплект с SSD за 5 990 ₽. [Lenovo M79](https://www.avito.ru/moskva/nastolnye_kompyutery/pk_lenovo_thinkcentre_m79_8649228542) учтён только в истории цен с пометкой о неисправном порте. [Dell 7050 Micro](https://www.avito.ru/vologda/nastolnye_kompyutery/mini_pk_dell_i5-7gen_optiplex_7050_micro_8488460705) за 8 000 ₽ продаётся без диска и БП. У [Kastom ПК](https://www.avito.ru/almetevsk/nastolnye_kompyutery/kastom_pk_8551055285) противоречивые данные о процессоре и плате, нет данных о диске.
 
-Проверено за день по очереди **0 из 30**. Последний полный обход — 2026-12-26.
+**Следующий сбор.** Вся Россия, системные блоки до 15 000 ₽. Первый проход по страницам 1–2 дал 50 ID из 116 просмотренных строк. На второй странице 29 строк не распределены по счётчикам. Продолжаем со второй страницы по 50 объявлений с сохранением истории.
 
-[Проверить оставшиеся карточки](check.txt) · [Новые предложения](scan.txt) · [Правила расчёта](../README.md) · [Журнал](state.json)
+Проверено за день по очереди **30 из 30**. Последний полный обход — 2026-12-27.
+
+[Новые предложения](scan.txt) · [Правила расчёта](../README.md) · [Журнал](state.json)
 
 ## Покупка с доставкой
 
@@ -28,35 +30,35 @@
 
 | № | Системник | Цена | Дата | Оговорка |
 |---:|---|---:|---|---|
-| 1 | [Lenovo i3-2100](https://www.avito.ru/ulyanovsk/nastolnye_kompyutery/lenovo_thinkcentre_i3_8gb_sdd_120_7896581268) · 8 ГБ · SSD 120 | 5 000 ₽ | 2026-12-25 | старая платформа, 16 ГБ опционально |
-| 2 | [i3-8100 H310](https://www.avito.ru/dimitrovgrad/nastolnye_kompyutery/sistemnyy_blok_h310_i3-81004gb500gb_8585316579) · 4 ГБ · HDD 500 | 5 999 ₽ | 2026-12-25 | 4 ГБ, нет SSD |
-| 3 | [HP i5-2400](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/ofisnye_pk_hp_core_i3i5i7_s_garantiey_8227633648) · 8 ГБ · HDD 500 | 6 500 ₽ | 2026-12-25 | SSD за доплату, несколько комплектаций |
-| 4 | [Lenovo M900 i5-6500](https://www.avito.ru/novorossiysk/nastolnye_kompyutery/kompyuter_lenovo_m900_i5_8gb_ddr4hdd_500gb_8423956231) · 8 ГБ · HDD 500 | 6 500 ₽ | 2026-12-25 | вариант с HDD, без SSD |
-| 5 | [i5-760 + HD 5770](https://www.avito.ru/yoshkar-ola/nastolnye_kompyutery/kompyuter_pk_i516gbssd_128gbhdd_500gb_8502515545) · 16 ГБ · SSD 128 + HDD 500 | 6 800 ₽ | 2026-12-25 | акционная цена, старая платформа |
-| 6 | [HP ProDesk 600 G2 i5-6500](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_8256gb_8548213623) · 8 ГБ · SSD 256 | 6 990 ₽ | 2026-12-25 | нужно согласовать отправку |
-| 7 | [HP EliteDesk 800 G1 i7-4790](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/hp_elitedesk_i7_12256gb_8613398312) · 12 ГБ · SSD 256 | 7 490 ₽ | 2026-12-25 | царапины, отправка по согласованию |
-| 8 | [HP 280 G2 MT i5-6600K](https://www.avito.ru/moskva/nastolnye_kompyutery/ofisnyy_kompyuter_hp_280_g2_mt_business_i5-6600k_8587785334) · 8 ГБ · SSD 480 + HDD 1000 | 8 200 ₽ | 2026-12-26 | уточнить плату и состояние дисков |
-| 9 | [HP ProDesk 600 G2 i5-6500](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_16256gb_8497441196) · 16 ГБ · SSD 256 | 8 690 ₽ | 2026-12-26 | сильные царапины, отправка по согласованию |
-| 10 | [i5-6400T + GTX 560](https://www.avito.ru/apatity/nastolnye_kompyutery/kompyuter_intel_core_i5_32_gb_ozu_ssd_8551015442) · 32 ГБ · SSD 120 + HDD 250 | 8 999 ₽ | 2026-12-26 | GTX 560, условия отправки требуют уточнения |
+| 1 | [HP PRO i3-2120](https://www.avito.ru/ulyanovsk/nastolnye_kompyutery/hp-pro_i3_8gb_ssd_7608579196) · 8 ГБ · SSD 120 | 5 000 ₽ | 2026-12-27 | Новый SSD по описанию, две недели на проверку. |
+| 2 | [Lenovo i3-2100](https://www.avito.ru/ulyanovsk/nastolnye_kompyutery/lenovo_thinkcentre_i3_8gb_sdd_120_7896581268) · 8 ГБ · SSD 120 | 5 000 ₽ | 2026-12-25 | старая платформа, 16 ГБ опционально |
+| 3 | [Синто i5-3570](https://www.avito.ru/yaroslavl/nastolnye_kompyutery/sistemnik_i5-35704gbssd120gb_garantiya_8330110190) · 4 ГБ · SSD 120 | 5 990 ₽ | 2026-12-27 | Гарантия три месяца. Скидка за замену SSD на HDD в эту цену не включена. |
+| 4 | [i3-8100 H310](https://www.avito.ru/dimitrovgrad/nastolnye_kompyutery/sistemnyy_blok_h310_i3-81004gb500gb_8585316579) · 4 ГБ · HDD 500 | 5 999 ₽ | 2026-12-25 | 4 ГБ, нет SSD |
+| 5 | [Lenovo M79 PRO A8-8650B](https://www.avito.ru/moskva/nastolnye_kompyutery/pk_lenovo_thinkcentre_m79_8649228542) · 8 ГБ · SSD 128 | 6 000 ₽ | 2026-12-27 | Не работает один передний USB, нет заглушки слота. |
+| 6 | [HP i5-2400](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/ofisnye_pk_hp_core_i3i5i7_s_garantiey_8227633648) · 8 ГБ · HDD 500 | 6 500 ₽ | 2026-12-25 | SSD за доплату, несколько комплектаций |
+| 7 | [Lenovo M900 i5-6500](https://www.avito.ru/novorossiysk/nastolnye_kompyutery/kompyuter_lenovo_m900_i5_8gb_ddr4hdd_500gb_8423956231) · 8 ГБ · HDD 500 | 6 500 ₽ | 2026-12-25 | вариант с HDD, без SSD |
+| 8 | [i5-760 + HD 5770](https://www.avito.ru/yoshkar-ola/nastolnye_kompyutery/kompyuter_pk_i516gbssd_128gbhdd_500gb_8502515545) · 16 ГБ · SSD 128 + HDD 500 | 6 800 ₽ | 2026-12-25 | акционная цена, старая платформа |
+| 9 | [i3-7100](https://www.avito.ru/moskva/nastolnye_kompyutery/sistemnyy_blok_i3_8619080149) · 8 ГБ · SSD 256 | 6 800 ₽ | 2026-12-27 | Проверить подключение заявленного NVMe к ASUS H110M-K. |
+| 10 | [HP ProDesk 600 G2 i5-6500](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_8256gb_8548213623) · 8 ГБ · SSD 256 | 6 990 ₽ | 2026-12-25 | нужно согласовать отправку |
 
 ## ТОП-10 для работы
 
 Сначала оцениваем процессор, затем память, накопители и платформу с учётом цены. Позиция в списке не подтверждает возможность покупки с доставкой.
 
-Состав и порядок десятки сохранены. Цены лидеров — из прежних подробных карточек 26 декабря; ежедневная доступность на 27 декабря ещё не проверена. Эталон i7-8700, 16 ГБ, SSD 480 ГБ и HDD 500 ГБ за 13 499 ₽ не менялся.
+Из предыдущей десятки недоступны Brenuc N5C Ryzen 5 7430U, Dell 3060 с i5-8500 и с i5-8400, ПК с i5-9400 и HP 290 G1 с i7-7700. Семь участников нового списка прочитаны 27 декабря, ещё три взяты из резерва за 25 декабря и требуют повторной проверки. Лидер по рабочим критериям — i3-10100 за 13 000 ₽. У i7-6700 за 10 400 ₽ вдвое больше ОЗУ и есть дополнительный HDD. Эталон i7-8700 с 16 ГБ, SSD 480 и HDD 500 за 13 499 ₽ остался в архиве.
 
 | № | Системник | Цена в карточке | Дата | Что проверить |
 |---:|---|---:|---|---|
-| 1 | [Brenuc N5C Ryzen 5 7430U](https://www.avito.ru/magnitogorsk/nastolnye_kompyutery/mini-pk_bre_amd_ryzen_5_7430u_8_gb_8685283849) · 8 ГБ · NVMe 128 | 10 000 ₽ | 2026-12-26 | ОЗУ 2 × 4 ГБ. Уточнить цену расширения до 16 ГБ, питание и охлаждение. |
-| 2 | [Dell OptiPlex 3060 SFF i5-8500](https://www.avito.ru/moskva/nastolnye_kompyutery/mini_pk_i5-8500_8gb_ssd_256gb_windows_8565076209) · 8 ГБ · M.2 240 или 256 | 13 500 ₽ | 2026-12-26 | В описании также 14 000 ₽. Уточнить цену и ёмкость SSD. |
-| 3 | [Core i5-9400](https://www.avito.ru/moskva/nastolnye_kompyutery/moschnyy_sistemnyy_blok_i5-9400_8gb_ssd_240gb_7325967645) · 8 ГБ · SSD 240 | 14 500 ₽ | 2026-12-26 | В описании плата MSI, в параметрах ASUS. До лимита 500 ₽. |
-| 4 | [Core i3-10100](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/novyy_sistemnyy_blok_i3_10100_ssd_256gb_8gb_ddr4_8376298908) · 8 ГБ · NVMe 256 | 13 000 ₽ | 2026-12-26 | Заявлен новым. Уточнить модель платы и стоимость 16 ГБ. |
-| 5 | [Dell OptiPlex 3060 SFF i5-8400](https://www.avito.ru/moskva/nastolnye_kompyutery/dell_core_i5-8400_8gb_ssd_240gb_win_10_pro_4286068028) · 8 ГБ · SSD 240 | 13 500 ₽ | 2026-12-26 | В описании также 13 900 ₽. Сверить цену и ОЗУ. |
-| 6 | [Core i7-6700, ПК 095](https://www.avito.ru/moskva/nastolnye_kompyutery/pk095_i7-6700_16_gb_ssd_250_gb_gtx_650_8645482650) · 16 ГБ · SSD 250 + HDD 500 | 10 400 ₽ | 2026-12-26 | Память DDR3. Проверить диски и модель блока питания. |
-| 7 | [HP 290 G1 MT i7-7700](https://www.avito.ru/moskva/nastolnye_kompyutery/moschnyy_pk_i7-7700_8gb_ssd_windows_8591229913) · 8 ГБ · SSD 240 | 14 000 ₽ | 2026-12-26 | Перепроверить процессор и число потоков. |
-| 8 | [Dell OptiPlex 5060 i5-8500T](https://www.avito.ru/yuzhno-sahalinsk/nastolnye_kompyutery/dell_optiplex_5060_8415504948) · 8 ГБ · NVMe 256 | 14 000 ₽ | 2026-12-26 | Версия T. Уточнить стоимость 16 ГБ. |
-| 9 | [Lenovo Legion T530 Ryzen 5 2400G](https://www.avito.ru/mosrentgen/nastolnye_kompyutery/sistemnyy_blok_lenovo_legion_t530_8526046680) · 8 ГБ · SSD 128 + HDD 932 | 14 000 ₽ | 2026-12-26 | До лимита остаётся 1 000 ₽ на память и накопитель. |
-| 10 | [HP ProDesk 600 G2 i5-6500](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_16256gb_8497441196) · 16 ГБ · SSD 256 | 8 690 ₽ | 2026-12-26 | Сильные царапины. Согласовать отправку и состояние конкретного ПК. |
+| 1 | [i3-10100](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/novyy_sistemnyy_blok_i3_10100_ssd_256gb_8gb_ddr4_8376298908) · 8 ГБ · NVMe 256 | 13 000 ₽ | 2026-12-27 | Новый по описанию. Уточнить модель платы и расширение до 16 ГБ. ОС по договорённости. |
+| 2 | [i7-6700 + GTX 650](https://www.avito.ru/moskva/nastolnye_kompyutery/pk095_i7-6700_16_gb_ssd_250_gb_gtx_650_8645482650) · 16 ГБ · SSD 250 + HDD 500 | 10 400 ₽ | 2026-12-27 | Уже 16 ГБ DDR3. Проверить SMART обоих дисков и модель БП 500 Вт. |
+| 3 | [Dell OptiPlex 5060 i5-8500T](https://www.avito.ru/yuzhno-sahalinsk/nastolnye_kompyutery/dell_optiplex_5060_8415504948) · 8 ГБ · NVMe 256 | 14 000 ₽ | 2026-12-27 | Заявлен оригинальный БП 90 Вт. До лимита на расширение ОЗУ остаётся 1 000 ₽. |
+| 4 | [i3-10100](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/sistemnyy_blok_i3-10100_8_gb_ssd.m2_256_gb_8371997689) · 8 ГБ · M.2 256 | 14 449 ₽ | 2026-12-25 | Резерв от 25.12. Сверить наличие и интерфейс SSD. До лимита 551 ₽. |
+| 5 | [Legion T530 Ryzen 5 2400G + RX 570](https://www.avito.ru/mosrentgen/nastolnye_kompyutery/sistemnyy_blok_lenovo_legion_t530_8526046680) · 8 ГБ · SSD 128 + HDD 932 | 14 000 ₽ | 2026-12-27 | Проверить БП, диски и цену расширения до 16 ГБ. До лимита 1 000 ₽. |
+| 6 | [HP 280 G2 MT i5-6600K](https://www.avito.ru/moskva/nastolnye_kompyutery/ofisnyy_kompyuter_hp_280_g2_mt_business_i5-6600k_8587785334) · 8 ГБ · SSD 480 + HDD 1000 | 8 200 ₽ | 2026-12-27 | В описании и параметрах разные номера платы. Память 2×4 ГБ, проверить слоты и диски. |
+| 7 | [i3-8100 + GT 1030](https://www.avito.ru/mytischi/nastolnye_kompyutery/kompyuter_i3_8100_8gb_ddr4_256gb_ssd_gt1030_8613252153) · 8 ГБ · SSD 256 | 10 000 ₽ | 2026-12-25 | Резерв от 25.12. Сверить наличие и стоимость расширения до 16 ГБ. |
+| 8 | [i5-7500](https://www.avito.ru/bratsk/nastolnye_kompyutery/sistemnik_i5-75008gbssd128gbhdd500gb_8500617025) · 8 ГБ · SSD 128 + HDD 500 | 9 990 ₽ | 2026-12-25 | Резерв от 25.12. Проверить наличие, ресурс SSD и HDD. |
+| 9 | [HP ProDesk 600 G2 i5-6500](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_hp_prodesk_i5-6500_16256gb_8497441196) · 16 ГБ · SSD 256 | 8 690 ₽ | 2026-12-27 | Два экземпляра с царапинами. Цена за один. Согласовать состояние и отправку. |
+| 10 | [i5-6400T + GTX 560](https://www.avito.ru/apatity/nastolnye_kompyutery/kompyuter_intel_core_i5_32_gb_ozu_ssd_8551015442) · 32 ГБ · SSD 120 + HDD 250 | 8 999 ₽ | 2026-12-27 | Много памяти при небольшом SSD. Уточнить условия полной оплаты и отправки. |
 
 ### Снятые ориентиры
 

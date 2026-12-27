@@ -6,7 +6,7 @@
   "comparable_days": 30,
   "min_other_sellers": 3,
   "last_prompt": "2026-12-27",
-  "last_full_check": "2026-12-26",
+  "last_full_check": "2026-12-27",
   "registry_at_start": "2026-12-26T04:40:54.582Z",
   "ids": [
     "8497441196",
@@ -205,6 +205,340 @@
       "costs": null,
       "resolved": true,
       "note": "Объявление недоступно. Предыдущая цена 10 000 ₽ сохранена в истории. Причина недоступности неизвестна."
+    },
+    {
+      "id": "8497441196",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": null,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Сильные царапины. Продавец заявляет исправность обоих ПК, цену за один и две недели на проверку. Отправку нужно согласовать."
+    },
+    {
+      "id": "8548213623",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Продавец заявляет 9 шт. и две недели на проверку. Уточнить состояние экземпляра и отправку."
+    },
+    {
+      "id": "8613398312",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Царапины. Продавец заявляет 2 шт. и две недели на проверку. Отправку нужно согласовать."
+    },
+    {
+      "id": "8587785334",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "HP 280 G2 MT i5-6600K, DDR4 2×4 ГБ, SSD 480 и HDD 1 ТБ. В параметрах плата 851033-001, в описании 849953-002. Сверить маркировку, слоты памяти и состояние дисков."
+    },
+    {
+      "id": "8551015442",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "i5-6400T, 32 ГБ DDR3, SSD 120 и HDD 250, GTX 560. Согласовать условия отправки. Ограничения для работы — процессор и маленький SSD."
+    },
+    {
+      "id": "8685283849",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": false,
+      "verified": false,
+      "direct": false,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Brenuc N5C Ryzen 5 7430U. Недоступно. Предыдущая цена 10000 ₽ оставлена в истории. Причина недоступности неизвестна."
+    },
+    {
+      "id": "8565076209",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": false,
+      "verified": false,
+      "direct": false,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Dell OptiPlex 3060 SFF i5-8500. Недоступно. Предыдущая цена 13500 ₽ оставлена в истории. Причина недоступности неизвестна."
+    },
+    {
+      "id": "7325967645",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": false,
+      "verified": false,
+      "direct": false,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Core i5-9400. Недоступно. Предыдущая цена 14500 ₽ оставлена в истории. Причина недоступности неизвестна."
+    },
+    {
+      "id": "8376298908",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": null,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Заявлен новый ПК. Модель платы не указана. Почтой России продавец не отправляет. Установка Windows по договорённости."
+    },
+    {
+      "id": "4286068028",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": false,
+      "verified": false,
+      "direct": false,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Dell OptiPlex 3060 SFF i5-8400. Недоступно. Предыдущая цена 13500 ₽ оставлена в истории. Причина недоступности неизвестна."
+    },
+    {
+      "id": "8645482650",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": true,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Заявлен исправным. Память DDR3, дополнительно HDD 500 ГБ. Тесты при самовывозе."
+    },
+    {
+      "id": "8591229913",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": false,
+      "verified": false,
+      "direct": false,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "HP 290 G1 MT i7-7700. Недоступно. Предыдущая цена 14000 ₽ оставлена в истории. Причина недоступности неизвестна."
+    },
+    {
+      "id": "8415504948",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": null,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Заявлены хорошее состояние и оригинальный блок питания 90 Вт."
+    },
+    {
+      "id": "8526046680",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": true,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "В комплекте RX 570 4 ГБ. Продавец заявляет исправность. Уточнить состояние дисков."
+    },
+    {
+      "id": "8542061284",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "HP ProDesk 400 G5 MT. Цена 9 741 → 8 595 ₽. В описании i3-8100, в параметрах i3-8100T. ОЗУ 4 ГБ, HDD 500, GT 1030. Исключён до подтверждения CPU и стоимости доработок."
+    },
+    {
+      "id": "8272409252",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Beelink U59 Pro, N5105. 5 000 ₽ за шумный экземпляр и/или с неисправной кнопкой. Исправный за 6 500 без памяти, диска и БП. ОЗУ 8 ГБ +3 000, 16 ГБ +6 000, SSD 128 +2 000. Получается 11 500 или 14 500 ₽ плюс БП 12 В 3 А. Цена карточки не описывает готовый системник."
+    },
+    {
+      "id": "7608579196",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": true,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "HP PRO i3-2120, 8 ГБ, новый SSD 120. Две недели на проверку. 16 ГБ и SSD 240 опционально. Ниже порога WORK."
+    },
+    {
+      "id": "8488460705",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Dell 7050 Micro i5-7500T, 4 ГБ. В 8 000 ₽ не входят накопитель и питание. Нет цены готового комплекта."
+    },
+    {
+      "id": "3046164600",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "i5-3470, 16 ГБ, SSD 240. За 13 900 ₽ предлагают набор с монитором. Размер 22 или 19 дюймов требует уточнения. Отдельной цены за системный блок нет."
+    },
+    {
+      "id": "8685719759",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "i5-3550, 12 ГБ, GTX 660 Ti. За 12 903 ₽ в комплекте монитор 24 дюйма и акустика. Диски по фото не проверены. Отдельной цены ПК нет."
+    },
+    {
+      "id": "8565122535",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Xeon E5-2689, GTX 1050 Ti, SSD 128 и HDD 320. В параметрах 3 ГБ, в описании 16 ГБ. Уточнить модель платы и реальную конфигурацию."
+    },
+    {
+      "id": "8601517796",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Комплект с монитором за 15 000 ₽. Указаны i7-3770K и Xeon, 1 и 8 ГБ, менялась видеокарта. Какой именно системник входит в цену, не установлено."
+    },
+    {
+      "id": "8598892707",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "i3-2100, 8 ГБ. Тип и объём диска неизвестны. Полноту комплекта за 10 000 ₽ подтвердить нельзя."
+    },
+    {
+      "id": "8522761904",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": true,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "DNS Athlon X4 740, 4 ГБ, HDD 500, GTX 650. Цена для физлица, местная доставка отдельно. Слабее участников WORK, для работы нужны память и SSD."
+    },
+    {
+      "id": "8133282565",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "i3-3240 в параметрах, в тексте варианты 2–4 поколений. 8 ГБ, размеры SSD и HDD не указаны. Уточнить состав за 8 500 ₽."
+    },
+    {
+      "id": "8330110190",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": true,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Синто i5-3570, 4 ГБ DDR3, SSD 120. Цена за базовый комплект 5 990 ₽, гарантия три месяца. При замене SSD на HDD 500 продавец предлагает скидку 1 000 ₽, расчётно 4 990 ₽. Отдельная комплектация, цену нужно подтвердить."
+    },
+    {
+      "id": "8649228542",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Lenovo ThinkCentre M79, AMD PRO A8-8650B, 8 ГБ, SSD 128. Один передний USB не работает, нет заглушки слота. Учитывается лишь как рыночная цена полного ПК с дефектом."
+    },
+    {
+      "id": "8619080149",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": null,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "i3-7100, 8 ГБ, SSD 256. Продавец указывает Samsung NVMe и ASUS H110M-K. Подключение и интерфейс уточнить по фото. Учитываем как SSD без подтверждения NVMe."
+    },
+    {
+      "id": "8551055285",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Kastom ПК за 7 000 ₽, 16 ГБ, RX 470. Указаны i7-3770 и ASRock H610M-HVS, сокеты LGA1155 и LGA1700 несовместимы. Накопитель не указан. До уточнения исключён.",
+      "references": [
+        "https://www.intel.com/content/www/us/en/products/sku/65719/intel-core-i73770-processor-8m-cache-up-to-3-90-ghz/specifications.html",
+        "https://download.asrock.com/Manual/H610M-HVS.pdf#page=8"
+      ]
+    },
+    {
+      "id": "8496919445",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "active": true,
+      "verified": null,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "i5-2400, 8 ГБ DDR3, HDD 320 с заявленной наработкой 681 день. Новый корпус и БП, уточнить вариант платы. Самовывоз. Ниже порога WORK."
     }
   ],
   "announced": [
@@ -693,99 +1027,279 @@
       "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
       "at": "2026-12-26T05:06:35.410Z",
       "seller": "seller-8526046680"
+    },
+    {
+      "id": "8497441196",
+      "name": "HP ProDesk 600 G2 i5-6500",
+      "ram": 16,
+      "disk": "SSD 256",
+      "comment": "сильные царапины, отправка по согласованию",
+      "group": null,
+      "price": 8690,
+      "at": "2026-12-27T03:21:49.635Z",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "seller": "seller-8548213623"
+    },
+    {
+      "id": "8548213623",
+      "name": "HP ProDesk 600 G2 i5-6500",
+      "ram": 8,
+      "disk": "SSD 256",
+      "comment": "нужно согласовать отправку",
+      "group": "used-oem-i5-6500-8-ssd240-256",
+      "price": 6990,
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "at": "2026-12-27T03:21:57.622Z",
+      "seller": "seller-8548213623"
+    },
+    {
+      "id": "8613398312",
+      "name": "HP EliteDesk 800 G1 i7-4790",
+      "ram": 12,
+      "disk": "SSD 256",
+      "comment": "царапины, отправка по согласованию",
+      "group": null,
+      "price": 7490,
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "at": "2026-12-27T03:22:05.898Z",
+      "seller": "seller-8548213623"
+    },
+    {
+      "id": "8587785334",
+      "name": "HP 280 G2 MT i5-6600K",
+      "ram": 8,
+      "disk": "SSD 480 + HDD 1000",
+      "comment": "уточнить плату и состояние дисков",
+      "group": null,
+      "price": 8200,
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "at": "2026-12-27T03:22:13.831Z",
+      "seller": "seller-8587785334"
+    },
+    {
+      "id": "8551015442",
+      "name": "i5-6400T + GTX 560",
+      "ram": 32,
+      "disk": "SSD 120 + HDD 250",
+      "comment": "GTX 560, условия отправки требуют уточнения",
+      "group": null,
+      "price": 8999,
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "at": "2026-12-27T03:22:22.081Z",
+      "seller": "seller-8551015442"
+    },
+    {
+      "id": "8376298908",
+      "name": "i3-10100",
+      "ram": 8,
+      "disk": "NVMe 256",
+      "comment": "модель платы не указана, Почтой России не отправляют",
+      "group": "new-i3-10100-8-ssd256",
+      "price": 13000,
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "at": "2026-12-27T03:22:48.431Z",
+      "seller": "seller-8376298908"
+    },
+    {
+      "id": "8645482650",
+      "name": "i7-6700 + GTX 650",
+      "ram": 16,
+      "disk": "SSD 250 + HDD 500",
+      "comment": "DDR3, проверить БП",
+      "group": null,
+      "price": 10400,
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "at": "2026-12-27T03:23:02.683Z",
+      "seller": "seller-8645482650"
+    },
+    {
+      "id": "8415504948",
+      "name": "Dell OptiPlex 5060 i5-8500T",
+      "ram": 8,
+      "disk": "NVMe 256",
+      "comment": "энергоэкономичная версия процессора",
+      "group": null,
+      "price": 14000,
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "at": "2026-12-27T03:23:19.172Z",
+      "seller": "seller-8415504948"
+    },
+    {
+      "id": "8526046680",
+      "name": "Legion T530 Ryzen 5 2400G + RX 570",
+      "ram": 8,
+      "disk": "SSD 128 + HDD 932",
+      "comment": "проверить БП и состояние дисков",
+      "group": null,
+      "price": 14000,
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "at": "2026-12-27T03:23:27.882Z",
+      "seller": "seller-8526046680"
+    },
+    {
+      "id": "7608579196",
+      "name": "HP PRO i3-2120",
+      "ram": 8,
+      "disk": "SSD 120",
+      "comment": "Новый SSD по описанию, две недели на проверку.",
+      "group": null,
+      "at": "2026-12-27T03:23:52.309Z",
+      "price": 5000,
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "seller": "seller-7608579196"
+    },
+    {
+      "id": "8522761904",
+      "name": "DNS Athlon X4 740 + GTX 650",
+      "ram": 4,
+      "disk": "HDD 500",
+      "comment": "Цена для физлица, без SSD.",
+      "group": null,
+      "at": "2026-12-27T03:25:19.254Z",
+      "price": 8990,
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "seller": "seller-8522761904"
+    },
+    {
+      "id": "8330110190",
+      "name": "Синто i5-3570",
+      "ram": 4,
+      "disk": "SSD 120",
+      "comment": "Гарантия три месяца. Скидка за замену SSD на HDD в эту цену не включена.",
+      "group": null,
+      "at": "2026-12-27T03:25:34.404Z",
+      "price": 5990,
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "seller": "seller-8330110190"
+    },
+    {
+      "id": "8649228542",
+      "name": "Lenovo M79 PRO A8-8650B",
+      "ram": 8,
+      "disk": "SSD 128",
+      "comment": "Не работает один передний USB, нет заглушки слота.",
+      "group": null,
+      "at": "2026-12-27T03:25:42.300Z",
+      "price": 6000,
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "seller": "seller-8649228542"
+    },
+    {
+      "id": "8619080149",
+      "name": "i3-7100",
+      "ram": 8,
+      "disk": "SSD 256",
+      "comment": "Проверить подключение заявленного NVMe к ASUS H110M-K.",
+      "group": null,
+      "at": "2026-12-27T03:25:49.580Z",
+      "price": 6800,
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "seller": "seller-8619080149"
+    },
+    {
+      "id": "8496919445",
+      "name": "i5-2400",
+      "ram": 8,
+      "disk": "HDD 320",
+      "comment": "Самовывоз. По описанию HDD наработал 681 день.",
+      "group": null,
+      "at": "2026-12-27T03:26:05.688Z",
+      "price": 7000,
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "seller": "seller-8496919445"
     }
   ],
   "scan_count": 50,
   "registry": "../подбор авито расширение/WORK_РЕЕСТР_ОБЪЯВЛЕНИЙ.json",
-  "notes": "**Сбор 27 декабря, 08:10 UTC+5.** Квитанция `092fa042-81be-4795-895d-eaf9c13584da` по всей России, только цена до 15 000 ₽. 116 строк просмотрено на страницах 1–2, сохранено 50 уникальных ID. 16 исключено по цене, 20 пропущено локальной историей, один дубль. 29 строк не распределены в счётчиках второй страницы, остановка по лимиту. В отчёте 40 известных ID и 10 новых, 20 ранее прочитанных карточек, новых detail нет. Гарнитура Huawei FreeArc исключена из ПК.\n\n**Ценовые изменения в выдаче:** [HP ProDesk 400 G5 MT](https://www.avito.ru/tula/nastolnye_kompyutery/prodesk_400_g5_mt_8542061284) 9 741 → 8 595 ₽ (−11,8%). В прежней карточке 4 ГБ, HDD500, GT1030, спорный CPU i3-8100/T. [Beelink U59 Pro](https://www.avito.ru/suvorovskaya/nastolnye_kompyutery/mini_pk_u59_pro_beelink_4yadra_ddr4_do_16gb_m2_2lan_8272409252) 6 500 → 5 000 ₽ (−23,1%), комплект пока не установлен, ниже порога WORK. ПК i5-4430 вырос с 10 800 до 12 000 ₽; гарнитура Huawei подешевела с 7 446 до 7 435 ₽. Это цены выдачи, не проверенные цены полного комплекта. Сигнал о сравнении с независимыми аналогами пока не установлен.\n\n**Очередь 30 карточек.** 14 повторных ежедневных проверок прежних доступных рыночных/рабочих кандидатов и 16 выбранных лотов из новой выдачи (включая ProDesk со сниженной ценой). Вчерашний явно недоступный Dell 5040 исключён. Новых подтверждений доставки нет. Оба рейтинга прежние до чтения карточек.",
-  "last_full_check_receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
-  "last_full_check_at": "2026-12-26T05:06:42.027Z",
+  "notes": "**27 декабря 2026, 08:26 UTC+5.** Очередь `2c6a1152-7730-4c6b-bcf7-259823cce99c` после выдачи `092fa042-81be-4795-895d-eaf9c13584da` закрыта. Все 30 ссылок совпали по ID и порядку. Прочитано 25 карточек, включая 15 впервые и 10 повторно. Во всех 25 цена совпала с последним наблюдением. Ещё 5 объявлений получили статус «Недоступно», причина неизвестна. Новых ID из очереди нет. Для сравнения цен добавлено шесть комплектов.\n\n**Две снизившиеся цены.** [HP ProDesk 400 G5 MT](https://www.avito.ru/tula/nastolnye_kompyutery/prodesk_400_g5_mt_8542061284) подешевел с 9 741 до 8 595 ₽. Описание и параметры расходятся по процессору (i3-8100 и i3-8100T), 4 ГБ ОЗУ и HDD 500 ГБ. [Beelink U59 Pro](https://www.avito.ru/suvorovskaya/nastolnye_kompyutery/mini_pk_u59_pro_beelink_4yadra_ddr4_do_16gb_m2_2lan_8272409252) за 5 000 ₽ шумит или имеет неисправную кнопку. Исправная база стоит 6 500 ₽, с 8 ГБ и SSD 128 ГБ выходит 11 500 ₽, с 16 ГБ и тем же SSD — 14 500 ₽. Блок питания нужен отдельно в обоих случаях. Эти лоты исключены до уточнения. Новая выгода по независимым аналогам не установлена.\n\n**Отдельные комплектации.** У [i5-3570](https://www.avito.ru/yaroslavl/nastolnye_kompyutery/sistemnik_i5-35704gbssd120gb_garantiya_8330110190) замена SSD 120 на HDD 500 снижает цену на 1 000 ₽ до расчётных 4 990 ₽. В рейтинге сохранён базовый комплект с SSD за 5 990 ₽. [Lenovo M79](https://www.avito.ru/moskva/nastolnye_kompyutery/pk_lenovo_thinkcentre_m79_8649228542) учтён только в истории цен с пометкой о неисправном порте. [Dell 7050 Micro](https://www.avito.ru/vologda/nastolnye_kompyutery/mini_pk_dell_i5-7gen_optiplex_7050_micro_8488460705) за 8 000 ₽ продаётся без диска и БП. У [Kastom ПК](https://www.avito.ru/almetevsk/nastolnye_kompyutery/kastom_pk_8551055285) противоречивые данные о процессоре и плате, нет данных о диске.\n\n**Следующий сбор.** Вся Россия, системные блоки до 15 000 ₽. Первый проход по страницам 1–2 дал 50 ID из 116 просмотренных строк. На второй странице 29 строк не распределены по счётчикам. Продолжаем со второй страницы по 50 объявлений с сохранением истории.",
+  "last_full_check_receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+  "last_full_check_at": "2026-12-27T03:26:05.763Z",
   "work_min_price": 8000,
   "work": [
     {
-      "id": "8685283849",
-      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
-      "name": "Brenuc N5C Ryzen 5 7430U",
-      "ram": 8,
-      "disk": "NVMe 128",
-      "comment": "ОЗУ 2 × 4 ГБ. Уточнить цену расширения до 16 ГБ, питание и охлаждение."
-    },
-    {
-      "id": "8565076209",
-      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
-      "name": "Dell OptiPlex 3060 SFF i5-8500",
-      "ram": 8,
-      "disk": "M.2 240 или 256",
-      "comment": "В описании также 14 000 ₽. Уточнить цену и ёмкость SSD."
-    },
-    {
-      "id": "7325967645",
-      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
-      "name": "Core i5-9400",
-      "ram": 8,
-      "disk": "SSD 240",
-      "comment": "В описании плата MSI, в параметрах ASUS. До лимита 500 ₽."
-    },
-    {
       "id": "8376298908",
-      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
-      "name": "Core i3-10100",
+      "name": "i3-10100",
       "ram": 8,
       "disk": "NVMe 256",
-      "comment": "Заявлен новым. Уточнить модель платы и стоимость 16 ГБ."
-    },
-    {
-      "id": "4286068028",
-      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
-      "name": "Dell OptiPlex 3060 SFF i5-8400",
-      "ram": 8,
-      "disk": "SSD 240",
-      "comment": "В описании также 13 900 ₽. Сверить цену и ОЗУ."
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "comment": "Новый по описанию. Уточнить модель платы и расширение до 16 ГБ. ОС по договорённости."
     },
     {
       "id": "8645482650",
-      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
-      "name": "Core i7-6700, ПК 095",
+      "name": "i7-6700 + GTX 650",
       "ram": 16,
       "disk": "SSD 250 + HDD 500",
-      "comment": "Память DDR3. Проверить диски и модель блока питания."
-    },
-    {
-      "id": "8591229913",
-      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
-      "name": "HP 290 G1 MT i7-7700",
-      "ram": 8,
-      "disk": "SSD 240",
-      "comment": "Перепроверить процессор и число потоков."
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "comment": "Уже 16 ГБ DDR3. Проверить SMART обоих дисков и модель БП 500 Вт."
     },
     {
       "id": "8415504948",
-      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
       "name": "Dell OptiPlex 5060 i5-8500T",
       "ram": 8,
       "disk": "NVMe 256",
-      "comment": "Версия T. Уточнить стоимость 16 ГБ."
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "comment": "Заявлен оригинальный БП 90 Вт. До лимита на расширение ОЗУ остаётся 1 000 ₽."
+    },
+    {
+      "id": "8371997689",
+      "name": "i3-10100",
+      "ram": 8,
+      "disk": "M.2 256",
+      "receipt": "a0020ee6-fc52-47db-b842-e26fc319859f",
+      "comment": "Резерв от 25.12. Сверить наличие и интерфейс SSD. До лимита 551 ₽."
     },
     {
       "id": "8526046680",
-      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
-      "name": "Lenovo Legion T530 Ryzen 5 2400G",
+      "name": "Legion T530 Ryzen 5 2400G + RX 570",
       "ram": 8,
       "disk": "SSD 128 + HDD 932",
-      "comment": "До лимита остаётся 1 000 ₽ на память и накопитель."
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "comment": "Проверить БП, диски и цену расширения до 16 ГБ. До лимита 1 000 ₽."
+    },
+    {
+      "id": "8587785334",
+      "name": "HP 280 G2 MT i5-6600K",
+      "ram": 8,
+      "disk": "SSD 480 + HDD 1000",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "comment": "В описании и параметрах разные номера платы. Память 2×4 ГБ, проверить слоты и диски."
+    },
+    {
+      "id": "8613252153",
+      "name": "i3-8100 + GT 1030",
+      "ram": 8,
+      "disk": "SSD 256",
+      "receipt": "a7e15982-2d9f-49af-a5be-a0eae4e776e5",
+      "comment": "Резерв от 25.12. Сверить наличие и стоимость расширения до 16 ГБ."
+    },
+    {
+      "id": "8500617025",
+      "name": "i5-7500",
+      "ram": 8,
+      "disk": "SSD 128 + HDD 500",
+      "receipt": "39a3ad9d-eb39-4e05-8d7f-88315bbfae4a",
+      "comment": "Резерв от 25.12. Проверить наличие, ресурс SSD и HDD."
     },
     {
       "id": "8497441196",
-      "receipt": "5540d75f-e2ba-48a0-8fcc-4068116e1a9f",
       "name": "HP ProDesk 600 G2 i5-6500",
       "ram": 16,
       "disk": "SSD 256",
-      "comment": "Сильные царапины. Согласовать отправку и состояние конкретного ПК."
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "comment": "Два экземпляра с царапинами. Цена за один. Согласовать состояние и отправку."
+    },
+    {
+      "id": "8551015442",
+      "name": "i5-6400T + GTX 560",
+      "ram": 32,
+      "disk": "SSD 120 + HDD 250",
+      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "comment": "Много памяти при небольшом SSD. Уточнить условия полной оплаты и отправки."
     }
   ],
-  "work_notes": "Состав и порядок десятки сохранены. Цены лидеров — из прежних подробных карточек 26 декабря; ежедневная доступность на 27 декабря ещё не проверена. Эталон i7-8700, 16 ГБ, SSD 480 ГБ и HDD 500 ГБ за 13 499 ₽ не менялся.",
+  "work_notes": "Из предыдущей десятки недоступны Brenuc N5C Ryzen 5 7430U, Dell 3060 с i5-8500 и с i5-8400, ПК с i5-9400 и HP 290 G1 с i7-7700. Семь участников нового списка прочитаны 27 декабря, ещё три взяты из резерва за 25 декабря и требуют повторной проверки. Лидер по рабочим критериям — i3-10100 за 13 000 ₽. У i7-6700 за 10 400 ₽ вдвое больше ОЗУ и есть дополнительный HDD. Эталон i7-8700 с 16 ГБ, SSD 480 и HDD 500 за 13 499 ₽ остался в архиве.",
   "next_scan": {
-    "status": "completed",
+    "status": "issued",
     "issued_on": "2026-12-27",
     "mode": "priced",
     "region": "Вся Россия",
@@ -798,17 +1312,17 @@
     "condition": "любое",
     "target": 50,
     "quantity_mode": "exact",
-    "start": 1,
     "paginate": true,
     "source_url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D?f=ASgBAgECAUS02xKMqY0DAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9",
     "clean_category_url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D",
     "source_catalog": "подбор авито расширение/WEB_HANDS_КАТАЛОГ_ФИЛЬТРОВ_СИСТЕМНЫЕ_БЛОКИ.md",
-    "previous_matching_report": "14",
-    "previous_matching_report_receipt": "4645f667-5666-4910-b216-d95f99c869e4",
-    "baseline_unique": 631,
-    "baseline_details": 108,
     "command_file": "scan.txt",
     "issued_for_version": "3.3.7",
+    "start": 2,
+    "previous_matching_report": "20",
+    "previous_matching_report_receipt": "092fa042-81be-4795-895d-eaf9c13584da",
+    "baseline_unique": 641,
+    "baseline_details": 123,
     "local_check": {
       "archive": "WebHands-Avito-3.3.7.zip",
       "sha256": "6847f90ff2bb933d2afcae36f95cedc9f54293a9021a1fbb1536ceb9d0e9a623",
@@ -817,64 +1331,16 @@
         "category": "Системные блоки",
         "hi": 15000,
         "quantity": 50,
-        "start": 1,
+        "start": 2,
         "paginate": true,
         "minimum": false
       },
       "live_verified": false
     },
-    "note": "Сбор выполнен; карточки 30 лотов в очереди. Повторный сбор первой страницы не нужен. История не сброшена.",
-    "receipt": "092fa042-81be-4795-895d-eaf9c13584da",
-    "reported_when": "2026-12-27T03:10:36.227Z",
-    "reported_version": null,
-    "live_verified": true,
-    "verification_scope": "Подтверждены адрес, категория, единственный верхний предел цены, номера страниц, 50 сохранённых строк и арифметика счётчиков. Вторая страница остановлена по достижении лимита; 29 строк не распределены в разбивке. Отчёт не содержит номер версии.",
-    "first_page": 1,
-    "last_page": 2,
-    "pages": 2,
-    "scanned": 116,
-    "items_saved": 50,
-    "existing_ids": 40,
-    "new_ids": 10,
-    "prior_detail_ids": 20,
-    "history_skipped": 20,
-    "excluded_by_price": 16,
-    "duplicates": 1,
-    "unallocated_scan_rows": 29,
-    "complete": true,
-    "price_changes": [
-      {
-        "id": "8542061284",
-        "previous": 9741,
-        "observed": 8595,
-        "difference": -1146,
-        "stage": "filtered"
-      },
-      {
-        "id": "8272409252",
-        "previous": 6500,
-        "observed": 5000,
-        "difference": -1500,
-        "stage": "filtered"
-      },
-      {
-        "id": "8303688185",
-        "previous": 7446,
-        "observed": 7435,
-        "difference": -11,
-        "stage": "filtered"
-      },
-      {
-        "id": "8586331507",
-        "previous": 10800,
-        "observed": 12000,
-        "difference": 1200,
-        "stage": "filtered"
-      }
-    ]
+    "note": "Первая страница пройдена. На второй достигнут предел 50 лотов, 29 строк не распределены в счётчиках. Возобновить со второй страницы с сохранённой историей. Команда проверена локально, результата этого запуска ещё нет."
   },
   "current_queue": {
-    "status": "issued",
+    "status": "completed",
     "issued_on": "2026-12-27",
     "based_on": "092fa042-81be-4795-895d-eaf9c13584da",
     "command_file": "check.txt",
@@ -1052,7 +1518,7 @@
     "unavailable_excluded": [
       "8649769641"
     ],
-    "read": 0,
+    "read": 25,
     "local_check": {
       "archive": "WebHands-Avito-3.3.7.zip",
       "sha256": "6847f90ff2bb933d2afcae36f95cedc9f54293a9021a1fbb1536ceb9d0e9a623",
@@ -1062,13 +1528,172 @@
       "order_matches": true,
       "live_verified": false
     },
-    "dashboard_validation": {
+    "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+    "reported_when": "2026-12-27T03:26:05.763Z",
+    "resolved": 30,
+    "first_detail_ids": [
+      "8272409252",
+      "7608579196",
+      "8488460705",
+      "3046164600",
+      "8685719759",
+      "8565122535",
+      "8601517796",
+      "8598892707",
+      "8522761904",
+      "8133282565",
+      "8330110190",
+      "8649228542",
+      "8619080149",
+      "8551055285",
+      "8496919445"
+    ],
+    "repeat_read_ids": [
+      "8497441196",
+      "8548213623",
+      "8613398312",
+      "8587785334",
+      "8551015442",
+      "8376298908",
+      "8645482650",
+      "8415504948",
+      "8526046680",
+      "8542061284"
+    ],
+    "unavailable_ids": [
+      "8685283849",
+      "8565076209",
+      "7325967645",
+      "4286068028",
+      "8591229913"
+    ],
+    "direct_confirmed": 0,
+    "pending": 0,
+    "order_matches": true,
+    "offer_ids": [
+      "8497441196",
+      "8548213623",
+      "8613398312",
+      "8587785334",
+      "8551015442",
+      "8376298908",
+      "8645482650",
+      "8415504948",
+      "8526046680",
+      "7608579196",
+      "8522761904",
+      "8330110190",
+      "8649228542",
+      "8619080149",
+      "8496919445"
+    ],
+    "live_verified": true,
+    "verification_scope": "Отчёт завершён. Порядок ссылок, статусы и 25 цен сверены. Наличие кнопки покупки и версия расширения в отчёте не подтверждены.",
+    "issued_dashboard_validation": {
       "monitor_tests": "10/10",
       "day": "2026-12-27",
       "pending": 30,
       "market_top_count": 10,
       "work_top_count": 10,
       "buy_count": 0
+    },
+    "dashboard_validation": {
+      "day": "2026-12-27",
+      "pending": 0,
+      "market_top_count": 10,
+      "work_top_count": 10,
+      "buy_count": 0
     }
-  }
+  },
+  "scan_history": [
+    {
+      "status": "completed",
+      "issued_on": "2026-12-27",
+      "mode": "priced",
+      "region": "Вся Россия",
+      "category": "Системные блоки",
+      "price_to": 15000,
+      "price_from": null,
+      "ram": null,
+      "query": null,
+      "brand": null,
+      "condition": "любое",
+      "target": 50,
+      "quantity_mode": "exact",
+      "start": 1,
+      "paginate": true,
+      "source_url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D?f=ASgBAgECAUS02xKMqY0DAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9",
+      "clean_category_url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D",
+      "source_catalog": "подбор авито расширение/WEB_HANDS_КАТАЛОГ_ФИЛЬТРОВ_СИСТЕМНЫЕ_БЛОКИ.md",
+      "previous_matching_report": "14",
+      "previous_matching_report_receipt": "4645f667-5666-4910-b216-d95f99c869e4",
+      "baseline_unique": 631,
+      "baseline_details": 108,
+      "command_file": "scan.txt",
+      "issued_for_version": "3.3.7",
+      "local_check": {
+        "archive": "WebHands-Avito-3.3.7.zip",
+        "sha256": "6847f90ff2bb933d2afcae36f95cedc9f54293a9021a1fbb1536ceb9d0e9a623",
+        "parsed": {
+          "type": "priced",
+          "category": "Системные блоки",
+          "hi": 15000,
+          "quantity": 50,
+          "start": 1,
+          "paginate": true,
+          "minimum": false
+        },
+        "live_verified": false
+      },
+      "note": "Сбор выполнен; карточки 30 лотов в очереди. Повторный сбор первой страницы не нужен. История не сброшена.",
+      "receipt": "092fa042-81be-4795-895d-eaf9c13584da",
+      "reported_when": "2026-12-27T03:10:36.227Z",
+      "reported_version": null,
+      "live_verified": true,
+      "verification_scope": "Подтверждены адрес, категория, единственный верхний предел цены, номера страниц, 50 сохранённых строк и арифметика счётчиков. Вторая страница остановлена по достижении лимита; 29 строк не распределены в разбивке. Отчёт не содержит номер версии.",
+      "first_page": 1,
+      "last_page": 2,
+      "pages": 2,
+      "scanned": 116,
+      "items_saved": 50,
+      "existing_ids": 40,
+      "new_ids": 10,
+      "prior_detail_ids": 20,
+      "history_skipped": 20,
+      "excluded_by_price": 16,
+      "duplicates": 1,
+      "unallocated_scan_rows": 29,
+      "complete": true,
+      "price_changes": [
+        {
+          "id": "8542061284",
+          "previous": 9741,
+          "observed": 8595,
+          "difference": -1146,
+          "stage": "filtered"
+        },
+        {
+          "id": "8272409252",
+          "previous": 6500,
+          "observed": 5000,
+          "difference": -1500,
+          "stage": "filtered"
+        },
+        {
+          "id": "8303688185",
+          "previous": 7446,
+          "observed": 7435,
+          "difference": -11,
+          "stage": "filtered"
+        },
+        {
+          "id": "8586331507",
+          "previous": 10800,
+          "observed": 12000,
+          "difference": 1200,
+          "stage": "filtered"
+        }
+      ]
+    }
+  ]
 }
