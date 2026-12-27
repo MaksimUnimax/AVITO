@@ -116,6 +116,65 @@ END_WEB_HANDS"""
             inspection=dict(receipt=None))
         return self.state
 
+    def inline_state(self):
+        from copy import deepcopy
+        s = deepcopy(self.selective_state('inline_inspection'))
+        s['monitoring']['keep_known'] = True
+        s['next_scan'].update(issued_for_version='3.3.11', mode='AVITO_UI', history_exclusion=False,
+                              region='Вся Россия', category=s['category'], price_to=15000, paginate=True,
+                              target=200, sort_verified=False, inspection=dict(scope='targeted', receipt=None,
+                              before_selection=True, exclude=s['monitoring']['inspection_exclude']))
+        return s
+
+    def test_inline_selective_date(self):
+        s = self.inline_state()
+        cmd = """WEB_HANDS_V3
+Режим: AVITO_UI
+Категория: Системные блоки
+Сортировка: По дате
+Маркер сортировки: sort/custom-option(104)
+Проверить меню: да
+Исключить: params[160635]; params[166689]; params[159578]
+Цена до: 15000
+Количество: 200
+Со страницы: 3
+Листать страницы: да
+END_WEB_HANDS"""
+        self.assertEqual(scan_command(s), cmd)
+        t = s['next_scan']
+        t['start'] = 1
+        self.assertEqual(scan_command(s), cmd.replace('страницы: 3', 'страницы: 1'))
+        t['inspection']['receipt'] = 'old'
+        with self.assertRaises(ValueError):
+            scan_command(s)
+
+    def test_inline_never_downgrades(self):
+        for field, value in [('issued_for_version', '3.3.10'), ('price_to', 18000), ('sort_verified', True),
+                             ('start', 2), ('history_exclusion', True), ('ram', 8), ('region', 'Москва')]:
+            s = self.inline_state()
+            s['next_scan'][field] = value
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                scan_command(s)
+        s['monitoring']['inspection_exclude'] = []
+        s['next_scan']['inspection']['exclude'] = []
+        with self.assertRaises(ValueError):
+            scan_command(s)
+
+    def test_inline_guard_precedes_all_legacy_branches(self):
+        for key in ('monitoring', 'status', 'issued_for_version', 'next_scan'):
+            s = self.inline_state()
+            s['monitoring']['preflight'] = 'inline_inspection'
+            if key in s:
+                del s[key]
+            else:
+                del s['next_scan'][key]
+            with self.subTest(field=key), self.assertRaises(ValueError):
+                scan_command(s)
+        s = self.inline_state()
+        del s['monitoring']
+        s['next_scan']['status'] = 'blocked_sort_title'
+        self.assertEqual(scan_command(s), '')
+
     def test_selective_inspection_preserves_user_choices_across_samples(self):
         state = self.selective_state()
         expected = """WEB_HANDS_V3

@@ -186,14 +186,23 @@ def check_sort_menu(form, receipt, exclude=()):
 
 
 def scan_command(s):
+    task = s.get('next_scan') or {}
+    cfg = s.get('monitoring') or {}
+    if task.get('status') == 'blocked_sort_title':
+        return ''
+    # Either part of the new configuration identifies a guarded job. A
+    # missing companion must not route this job to a legacy command.
+    if (task.get('issued_for_version') == '3.3.11'
+            or task.get('status') == 'inline_inspection'
+            or cfg.get('preflight') == 'inline_inspection'):
+        if (not cfg or task.get('status') != 'inline_inspection'
+                or task.get('issued_for_version') != '3.3.11'):
+            raise ValueError('Утрачена конфигурация выборочного сбора по дате')
     if not s.get('monitoring'):
         return (f"WEB_HANDS_V3\nКатегория: {s['category']}\nЦена до: {s['max_price']}\n"
                 f"Количество: {s['scan_count']}\nСо страницы: 1\nEND_WEB_HANDS")
     # The priced reader removes known IDs before reaching the limit.
     # The date command verifies the current filtered tab without rebuilding the query.
-    task = s.get('next_scan', {})
-    if task.get('status') == 'blocked_sort_title':
-        return ''
     # Use the owner's selection for this category, never exclusions from an old receipt.
     exclude = s['monitoring'].get('inspection_exclude', [])
     if (not isinstance(exclude, list)
@@ -203,6 +212,28 @@ def scan_command(s):
     inspection = task.get('inspection', {})
     if inspection.get('scope') == 'targeted' and (not exclude or inspection.get('exclude') != exclude):
         raise ValueError('Исключения текущего задания расходятся с настройками мониторинга')
+    if task.get('status') == 'inline_inspection':
+        # Only a fresh same-document receipt can authorize a click.
+        cfg = s['monitoring']
+        if (task.get('issued_for_version') != '3.3.11' or task.get('mode') != 'AVITO_UI'
+                or cfg.get('source') != 'AVITO_UI' or cfg.get('sort') != 'newest_first'
+                or cfg.get('keep_known') is not True or task.get('history_exclusion') is not False
+                or task.get('region') != 'Вся Россия' or task.get('category') != s['category']
+                or s['category'] != 'Системные блоки' or s['max_price'] != 15000
+                or task.get('price_to') != s['max_price'] or task.get('paginate') is not True
+                or s['scan_count'] != 200 or task.get('target') != s['scan_count']
+                or type(task.get('start')) is not int or task['start'] not in (1, 3)
+                or any(task.get(k) is not None for k in ('price_from', 'ram', 'query', 'brand'))
+                or inspection.get('scope') != 'targeted' or inspection.get('before_selection') is not True
+                or inspection.get('receipt') is not None or task.get('sort_verified') is not False
+                or exclude != ['params[160635]', 'params[166689]', 'params[159578]']):
+            raise ValueError('Проверить версию, параметры замера, сортировку и исключения перед выдачей')
+        return '\n'.join([
+            'WEB_HANDS_V3', 'Режим: AVITO_UI', f"Категория: {s['category']}",
+            'Сортировка: По дате', 'Маркер сортировки: sort/custom-option(104)',
+            'Проверить меню: да', 'Исключить: ' + '; '.join(exclude),
+            f"Цена до: {s['max_price']}", f"Количество: {s['scan_count']}",
+            f"Со страницы: {task['start']}", 'Листать страницы: да', 'END_WEB_HANDS'])
     if task.get('status') == 'awaiting_sort_form' or (exclude and task.get('status') != 'issued'):
         return '\n'.join(['WEB_HANDS_V3', 'Режим: INSPECT_FILTERS', f"Категория: {s['category']}",
                           *(['Исключить: ' + '; '.join(exclude)] if exclude else []),
@@ -221,7 +252,7 @@ def scan_command(s):
         if exclude and inspection.get('receipt') != form.get('receipt'):
             raise ValueError('Нужна квитанция выборочного осмотра для текущего задания')
         marker = check_sort_menu(form, json.loads(path.read_text(encoding='utf-8')), exclude)
-        # AVITO_UI cannot take exclusions. Its optional full scan would reopen every skipped list.
+        # Legacy 3.3.10 AVITO_UI cannot take exclusions. Its optional full scan would reopen every skipped list.
         return '\n'.join([
             'WEB_HANDS_V3', 'Режим: AVITO_UI', f"Категория: {s['category']}",
             'Сортировка: По дате', f'Маркер сортировки: {marker}',

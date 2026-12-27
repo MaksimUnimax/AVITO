@@ -1,0 +1,354 @@
+diff --git a/README.txt b/README.txt
+index 6772d15..e4ceeac 100644
+--- a/README.txt
++++ b/README.txt
+@@ -1,12 +1,12 @@
+-Web Hands 3.3.10 — персональная сборка
++Web Hands 3.3.11 — персональная сборка
+ 
+-Полный осмотр формы
++Выборочный и полный осмотр формы
+ В любой категории INSPECT_FILTERS без исключений сначала читает перечень полей. Затем он обходит доступные списки, включая сортировку, и обновляет перечень после раскрытия. Список, ставший доступным позднее, проходит в том же обходе. При недоступной части формы расширение читает остальные поля. В catalog.issues есть ключ и причина каждого обнаруженного пропуска, complete=false относится к полноте осмотра. Исключения задаёт только пользователь.
+ 
+ Системные блоки по дате
+-Открой выдачу по всей России в категории «Системные блоки» с применённой верхней ценой 15 000 ₽ без других условий. В задании AVITO_UI после строки категории передай строки «Сортировка: По дате», «Маркер сортировки: sort/custom-option(104)», «Проверить меню: да», «Цена до: 15000», «Количество: 200», «Со страницы: 3» и «Листать страницы: да» по порядку. Следующий самостоятельный замер начинает с первой страницы. В выборке остаются знакомые объявления.
++Открой выдачу по всей России в категории «Системные блоки» с применённой верхней ценой 15 000 ₽ без других условий. В задании AVITO_UI после строки категории передай строки «Сортировка: По дате», «Маркер сортировки: sort/custom-option(104)», «Проверить меню: да», «Исключить: params[160635]; params[166689]; params[159578]», «Цена до: 15000», «Количество: 200», «Со страницы: 3» и «Листать страницы: да» по порядку. Следующий самостоятельный замер начинает с первой страницы. В выборке остаются знакомые объявления.
+ 
+-Нажми «Взять задание», затем «Заполнить». Перед выбором даты расширение автоматически осмотрит форму без исключений и запишет отдельный отчёт. Кнопка «Копировать фильтры» копирует этот отчёт отдельно от объявлений. Непрочитанный второстепенный список сам по себе не мешает сбору. При подтверждении пяти пунктов и одной допустимой отметки Web Hands выбирает «По дате» максимум один раз. Маркеры и подписи получены из осмотра 249d7803. Нужна активная отметка 104 и адрес с s=104, полученный от сайта. На каждой странице проверяются регион, категория, цена, порядок и отсутствие дополнительных условий. В случае расхождения расширение сохраняет проверенную часть. Неподтверждённые страницы не попадают в отчёт. Живая разметка и фактический адрес после выбора ещё не проверены.
++Нажми «Взять задание», затем «Заполнить». Перед выбором даты расширение автоматически осмотрит форму, пропустит три указанных списка моделей и сохранит отдельный отчёт до выбора. Для проверки меню в задании по дате можно исключать только точные ключи params из перечня. Без строки исключений осмотр останется полным. Для остальных категорий можно пользоваться INSPECT_FILTERS с собственными исключениями. Причину недоступности сортировки смотри в catalog.sortInfo и catalog.issues. Пропущенный список моделей не ограничивает состав объявлений. Кнопка «Копировать фильтры» копирует этот отчёт отдельно от объявлений. Непрочитанный второстепенный список сам по себе не мешает сбору. При подтверждении пяти пунктов и одной допустимой отметки Web Hands выбирает «По дате» максимум один раз. Маркеры и подписи получены из осмотра 249d7803. Нужна активная отметка 104 и адрес с s=104, полученный от сайта. На каждой странице проверяются регион, категория, цена, порядок и отсутствие дополнительных условий. В случае расхождения расширение сохраняет проверенную часть. Неподтверждённые страницы не попадают в отчёт. Живая разметка и фактический адрес после выбора ещё не проверены.
+ 
+ После подтверждения цены и даты нажми «Сохранить выдачу», затем «В буфер». Перед обновлением передай несохранённый отчёт. Замени содержимое той же папки расширения и обнови его в chrome://extensions. Обнови вкладки чата и Авито. Удалять расширение и очищать данные не требуется.
+ 
+diff --git a/dock.js b/dock.js
+index d8038d9..6e3fa97 100644
+--- a/dock.js
++++ b/dock.js
+@@ -1,8 +1,8 @@
+ // Content UI only. Reads a marked code block in the most recent assistant message.
+ // No keystroke listeners, clipboard reads, send-button automation, or page messaging.
+ (()=>{
+-  if(globalThis.__simpleWebHands==='3.3.10')return;
+-  globalThis.__simpleWebHands='3.3.10';
++  if(globalThis.__simpleWebHands==='3.3.11')return;
++  globalThis.__simpleWebHands='3.3.11';
+   document.querySelectorAll('div#web-hands-v3').forEach(x=>x.remove());
+   const chat=location.hostname==='chatgpt.com';
+   const frame=document.createElement('div');
+diff --git a/link.js b/link.js
+index 55706aa..8a1688f 100644
+--- a/link.js
++++ b/link.js
+@@ -47,13 +47,16 @@ function decodeSource(category,body,options){
+   if(/^Режим:\s*COLLECT_RESULTS$/iu.test(body)||!body&&options.quantity){
+     return {type:'results',category,name:category||'Открытая выдача'};
+   }
+-  const sort=body.match(/^Режим:[ \t]*AVITO_UI\s*\nСортировка:[ \t]*По дате\s*\n(?:Маркер сортировки:[ \t]*(sort\/custom-option\(104\))\s*\n(?:(Проверить меню:[ \t]*да)\s*\n)?)?Цена до:[ \t]*([1-9]\d{0,10})$/iu);
++  const sort=body.match(/^Режим:[ \t]*AVITO_UI\s*\nСортировка:[ \t]*По дате\s*\n(?:Маркер сортировки:[ \t]*(sort\/custom-option\(104\))\s*\n(?:(Проверить меню:[ \t]*да)\s*\n(?:Исключить:[ \t]*(params\[\d+\](?:[ \t]*;[ \t]*params\[\d+\])*)[ \t]*\r?\n)?)?)?Цена до:[ \t]*([1-9]\d{0,10})$/iu);
+   if(sort){
+     check(category==='Системные блоки'&&options.quantity&&!options.minimum&&options.start&&options.paginate===true,
+       'Для сортировки по дате укажи системные блоки, количество, начальную страницу и перелистывание.');
+     if(sort[1]&&sort[1]!=='sort/custom-option(104)')throw Error('Маркер сортировки не совпал с каталогом.');
+-    const hi=Number(sort[3]),task=job({kind:'search',limit:options.quantity,hi});
+-    return {type:'form',category,sortDate:true,...(sort[2]?{fullCatalog:true}:{}),...(sort[1]?{sortMarker:sort[1]}:{}),hi,task,name:category+' · По дате · до '+hi+' ₽'};
++    const exclude=sort[3]?.split(/[ \t]*;[ \t]*/u);
++    if(exclude)check(new Set(exclude).size===exclude.length&&exclude.every(k=>/^params\[\d+\]$/.test(k)),
++      'Укажи уникальные ключи исключений из перечня формы.');
++    const hi=Number(sort[4]),task=job({kind:'search',limit:options.quantity,hi});
++    return {type:'form',category,sortDate:true,...(exclude?{exclude}:{}),...(sort[2]?{fullCatalog:true}:{}),...(sort[1]?{sortMarker:sort[1]}:{}),hi,task,name:category+' · По дате · до '+hi+' ₽'};
+   }
+   const priceScan=body.match(/^Цена до:[ \t]*([1-9]\d{0,10})$/iu);
+   if(priceScan){
+@@ -80,7 +83,7 @@ function decodeSource(category,body,options){
+     const label=stage==='list'?'Список фильтров':'Фильтры';
+     return {type:'filters',stage,exclude,category,limit:1,name:category?label+' · '+category:label+' текущего раздела'};
+   }
+-  check(!/^\s*Исключить\s*:/imu.test(body),'Исключения разрешены только в INSPECT_FILTERS.');
++  check(!/^\s*Исключить\s*:/imu.test(body),'Исключения разрешены в INSPECT_FILTERS или после проверки меню в задании по дате.');
+   if(/^Режим:\s*AVITO_UI\s*\nФильтры:\s*\n/iu.test(body)){
+     const lines=body.split(/\r?\n/).map(x=>x.trim()).filter(Boolean).slice(2);
+     check(lines.length>0&&lines.length<=32,'Укажи фильтры.');
+@@ -501,18 +504,27 @@ export function createBridge(a,store,exclusive){
+           frame:view.frame,birth:view.birth};
+         let result;
+         try{
+-          result=await run.catalog(category,async note=>{b.note=note;await store.put(b);});
++          result=await run.catalog(category,async note=>{b.note=note;await store.put(b);},{exclude:plan.exclude||[]});
+         }finally{run.catalogGuard=null}
+         const menu=result.catalog.fields.filter(f=>f.marker==='sort/title');
+         const options=result.controls.filter(row=>row.marker?.startsWith('sort/custom-option('));
+         const active=options.filter(row=>row.checked);
+         const receipt=crypto.randomUUID();
+-        b.inspection={receipt,when:new Date().toISOString(),category,title:result.title,url:start.origin+start.pathname,
++        b.inspection={receipt,version:'3.3.11',when:new Date().toISOString(),category,title:result.title,url:start.origin+start.pathname,
+           catalog:result.catalog,controls:[{items:result.controls}],groups:result.groups,items:[],complete:result.complete};
+         b.catalogCheck={receipt,complete:result.complete,fields:result.catalog.fields,issues:result.catalog.issues,
+-          indexed:result.catalog.index.length,controls:result.controls.length,excluded:result.catalog.excluded,
++          sortInfo:result.catalog.sortInfo,indexed:result.catalog.index?.length||0,controls:result.controls.length,excluded:result.catalog.excluded,
+           initialChecked:active.length===1?active[0].marker:''};
+         await store.put(b);
++        const skip=plan.exclude||[];
++        if(skip.length!==result.catalog.excluded.length||skip.some((key,i)=>result.catalog.excluded[i].key!==key)||
++          [...result.controls,...result.catalog.fields].some(r=>skip.includes(r.marker?.split('/')[0])||skip.includes(r.catalogKey)||skip.includes(r.key)))
++          throw new Hold('FIELD',result.catalog.reason||'Не удалось подтвердить исключения. Проверь перечень фильтров.');
++        const rejection=result.catalog.issues?.find(i=>i.key==='sort'||i.key==='sort/title');
++        if(rejection||result.catalog.truncated){
++          if(result.catalog.sortInfo)run.sortInfo={...run.sortInfo,...result.catalog.sortInfo};
++          throw new Hold('SORT','Осмотр не подтвердил сортировку. '+(rejection?.reason||'Достигнут предел обхода.'));
++        }
+         if(menu.length!==1||!menu[0].complete||menu[0].optionCount!==5||options.length!==5||active.length!==1||
+           !['sort/custom-option(101)',marker].includes(active[0].marker))
+           throw new Hold('SORT','Осмотр не подтвердил пять пунктов сортировки и одну допустимую отметку.');
+@@ -687,7 +699,7 @@ export function createBridge(a,store,exclusive){
+       // reintroduce selected filter values via query or opaque filter data.
+       const reportURL=new URL(publicUrl(result.source,'search'));
+       if(plan.stage==='list'||plan.exclude?.length)reportURL.search='';
+-      const data={receipt:crypto.randomUUID(),when:new Date().toISOString(),url:reportURL.href,
++      const data={receipt:crypto.randomUUID(),version:'3.3.11',when:new Date().toISOString(),url:reportURL.href,
+         category:plan.category,title:result.title,items:[],controls:result.controls.length?[{items:result.controls}]:[],groups:result.groups||[],empty:false,complete:result.complete,catalog:result.catalog};
+       const catalog=result.catalog;
+       const label=catalog.stage==='list'?'Найдено фильтров: '+catalog.fields.length+'. Отправь список в чат.'
+@@ -796,7 +808,7 @@ export function createBridge(a,store,exclusive){
+     if(msg.cmd==='diagnose'){
+       check(site?tab.id===b.source:same(b.owner,owner),'Вернись в рабочую вкладку.');
+       check(b.failure,'Нет данных о сбое.');
+-      return {data:'Проверка Web Hands 3.3.10\n'+JSON.stringify(b.failure)};
++      return {data:'Проверка Web Hands 3.3.11\n'+JSON.stringify(b.failure)};
+     }
+     if(msg.cmd==='copyData'||msg.cmd==='copied'){
+       check(site?tab.id===b.source:same(b.owner,owner),'Вернись к исходной вкладке.');
+@@ -883,16 +895,16 @@ export function createBridge(a,store,exclusive){
+         }
+         if(!b.output&&(b.plan.type==='priced'||b.scan)&&!['CAPTCHA_MANUAL_REQUIRED','BATCH'].includes(e.reason)){
+           const want=b.scan?.pending||b.scan?.at;
+-          b.failure={version:'3.3.10',stage:msg.cmd,category:b.plan.category,reason:e.reason||'ERROR',message:e.message,
++          b.failure={version:'3.3.11',stage:msg.cmd,category:b.plan.category,reason:e.reason||'ERROR',message:e.message,
+             expectedPage:want?Number(new URL(want).searchParams.get('p')||1):1,
+             newCount:b.scan?.items?.length||0,historySkipped:b.scan?.historySkipped||0,pagination:b.scan?.pagination||[]};
+         }
+         if(!b.output&&!b.scan&&['form','query'].includes(b.plan.type)&&e.reason!=='CAPTCHA_MANUAL_REQUIRED'){
+           b.applied=false;
+-          b.failure={version:'3.3.10',category:b.plan.category||'',stage:msg.cmd,reason:e.reason||'ERROR',message:e.message,samples:running?.j?.samples||[],fields:running?.j?.audit||b.audit||[]};
++          b.failure={version:'3.3.11',category:b.plan.category||'',stage:msg.cmd,reason:e.reason||'ERROR',message:e.message,samples:running?.j?.samples||[],fields:running?.j?.audit||b.audit||[]};
+         }
+         if(!b.output&&b.plan.type==='filters'&&e.optionIssue)
+-          b.failure={version:'3.3.10',stage:msg.cmd,reason:e.reason,message:e.message,readiness:running?.readiness.report()};
++          b.failure={version:'3.3.11',stage:msg.cmd,reason:e.reason,message:e.message,readiness:running?.readiness.report()};
+         if(b.failure&&e.reason!=='CAPTCHA_MANUAL_REQUIRED'){
+           // A failure while locating the list precedes creation of the form audit.
+           // Keep the explicit markers even then, without input values or raw HTML.
+diff --git a/manifest.json b/manifest.json
+index f07544f..bb916d1 100644
+--- a/manifest.json
++++ b/manifest.json
+@@ -2,7 +2,7 @@
+   "manifest_version": 3,
+   "name": "Web Hands • Поиск на Авито",
+   "short_name": "Web Hands",
+-  "version": "3.3.10",
++  "version": "3.3.11",
+   "minimum_chrome_version": "125",
+   "description": "Задание из диалога ChatGPT, заполнение на Авито и возврат видимых объявлений в черновик того же чата.",
+   "permissions": [
+diff --git a/page.js b/page.js
+index d93b275..d619f7c 100644
+--- a/page.js
++++ b/page.js
+@@ -291,11 +291,15 @@ export function pageTask(task) {
+       ['sort/custom-option(2)','дороже'],['sort/custom-option(104)','по дате'],
+       ['sort/custom-option(172297_desc)','по размеру скидки']
+     ]);
++  function sortCaption(title){
++    const text=lower(txt(title,110)).replace(/[✓✔]/gu,'').trim()||lower(attr(title,'aria-label'));
++    const short=text.replace(/^сортировка(?:\s*[:·—-]\s*|\s+)/u,'');
++    return [...sortLabels.values()].includes(short)?short:text;
++  }
+   function titleAllowed(title){
+     const labels=sortLabels;
+     const conflicts=e=>e.closest('[data-marker^="params["],[data-marker^="d/"],[data-marker^="user/"],[data-marker^="filters/localPriority"]');
+-    const textOf=e=>lower(txt(e,110)).replace(/[✓✔]/gu,'').trim();
+-    const named=textOf(title)||lower(attr(title,'aria-label'));
++    const named=sortCaption(title);
+     const titleDate=/^(?:сортировка\s*[:·—-]?\s*)?по дате$/u.test(named);
+     const alias=lower(attr(title,'aria-label'));
+     const exp=attr(title,'aria-expanded');
+@@ -326,7 +330,15 @@ export function pageTask(task) {
+       else counts[cause]=(counts[cause]||0)+1;
+     }
+     const cause=!candidates.length?'MISSING':usable.length>1?'AMBIGUOUS':usable.length===1?'OK':Object.keys(counts)[0]||'OUTSIDE';
+-    return {usable,info:{cause,candidates:candidates.length,rejected:counts,title:cause==='OK'?'VISIBLE':cause,count:0}};
++    const info={cause,candidates:candidates.length,rejected:counts,title:cause==='OK'?'VISIBLE':cause,count:0};
++    if(cause==='CONTROL'&&candidates.length===1){
++      const el=candidates[0];
++      info.detail=!el.matches('button,[role=button]')||attr(el,'role')&&attr(el,'role')!=='button'?'ROLE':
++        el.matches('button[type=submit],button[type=reset]')||el.form&&el.type!=='button'?'FORM_ACTION':
++        el.querySelector('a,button,input,textarea,select')?'NESTED':
++        !['сортировка',...sortLabels.values()].includes(sortCaption(el))?'CAPTION':'STATE_OR_BINDING';
++    }
++    return {usable,info};
+   }
+   // Both entry points must select the very same element at the time of the click.
+   function openSort(node,scroll){
+@@ -427,7 +439,7 @@ export function pageTask(task) {
+     const safeForm=e=>!sortScope(e);
+     const conflicts=e=>e.closest('[data-marker^="params["],[data-marker^="d/"],[data-marker^="user/"],[data-marker^="filters/localPriority"]');
+     const textOf=e=>lower(txt(e,110)).replace(/[✓✔]/gu,'').trim();
+-    const named=textOf(title)||lower(attr(title,'aria-label'));
++    const named=sortCaption(title);
+     const titleDate=/^(?:сортировка\s*[:·—-]?\s*)?по дате$/u.test(named);
+     const alias=lower(attr(title,'aria-label'));
+     const exp=attr(title,'aria-expanded');
+@@ -583,7 +595,12 @@ export function pageTask(task) {
+           waiting(info.cause==='BUSY'?'FORM_BUSY':'MISSING','sort/title',msg);
+         return {...issue,sortInfo:info};
+       }
+-      return catalogueOrder(visibleTitles[0],custom);
++      const order=catalogueOrder(visibleTitles[0],custom);
++      // A read-only inspection can record a damaged menu and finish reading
++      // independent filters. This state never authorizes selecting or reading ads.
++      if(task.inspectionOnly&&task.op==='snapshot'&&!task.dateRequired&&order.type!=='date'&&order.sortInfo)
++        return {type:'date',sortInfo:order.sortInfo,status:{marker:task.sortMarker,unavailable:true,invalid:true}};
++      return order;
+     }
+     const avoid='a,article,footer,[data-marker="item"],[data-marker^="item-view/"],[contenteditable=true],[role=dialog],form[action]';
+     const shown=e=>visible(e)&&!e.closest(avoid);
+@@ -1047,6 +1064,7 @@ export function pageTask(task) {
+     menus=all(document,menuSel).filter(allowed);
+     controls=[...new Set([...all(document,ctlSel).filter(allowed),...menus])];
+   }
++  let invalidSort;
+   if(task.catalogGuard){
+     const g=task.catalogGuard;
+     if(g.dateAddress!==location.href||g.birth&&performance.timeOrigin!==g.birth)
+@@ -1055,6 +1073,11 @@ export function pageTask(task) {
+       const proof=pageTask({...g,op:'snapshot',fields:g.priceFields,ban:task.ban});
+       if(proof.type!=='snapshot')return proof;
+       if(!proof.values.every(v=>v.ok))return err('CHANGED','Во время осмотра изменилась цена.');
++      if(proof.sortState?.status?.invalid)invalidSort=proof.sortState.sortInfo;
++      if(invalidSort&&task.marker===sortMarker){
++        if(task.op==='catalogField')return {type:'catalogField',marker:sortMarker,controls:[],open:false,invalidSort,reason:invalidSort.cause};
++        return {type:'catalogAction',ok:false,invalidSort,reason:invalidSort.cause};
++      }
+     }
+   }
+   if(task.op==='catalogIndex')return catalogIndex();
+@@ -1451,7 +1474,7 @@ export function pageTask(task) {
+       if(info.length>=(isCatalog?20000:140)){truncated=true;break;}
+     }
+     if(!info.length&&task.category)return {type:'loading',why:'На странице категории не удалось распознать фильтры.'};
+-    return {type:isCatalog?'catalogSnapshot':'inspect',title:from(document,'h1',220),controls:info,groups:[...groups].map(([group,text])=>({group,text})),...(isCatalog?{expandables,truncated,sortInfo:sortTitles().info,...(task.fullScan?{index:catalogIndex().fields||[]}:{} )}:{})};
++    return {type:isCatalog?'catalogSnapshot':'inspect',title:from(document,'h1',220),controls:info,groups:[...groups].map(([group,text])=>({group,text})),...(isCatalog?{expandables,truncated,sortInfo:sortTitles().info,...(invalidSort?{invalidSort}:{}),...(task.fullScan?{index:catalogIndex().fields||[]}:{} )}:{})};
+   }
+   // Unrequested duplicates are not target candidates. A positively checked
+   // extra option in a requested field, however, changes the results. Only
+diff --git a/run.js b/run.js
+index 8b55d0f..c580547 100644
+--- a/run.js
++++ b/run.js
+@@ -328,11 +328,22 @@ export class Runner {
+     // Local to this run. Only keys discovered on the current page reach the reader.
+     const normalize=s=>String(s||'').trim().replace(/\s+/gu,' ').toLowerCase().replace(/ё/g,'е');
+     const excluded=[],skipKeys=[],skipLabels=[],skipMarkers=[];
+-    const fullScan=stage==='contents'&&!exclude.length;
+-    const indexRows=new Map(),observed=new Set(),problems=[];
++    const fullScan=stage==='contents';
++    const targeted=exclude.length>0;
++    let lastSort,openFailure,firstSort;
++    // Track why a menu was not enumerated, without copying private DOM text.
++    const observeSort=(info,op)=>{
++      if(!info||skipKeys.includes('sort'))return;
++      const snapshot={cause:info.cause,candidates:info.candidates,rejected:info.rejected,title:info.title,
++        ...(info.detail?{detail:info.detail}:{})};
++      if(!firstSort)firstSort=snapshot;
++      if(op==='catalogSnapshot')lastSort=snapshot;
++      else if(info.cause!=='OK')openFailure=snapshot;
++    };
++    const indexRows=new Map(),observed=new Set();
+     const track=index=>{
+       for(const field of index||[]){
+-        if(!field.key)continue;
++        if(!field.key||skipKeys.includes(field.key))continue;
+         if(indexRows.has(field.key)){
+           if(!field.disabled)indexRows.get(field.key).disabled=false;
+           continue;
+@@ -349,14 +360,14 @@ export class Runner {
+       if(fullScan){
+         track(out.index);
+         for(const row of out.controls||[])observed.add(row.catalogKey||row.key||row.marker);
+-        if(out.sortInfo&&(out.sortInfo.candidates>0||binding)&&out.sortInfo.cause!=='OK')
+-          problems.push({key:'sort',label:'Сортировка',reason:out.sortInfo.cause});
++        observeSort(out.sortInfo,req.op);
++        if(out.invalidSort)observeSort(out.invalidSort,'failure');
+       }
+       if(source&&out.source!==source)pause('CHANGED','Адрес выдачи изменился во время осмотра фильтров.');
+       return out;
+     };
+     let source='';
+-    if(fullScan){
++    if(fullScan&&!targeted){
+       const index=await request({op:'catalogIndex'},12000);
+       if(index.type!=='catalogIndex'||!index.fields?.length)pause('FIELD','Не найден список фильтров.');
+       source=index.source;
+@@ -389,11 +400,13 @@ export class Runner {
+         for(const m of f.markers||[f.marker])if(m)skipMarkers.push(m);
+         if(!fields.some(other=>!selected.has(other.key)&&normalize(other.label)===normalize(f.label)))skipLabels.push(normalize(f.label));
+       }
++      track(index.fields);
+       if(selected.size===fields.length)return metadata(true,{fields:[],reason:'Все фильтры исключены заданием.'});
+     }
+     const ignored=row=>{
+       if(!skipKeys.length)return false;
+       const m=row.marker;
++      if(row.catalogKey&&skipKeys.includes(row.catalogKey))return true;
+       if(row.key)return skipKeys.includes(row.key);
+       if(m)return skipMarkers.includes(m)||skipKeys.some(k=>m===k||m.startsWith(k+'/'));
+       return skipLabels.includes(normalize(row.group))||skipLabels.includes(normalize(row.label));
+@@ -430,6 +443,14 @@ export class Runner {
+       }
+     };
+     merge(first.controls,first.groups);discover(first.expandables);
++    // Reread a transiently unavailable title. Do not retry clicks.
++    if(!seenFields.has('sort/title')&&!openFailure&&lastSort&&
++       ['MISSING','HIDDEN','CSS','NO_BOX','BUSY','DISABLED'].includes(lastSort.cause)&&
++       !clipped&&this.a.now()+350<deadline){
++      await this.wait(350);
++      const late=await request({op:'catalogSnapshot'});
++      if(late.type==='catalogSnapshot'){merge(late.controls,late.groups);discover(late.expandables);clipped||=!!late.truncated;}
++    }
+     // Inspect the sort first and never click on an option to unlock a dependent field.
+     if(fullScan)pending.sort((a,b)=>Number(b.kind==='sort')-Number(a.kind==='sort'));
+     for(let i=0;i<pending.length;i++){
+@@ -512,13 +533,21 @@ export class Runner {
+           if(fresh.type==='catalogSnapshot'){merge(fresh.controls,fresh.groups);discover(fresh.expandables);clipped||=!!fresh.truncated;}
+         }
+       }
+-      if(fullScan)continue;
+-      const next=await request({op:'catalogSnapshot'});
+-      if(next.type==='catalogSnapshot'){merge(next.controls,next.groups);discover(next.expandables);clipped||=!!next.truncated;}
+     }
+     const issues=[];
+     const issue=entry=>{if(!issues.some(x=>x.key===entry.key&&x.reason===entry.reason))issues.push(entry);};
+-    for(const entry of problems)issue(entry);
++    const menu=fields.find(f=>f.kind==='sort');
++    let sortInfo=openFailure||lastSort;
++    if(sortInfo){
++      if(sortInfo.cause==='OK'&&!menu?.complete)
++        sortInfo={...sortInfo,cause:menu?'UNREADABLE':'NOT_ENUMERATED'};
++      if(menu&&sortInfo.cause!=='OK'){menu.complete=false;menu.reason=sortInfo.cause;}
++      sortInfo={...sortInfo,initial:firstSort.cause,count:menu?.optionCount||0};
++      // A generic catalogue without any sort widget can cover every field
++      // present. Always report MISSING. A targeted or guarded walk requires it.
++      const absent=sortInfo.cause==='MISSING'&&!targeted&&!this.catalogGuard&&!indexRows.has('sort')&&!menu;
++      if(!absent&&sortInfo.cause!=='OK')issue({key:'sort',label:'Сортировка',reason:sortInfo.cause});
++    }
+     for(const row of indexRows.values()){
+       const list=['sort','multiselect'].includes(row.kind);
+       if(list?!fields.some(f=>f.marker===row.marker):!observed.has(row.key)&&!observed.has(row.marker))
+@@ -528,7 +557,7 @@ export class Runner {
+     if(clipped)issue({key:'limit',label:'Каталог',reason:'Часть содержимого не поместилась в отчёт'});
+     const complete=!clipped&&fields.every(f=>f.complete)&&!issues.length;
+     return {type:'inspect',title:first.title,source,controls:[...rows.values()],groups:[...groups.values()],complete,
+-      catalog:{stage,excluded,fields,truncated:clipped,complete,...(fullScan?{index:[...indexRows.values()],issues,scope:'all'}:{scope:'targeted'}),reason:complete?'Все обнаруженные доступные списки обойдены':'Некоторые списки не подтверждены полностью'}};
++      catalog:{stage,excluded,fields,truncated:clipped,complete,index:[...indexRows.values()],issues,scope:targeted?'targeted':'all',...(sortInfo?{sortInfo}:{}),reason:complete?'Все обнаруженные доступные списки обойдены':'Некоторые списки не подтверждены полностью'}};
+   }
+   // Form plans may refer to a real checkbox that was recorded in a prior
+   // catalogue. Reopen its actual parent list after category entry or apply.
