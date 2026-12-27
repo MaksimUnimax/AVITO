@@ -5,7 +5,7 @@
   "limit": 10,
   "comparable_days": 30,
   "min_other_sellers": 3,
-  "last_prompt": "2026-12-26",
+  "last_prompt": "2026-12-27",
   "last_full_check": "2026-12-26",
   "registry_at_start": "2026-12-26T04:40:54.582Z",
   "ids": [
@@ -768,5 +768,46 @@
       "comment": "Сильные царапины. Согласовать отправку и состояние конкретного ПК."
     }
   ],
-  "work_notes": "Первые девять мест сохранились. [Dell OptiPlex 5040](https://www.avito.ru/schelkovo/nastolnye_kompyutery/sistemnyy_blok_dell_optiplex_5040_8649769641) недоступен. Десятое место занял HP ProDesk с тем же i5-6500 и 16 ГБ. Он дешевле на 1 310 ₽, у него SSD 256 ГБ вместо 500 ГБ и сильные царапины на корпусе. Эталон остаётся прежним — i7-8700, 16 ГБ, SSD 480 ГБ и HDD 500 ГБ за 13 499 ₽. Лидер дешевле на 3 499 ₽, но у него вдвое меньше ОЗУ и SSD на 128 ГБ."
+  "work_notes": "Первые девять мест сохранились. [Dell OptiPlex 5040](https://www.avito.ru/schelkovo/nastolnye_kompyutery/sistemnyy_blok_dell_optiplex_5040_8649769641) недоступен. Десятое место занял HP ProDesk с тем же i5-6500 и 16 ГБ. Он дешевле на 1 310 ₽, у него SSD 256 ГБ вместо 500 ГБ и сильные царапины на корпусе. Эталон остаётся прежним — i7-8700, 16 ГБ, SSD 480 ГБ и HDD 500 ГБ за 13 499 ₽. Лидер дешевле на 3 499 ₽, но у него вдвое меньше ОЗУ и SSD на 128 ГБ.",
+  "next_scan": {
+    "status": "issued",
+    "issued_on": "2026-12-27",
+    "mode": "priced",
+    "region": "Вся Россия",
+    "category": "Системные блоки",
+    "price_to": 15000,
+    "price_from": null,
+    "ram": null,
+    "query": null,
+    "brand": null,
+    "condition": "любое",
+    "target": 50,
+    "quantity_mode": "exact",
+    "start": 1,
+    "paginate": true,
+    "source_url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D?f=ASgBAgECAUS02xKMqY0DAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9",
+    "clean_category_url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D",
+    "source_catalog": "подбор авито расширение/WEB_HANDS_КАТАЛОГ_ФИЛЬТРОВ_СИСТЕМНЫЕ_БЛОКИ.md",
+    "previous_matching_report": "14",
+    "previous_matching_report_receipt": "4645f667-5666-4910-b216-d95f99c869e4",
+    "baseline_unique": 631,
+    "baseline_details": 108,
+    "command_file": "scan.txt",
+    "issued_for_version": "3.3.7",
+    "local_check": {
+      "archive": "WebHands-Avito-3.3.7.zip",
+      "sha256": "6847f90ff2bb933d2afcae36f95cedc9f54293a9021a1fbb1536ceb9d0e9a623",
+      "parsed": {
+        "type": "priced",
+        "category": "Системные блоки",
+        "hi": 15000,
+        "quantity": 50,
+        "start": 1,
+        "paginate": true,
+        "minimum": false
+      },
+      "live_verified": false
+    },
+    "note": "По прямой команде пользователя новый сбор. Начать с фактически наблюдавшейся общероссийской выдачи с единственным фильтром цены. Не переносить ранее выбранные 16 ГБ и 8 000 ₽ или раздел 3D-принтеров. Сверить ID со всем реестром, сохранить историю. Ежедневная повторная проверка доступности текущего ТОП за 27 декабря не выполнена; last_full_check не изменён."
+  }
 }

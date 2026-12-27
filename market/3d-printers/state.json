@@ -7589,6 +7589,48 @@
         "status": "requires_unit_check",
         "check": "Установить точную модель по шильдику, цену полного собранного принтера. Запросить непрерывное видео печати двумя цветами PETG на одной детали с повтором задания без ручной перенастройки и с показом времени."
       }
-    ]
+    ],
+    "technical_reviews": {
+      "8494122085": {
+        "day": "2026-12-27",
+        "receipt": "43ee40b8-3182-4c95-93fd-fcb8a16b55e2",
+        "price": 19000,
+        "status": "seller_claim_only",
+        "details_doc": "README.md#технический-разбор-xtlw-climber-8-idex--27122026",
+        "reported_changes": [
+          "controller_replaced",
+          "Klipper",
+          "direct_drive",
+          "improved_cooling",
+          "CHC",
+          "BLTouch",
+          "webcam",
+          "magnetic_bed_PEI"
+        ],
+        "stock_size_from_resellers_mm": [
+          205,
+          220,
+          240
+        ],
+        "reported_bed_mm": [
+          220,
+          220
+        ],
+        "reported_height_approx_mm": 300,
+        "reported_runtime": "около 30 дней, единица уточняется",
+        "independent_petg_test": false,
+        "delivery_confirmed": false,
+        "work_eligible": false,
+        "work_exclusion": "Ниже 20 000 ₽; работа обоих узлов на PETG не подтверждена",
+        "verification_needed": [
+          "контроллер, питание, хотэнды, экструдеры, сопла",
+          "конфигурация и T0/T1",
+          "рабочий объём каждой головки",
+          "двухцветный тест PETG, совмещение XY/Z",
+          "производительность, повторяемость и длительный тест",
+          "точная наработка, комплект и доставка"
+        ]
+      }
+    }
   }
 }
