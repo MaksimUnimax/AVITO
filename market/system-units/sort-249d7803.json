@@ -1,0 +1,457 @@
+{
+  "задание": "Фильтры · Системные блоки",
+  "catalog": {
+    "complete": true,
+    "stage": "contents",
+    "truncated": false,
+    "fields": [
+      {
+        "complete": true,
+        "kind": "sort",
+        "label": "Сортировка",
+        "marker": "sort/title",
+        "optionCount": 5,
+        "reason": ""
+      }
+    ],
+    "excluded": [
+      {
+        "key": "params[160625]",
+        "label": "Производитель процессора"
+      },
+      {
+        "key": "params[160635]",
+        "label": "Модель процессора"
+      },
+      {
+        "key": "params[163309]",
+        "label": "Объем оперативной памяти"
+      },
+      {
+        "key": "params[166689]",
+        "label": "Видеокарта"
+      },
+      {
+        "key": "params[119056]",
+        "label": "Производитель видеокарты"
+      },
+      {
+        "key": "params[159587]",
+        "label": "Производитель материнской платы"
+      },
+      {
+        "key": "params[159578]",
+        "label": "Модель материнской платы"
+      }
+    ],
+    "reason": "Все обнаруженные доступные списки обойдены"
+  },
+  "category": "Системные блоки",
+  "complete": true,
+  "controls": [
+    {
+      "items": [
+        {
+          "type": "text",
+          "label": "Поиск по объявлениям",
+          "marker": "search-form/suggest/input",
+          "disabled": false,
+          "group": "",
+          "value": ""
+        },
+        {
+          "type": "button",
+          "label": "Сортировка",
+          "marker": "sort/title",
+          "disabled": false,
+          "group": "Сортировка",
+          "expanded": true,
+          "options": "Видно только текущее значение"
+        },
+        {
+          "type": "LABEL",
+          "label": "Состояние",
+          "marker": "",
+          "disabled": false,
+          "group": ""
+        },
+        {
+          "type": "group",
+          "label": "Любое Новое Б/у",
+          "marker": "params[110391]",
+          "disabled": false,
+          "group": "Любое"
+        },
+        {
+          "type": "radio",
+          "label": "Любое",
+          "marker": "params[110391]/option(all)",
+          "disabled": false,
+          "group": "Любое",
+          "checked": true
+        },
+        {
+          "type": "radio",
+          "label": "Новое",
+          "marker": "params[110391]/option(431233)",
+          "disabled": false,
+          "group": "Новое",
+          "checked": false
+        },
+        {
+          "type": "radio",
+          "label": "Б/у",
+          "marker": "params[110391]/option(431234)",
+          "disabled": false,
+          "group": "Б/у",
+          "checked": false
+        },
+        {
+          "type": "LABEL",
+          "label": "Акции",
+          "marker": "",
+          "disabled": false,
+          "group": ""
+        },
+        {
+          "type": "checkbox",
+          "label": "Распродажа",
+          "marker": "params[192369]/checkbox/1",
+          "disabled": false,
+          "group": "",
+          "checked": false
+        },
+        {
+          "type": "LABEL",
+          "label": "Цена, ₽",
+          "marker": "",
+          "disabled": false,
+          "group": ""
+        },
+        {
+          "type": "text",
+          "label": "От",
+          "marker": "price-from/input",
+          "disabled": false,
+          "group": "Цена",
+          "value": ""
+        },
+        {
+          "type": "text",
+          "label": "price-to/input",
+          "marker": "price-to/input",
+          "disabled": false,
+          "group": "Цена",
+          "value": "15 000"
+        },
+        {
+          "type": "button",
+          "group": "очистить",
+          "label": "очистить",
+          "marker": "price-to/clear",
+          "disabled": false
+        },
+        {
+          "type": "LABEL",
+          "label": "Производитель",
+          "marker": "",
+          "disabled": false,
+          "group": ""
+        },
+        {
+          "type": "group",
+          "label": "Все Apple",
+          "marker": "params[163307]",
+          "disabled": false,
+          "group": "Все"
+        },
+        {
+          "type": "radio",
+          "label": "Все",
+          "marker": "params[163307]/option(all)",
+          "disabled": false,
+          "group": "Все",
+          "checked": true
+        },
+        {
+          "type": "radio",
+          "label": "Apple",
+          "marker": "params[163307]/option(3262523)",
+          "disabled": false,
+          "group": "Apple",
+          "checked": false
+        },
+        {
+          "type": "LABEL",
+          "label": "Тип системного блока",
+          "marker": "",
+          "disabled": false,
+          "group": ""
+        },
+        {
+          "type": "checkbox",
+          "label": "Игровой",
+          "marker": "params[163313]/checkbox/3262542",
+          "disabled": false,
+          "group": "",
+          "checked": false
+        },
+        {
+          "type": "LABEL",
+          "label": "Продавцы",
+          "marker": "",
+          "disabled": false,
+          "group": ""
+        },
+        {
+          "type": "radio",
+          "label": "Все",
+          "marker": "user/option(0)",
+          "disabled": false,
+          "group": "",
+          "checked": true
+        },
+        {
+          "type": "radio",
+          "label": "Частные",
+          "marker": "user/option(1)",
+          "disabled": false,
+          "group": "",
+          "checked": false
+        },
+        {
+          "type": "radio",
+          "label": "Компании",
+          "marker": "user/option(2)",
+          "disabled": false,
+          "group": "",
+          "checked": false
+        },
+        {
+          "type": "checkbox",
+          "label": "Рейтинг от ★ 4,7",
+          "marker": "params[196498]/checkbox/3370585",
+          "disabled": false,
+          "group": "",
+          "checked": false
+        },
+        {
+          "type": "LABEL",
+          "label": "Способы связи",
+          "marker": "",
+          "disabled": false,
+          "group": ""
+        },
+        {
+          "type": "radio",
+          "label": "Все",
+          "marker": "params[174533]/option(all)",
+          "disabled": false,
+          "group": "",
+          "checked": true
+        },
+        {
+          "type": "radio",
+          "label": "Звонки",
+          "marker": "params[174533]/option(3295067)",
+          "disabled": false,
+          "group": "",
+          "checked": false
+        },
+        {
+          "type": "LABEL",
+          "label": "Дополнительно",
+          "marker": "",
+          "disabled": false,
+          "group": ""
+        },
+        {
+          "type": "checkbox",
+          "label": "С Авито Доставкой",
+          "marker": "d/checkbox/1",
+          "disabled": false,
+          "group": "",
+          "checked": false
+        },
+        {
+          "type": "checkbox",
+          "label": "Аукцион",
+          "marker": "params[198243]/checkbox/1",
+          "disabled": false,
+          "group": "",
+          "checked": false
+        },
+        {
+          "type": "checkbox",
+          "label": "С Авито Самовывозом",
+          "marker": "params[186205]/checkbox/1",
+          "disabled": false,
+          "group": "",
+          "checked": false
+        },
+        {
+          "type": "checkbox",
+          "label": "Есть возврат",
+          "marker": "params[149578]/checkbox/1",
+          "disabled": false,
+          "group": "",
+          "checked": false
+        },
+        {
+          "type": "checkbox",
+          "label": "Авито Гарантия",
+          "marker": "params[187395]/checkbox/1",
+          "disabled": false,
+          "group": "",
+          "checked": false
+        },
+        {
+          "type": "checkbox",
+          "label": "Уценка",
+          "marker": "params[197010]/checkbox/1",
+          "disabled": false,
+          "group": "",
+          "checked": false
+        },
+        {
+          "type": "LABEL",
+          "label": "Слова в описании",
+          "marker": "",
+          "disabled": false,
+          "group": ""
+        },
+        {
+          "type": "text",
+          "label": "Что-то важное для вас",
+          "marker": "params[149569]/input",
+          "disabled": false,
+          "group": "",
+          "value": ""
+        },
+        {
+          "type": "LABEL",
+          "label": "Условия продажи",
+          "marker": "",
+          "disabled": false,
+          "group": ""
+        },
+        {
+          "type": "checkbox",
+          "label": "Можно оптом",
+          "marker": "params[198219]/checkbox/1",
+          "disabled": false,
+          "group": "",
+          "checked": false
+        },
+        {
+          "checked": true,
+          "disabled": false,
+          "group": "Сортировка",
+          "label": "По умолчанию",
+          "marker": "sort/custom-option(101)",
+          "type": "checkbox"
+        },
+        {
+          "checked": false,
+          "disabled": false,
+          "group": "Сортировка",
+          "label": "Дешевле",
+          "marker": "sort/custom-option(1)",
+          "type": "checkbox"
+        },
+        {
+          "checked": false,
+          "disabled": false,
+          "group": "Сортировка",
+          "label": "Дороже",
+          "marker": "sort/custom-option(2)",
+          "type": "checkbox"
+        },
+        {
+          "checked": false,
+          "disabled": false,
+          "group": "Сортировка",
+          "label": "По дате",
+          "marker": "sort/custom-option(104)",
+          "type": "checkbox"
+        },
+        {
+          "checked": false,
+          "disabled": false,
+          "group": "Сортировка",
+          "label": "По размеру скидки",
+          "marker": "sort/custom-option(172297_desc)",
+          "type": "checkbox"
+        }
+      ]
+    }
+  ],
+  "empty": false,
+  "groups": [
+    {
+      "group": "Любое",
+      "text": "Любое Новое Б/у"
+    },
+    {
+      "group": "Новое",
+      "text": "Новое"
+    },
+    {
+      "group": "Б/у",
+      "text": "Б/у"
+    },
+    {
+      "group": "Распродажа",
+      "text": "Распродажа"
+    },
+    {
+      "group": "Все",
+      "text": "Все Apple"
+    },
+    {
+      "group": "Apple",
+      "text": "Apple"
+    },
+    {
+      "group": "Игровой",
+      "text": "Игровой"
+    },
+    {
+      "group": "Рейтинг от ★ 4,7",
+      "text": "Рейтинг от ★ 4,7"
+    },
+    {
+      "group": "Звонки",
+      "text": "Звонки"
+    },
+    {
+      "group": "Аукцион",
+      "text": "Аукцион"
+    },
+    {
+      "group": "С Авито Самовывозом",
+      "text": "С Авито Самовывозом"
+    },
+    {
+      "group": "Есть возврат",
+      "text": "Есть возврат"
+    },
+    {
+      "group": "Авито Гарантия",
+      "text": "Авито Гарантия"
+    },
+    {
+      "group": "Уценка",
+      "text": "Уценка"
+    },
+    {
+      "group": "Можно оптом",
+      "text": "Можно оптом"
+    }
+  ],
+  "items": [],
+  "receipt": "249d7803-471e-4682-a413-aa55a5bbcc0c",
+  "title": "Системные блоки",
+  "url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D",
+  "when": "2026-12-27T05:16:16.254Z"
+}

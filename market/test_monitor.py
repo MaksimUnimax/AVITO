@@ -33,10 +33,12 @@ class TestSystemUnitMonitoring(unittest.TestCase):
 
     def test_date_command_verifies_price_and_order(self):
         self.state['monitoring'].update(source='AVITO_UI', sort='newest_first')
+        self.state['next_scan']['sort_form'] = self.inspected_sort()
         expected = """WEB_HANDS_V3
 Режим: AVITO_UI
 Категория: Системные блоки
 Сортировка: По дате
+Маркер сортировки: sort/custom-option(104)
 Цена до: 15000
 Количество: 200
 Со страницы: 3
@@ -45,6 +47,42 @@ END_WEB_HANDS"""
         self.assertEqual(scan_command(self.state), expected)
         self.state['next_scan']['status'] = 'completed'
         self.assertEqual(scan_command(self.state), expected.replace('Со страницы: 3', 'Со страницы: 1'))
+
+    def inspected_sort(self):
+        return dict(status='inspected', key='sort', expected_label='По дате',
+                    receipt='249d7803-471e-4682-a413-aa55a5bbcc0c', complete=True,
+                    optionCount=5, marker='sort/custom-option(104)', file='sort-249d7803.json')
+
+    def test_date_needs_actual_form(self):
+        self.state['monitoring'].update(source='AVITO_UI', sort='newest_first')
+        for change in (None, dict(receipt=None), dict(receipt='other'), dict(optionCount=4),
+                       dict(complete=False), dict(status='unconfirmed'), dict(key='price'),
+                       dict(marker='sort/custom-option(101)'), dict(expected_label='Дороже')):
+            with self.subTest(change=change):
+                if change is not None:
+                    self.state['next_scan']['sort_form'] = dict(self.inspected_sort(), **change)
+                with self.assertRaises(ValueError):
+                    scan_command(self.state)
+
+    def test_date_requires_complete_unique_checkbox_options(self):
+        import copy
+        import json
+        from pathlib import Path
+        from monitor import check_sort_menu
+        form = self.inspected_sort()
+        source = Path(__file__).parent / 'system-units' / form['file']
+        receipt = json.loads(source.read_text(encoding='utf-8'))
+        rows = receipt['controls'][0]['items']
+        self.assertEqual(len(rows), 43)
+        self.assertEqual(check_sort_menu(form, receipt), 'sort/custom-option(104)')
+        for index, change in ((-2, dict(disabled=True)), (-2, dict(label='Выбор')),
+                              (-2, dict(checked=True)), (-5, dict(checked=False)),
+                              (-1, dict(marker='sort/custom-option(104)')), (1, dict(expanded=False)),
+                              (-2, dict(type='radio')), (-2, dict(checked=None))):
+            broken = copy.deepcopy(receipt)
+            broken['controls'][0]['items'][index].update(change)
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                check_sort_menu(form, broken)
 
     def test_missing_sort_must_inspect_before_scanning(self):
         self.state['monitoring'].update(source='AVITO_UI', sort='newest_first')

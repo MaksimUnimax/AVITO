@@ -120,6 +120,34 @@ def rub(value):
     return 'н/д' if value is None else f'{value:,.0f} ₽'.replace(',', ' ')
 
 
+def check_sort_menu(form, receipt):
+    """Match the inspected menu to the set of options supported by Web Hands 3.3.9."""
+    catalog = receipt.get('catalog', {})
+    fields = [f for f in catalog.get('fields', []) if f.get('kind') == 'sort']
+    controls = [c for group in receipt.get('controls', []) for c in group.get('items', [])]
+    titles = [c for c in controls if c.get('marker') == 'sort/title']
+    choices = [c for c in controls if c.get('group') == 'Сортировка' and c not in titles]
+    expected = dict(zip(('sort/custom-option(' + k + ')' for k in ('101', '1', '2', '104', '172297_desc')),
+                        ('По умолчанию', 'Дешевле', 'Дороже', 'По дате', 'По размеру скидки')))
+    if (form.get('status') != 'inspected' or form.get('key') != 'sort'
+            or form.get('expected_label') != 'По дате' or form.get('marker') != 'sort/custom-option(104)'
+            or form.get('complete') is not True or form.get('optionCount') != len(expected)
+            or not form.get('receipt') or form.get('receipt') != receipt.get('receipt')
+            or receipt.get('category') != 'Системные блоки' or receipt.get('items') != []
+            or receipt.get('complete') is not True or catalog.get('complete') is not True
+            or catalog.get('stage') != 'contents' or catalog.get('truncated') is not False
+            or len(fields) != 1 or fields[0].get('marker') != 'sort/title'
+            or fields[0].get('complete') is not True or fields[0].get('optionCount') != len(expected)
+            or len(titles) != 1 or titles[0].get('expanded') is not True
+            or titles[0].get('disabled') is not False or titles[0].get('type') != 'button'
+            or len(choices) != len(expected) or {c.get('marker'): c.get('label') for c in choices} != expected
+            or any(c.get('type') != 'checkbox' or c.get('disabled') is not False
+                   or type(c.get('checked')) is not bool for c in choices)
+            or sum(c['checked'] for c in choices) != 1):
+        raise ValueError('Нужен полный осмотр сортировки с одной однозначной отметкой')
+    return form['marker']
+
+
 def scan_command(s):
     if not s.get('monitoring'):
         return (f"WEB_HANDS_V3\nКатегория: {s['category']}\nЦена до: {s['max_price']}\n"
@@ -141,9 +169,16 @@ def scan_command(s):
     if s['monitoring'].get('source') == 'AVITO_UI':
         if s['monitoring'].get('sort') != 'newest_first':
             raise ValueError('Неизвестный порядок сортировки')
+        form = task.get('sort_form', {})
+        filename = form.get('file', '')
+        if s['category'] != 'Системные блоки' or not re.fullmatch(r'sort-[a-f0-9]{8}\.json', filename):
+            raise ValueError('Требуется квитанция открытого меню системных блоков')
+        path = Path(__file__).parent / 'system-units' / filename
+        marker = check_sort_menu(form, json.loads(path.read_text(encoding='utf-8')))
         return '\n'.join([
             'WEB_HANDS_V3', 'Режим: AVITO_UI', f"Категория: {s['category']}",
-            'Сортировка: По дате', f"Цена до: {s['max_price']}", f"Количество: {s['scan_count']}",
+            'Сортировка: По дате', f'Маркер сортировки: {marker}',
+            f"Цена до: {s['max_price']}", f"Количество: {s['scan_count']}",
             f"Со страницы: {start}", 'Листать страницы: да', 'END_WEB_HANDS'])
     return (f"WEB_HANDS_V3\nРежим: COLLECT_RESULTS\nКатегория: {s['category']}\n"
             f"Количество: {s['scan_count']}\nСо страницы: {start}\n"
