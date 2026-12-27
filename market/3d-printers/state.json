@@ -8,7 +8,7 @@
   "scan_count": 150,
   "comparable_days": 30,
   "min_other_sellers": 3,
-  "last_prompt": "2026-12-26",
+  "last_prompt": "2026-12-27",
   "last_full_check": "2026-12-26",
   "registry_at_start": "2026-12-26T08:47:22.046Z",
   "ids": [
@@ -2253,7 +2253,7 @@
       "note": "В Воронеже назван ACE Pro, в Москве за Hi с CFS просят 30 000 ₽. Разные модели и оснащение. Разница стоимости комплектов 7 401 ₽ до доставки, рыночная медиана не определена."
     }
   ],
-  "notes": "Семь очередей из 25, 30, 9, 11, 13, 24 и 7 карточек прочитаны. Всего 119 подробных карточек, 487 уникальных ID и 60 цен в общем отборе FDM, включая самосборы отдельными группами. Прямую покупку с доставкой подтвердить не удалось. Две головки отслеживаются в dual_head. Новый проход с первой страницы дал 197 строк за 4 страницы. Все семь новых объявлений в диапазоне 20 000–25 000 ₽ проверены по описаниям. История сохранена.",
+  "notes": "Семь очередей из 25, 30, 9, 11, 13, 24 и 7 карточек прочитаны. Всего 119 подробных карточек, 487 уникальных ID и 60 цен в общем отборе FDM, включая самосборы отдельными группами. Прямую покупку с доставкой подтвердить не удалось. Две головки отслеживаются в dual_head. Новый проход с первой страницы дал 197 строк за 4 страницы. Все семь новых объявлений в диапазоне 20 000–25 000 ₽ проверены по описаниям. История сохранена. 27 декабря выдан новый проход с первой страницы на минимум 1000. Новых наблюдений не добавлено.",
   "criteria": "Рабочий принтер до 25 000 ₽ за нужную комплектацию. Рассматривать все марки. Исключить Mini из рабочего рейтинга, включая Combo и комплекты с дополнительной подачей. Сохранять их в рыночной статистике. Сравнивать автонастройку стола, установку высоты первого слоя, калибровку печати и объём ручных операций. Проверять исправность, необходимость ремонта, наработку, комплектацию и итоговую стоимость. При сопоставимых условиях предпочтителен Bambu Lab.",
   "provisional": {
     "receipt": "5593d305-c22e-424e-8437-dcaf8035d7ed",
@@ -3425,13 +3425,13 @@
     }
   ],
   "next_scan": {
-    "status": "ready",
-    "start": 5,
+    "status": "issued",
+    "start": 1,
     "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
     "category": "3D-принтеры",
     "region": "Вся Россия",
-    "target": 150,
-    "minimum": 150,
+    "target": 1000,
+    "minimum": 1000,
     "quantity_mode": "minimum",
     "price_to": 25000,
     "price_from": null,
@@ -3441,11 +3441,35 @@
     "query": null,
     "paginate": true,
     "dedupe_with": "95fb57ff-76c0-4846-9e62-62b309fcba80",
-    "issued_for_version": null,
-    "issued_on": null,
-    "command_file": null,
+    "issued_for_version": "3.3.7",
+    "issued_on": "2026-12-27",
+    "command_file": "scan.txt",
     "live_verified": false,
-    "note": "Страницы 1–4 и семь подробных карточек обработаны. Продолжение только по команде пользователя, без повторного запуска и без сброса истории."
+    "note": "По команде пользователя новый проход с первой страницы. Штатный режим «Цена до» на ранее подтверждённой выдаче. Минимум 1000 уникальных строк с полной последней страницей, история не очищается. После паузы на 25 страницах продолжить текущий сбор. Новый отчёт ещё не получен.",
+    "mode": "priced",
+    "source_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw?f=ASgBAgECAkSoAoQKhMQX3qWaAwFFxpoMFXsiZnJvbSI6MCwidG8iOjI1MDAwfQ",
+    "source_receipt": "95fb57ff-76c0-4846-9e62-62b309fcba80",
+    "previous_command_ref": "2ce1a8de9316c6e962f950e2a996b2591efc583f",
+    "previous_plan_ref": "09ca100a0bc8b80e91db945bee4185a97f09eb3b",
+    "local_check": {
+      "archive": "WebHands-Avito-3.3.7.zip",
+      "sha256": "6847f90ff2bb933d2afcae36f95cedc9f54293a9021a1fbb1536ceb9d0e9a623",
+      "parsed": {
+        "quantity": 1000,
+        "start": 1,
+        "paginate": true,
+        "minimum": true
+      },
+      "simulated": {
+        "pages": 30,
+        "known_ids": 487,
+        "items": 1013,
+        "batch_holds": 1,
+        "complete": true
+      },
+      "verified_on_avito": false
+    },
+    "verify": "Сверить firstPage=1, категорию, всю Россию, цену до 25 000 ₽, отсутствие марки и запроса, постраничную разбивку. Исключить повторы по всему реестру. По рабочим кандидатам проверить отдельные головки и PETG; Mini оставить только в рыночной истории."
   },
   "current_queue": {
     "based_on": "5593d305-c22e-424e-8437-dcaf8035d7ed",
@@ -3795,7 +3819,7 @@
       }
     ],
     "work": [],
-    "remaining": "Очередь из семи карточек закрыта. Для работы 20 000–25 000 ₽ без Mini. По Climber 7 нужны шильдик, подтверждение сборки и проверка двух головок на PETG. Страницы 1–4 нового прохода сохранены.",
+    "remaining": "Очередь из семи карточек закрыта. Для работы 20 000–25 000 ₽ без Mini. По Climber 7 нужны шильдик, подтверждение сборки и проверка двух головок на PETG. Страницы 1–4 нового прохода сохранены. По указанию от 27 декабря выдано новое задание со страницы 1 на минимум 1000 объявлений. Ждём фактическую квитанцию.",
     "attempts": [
       {
         "status": "failed_before_write",
@@ -5274,13 +5298,13 @@
       }
     ],
     "next_scan": {
-      "status": "ready",
-      "start": 5,
+      "status": "issued",
+      "start": 1,
       "category_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw",
       "category": "3D-принтеры",
       "region": "Вся Россия",
-      "target": 150,
-      "minimum": 150,
+      "target": 1000,
+      "minimum": 1000,
       "quantity_mode": "minimum",
       "price_to": 25000,
       "price_from": null,
@@ -5290,11 +5314,35 @@
       "query": null,
       "paginate": true,
       "dedupe_with": "95fb57ff-76c0-4846-9e62-62b309fcba80",
-      "issued_for_version": null,
-      "issued_on": null,
-      "command_file": null,
+      "issued_for_version": "3.3.7",
+      "issued_on": "2026-12-27",
+      "command_file": "scan-dual-head.txt",
       "live_verified": false,
-      "note": "Страницы 1–4 и семь подробных карточек обработаны. Продолжение только по команде пользователя, без повторного запуска и без сброса истории.",
+      "note": "По команде пользователя новый проход с первой страницы. Штатный режим «Цена до» на ранее подтверждённой выдаче. Минимум 1000 уникальных строк с полной последней страницей, история не очищается. После паузы на 25 страницах продолжить текущий сбор. Новый отчёт ещё не получен.",
+      "mode": "priced",
+      "source_url": "https://www.avito.ru/all/orgtehnika_i_rashodniki/printery/3d_printery-ASgBAgICAkSoAoQKhMQX3qWaAw?f=ASgBAgECAkSoAoQKhMQX3qWaAwFFxpoMFXsiZnJvbSI6MCwidG8iOjI1MDAwfQ",
+      "source_receipt": "95fb57ff-76c0-4846-9e62-62b309fcba80",
+      "previous_command_ref": "2ce1a8de9316c6e962f950e2a996b2591efc583f",
+      "previous_plan_ref": "09ca100a0bc8b80e91db945bee4185a97f09eb3b",
+      "local_check": {
+        "archive": "WebHands-Avito-3.3.7.zip",
+        "sha256": "6847f90ff2bb933d2afcae36f95cedc9f54293a9021a1fbb1536ceb9d0e9a623",
+        "parsed": {
+          "quantity": 1000,
+          "start": 1,
+          "paginate": true,
+          "minimum": true
+        },
+        "simulated": {
+          "pages": 30,
+          "known_ids": 487,
+          "items": 1013,
+          "batch_holds": 1,
+          "complete": true
+        },
+        "verified_on_avito": false
+      },
+      "verify": "Сверить firstPage=1, категорию, всю Россию, цену до 25 000 ₽, отсутствие марки и запроса, постраничную разбивку. Исключить повторы по всему реестру. По рабочим кандидатам проверить отдельные головки и PETG; Mini оставить только в рыночной истории.",
       "shared_with": "next_scan"
     },
     "rules": "../WEB_HANDS_SEARCH.md",
