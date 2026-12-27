@@ -1,5 +1,0 @@
-WEB_HANDS_V3
-Режим: INSPECT_FILTERS
-Категория: Системные блоки
-Исключить: params[160635]; params[166689]; params[159578]
-END_WEB_HANDS
