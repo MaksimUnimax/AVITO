@@ -1718,7 +1718,7 @@
   ],
   "scan_count": 200,
   "registry": "../подбор авито расширение/WORK_РЕЕСТР_ОБЪЯВЛЕНИЙ.json",
-  "notes": "**27 декабря 2026, 09:01:13 UTC+5.** Закрыта очередь `38fd389a-288a-44c7-9081-492adaab75a1` по выдаче `a2622568-24f5-481b-9373-951c2c317918`. Все 30 ссылок совпали по ID и порядку. Прочитано 28 карточек, из них 27 впервые и одна повторно. Цены всех 28 совпали с последними наблюдениями. Два ранее отобранных системника недоступны. Итого за день по двум очередям 53 прочитанных карточки и 7 недоступных, без пропусков. Реестр вырос со 123 до 150 подробных карточек, число уникальных объявлений осталось 666. Добавлены цены десяти новых конфигураций и одно повторное наблюдение.\n\n**История цен.** [AMD A6-7400K](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_amd_a6_i_16_gb_4191780588) с 16 ГБ и HDD 500 ГБ за 3 800 ₽ стал самым дешёвым полным ПК в выборке. Прежний минимум был 5 000 ₽. Разница 1 200 ₽ (24%) относится к разным конфигурациям. [Athlon X4 840](https://www.avito.ru/angarsk/nastolnye_kompyutery/sistemnyy_blok_4yadra4_gb_ddr37770_1_gb320_gb_7990963102) стоит 4 999 ₽ за наличные и 5 999 ₽ переводом. Объём ОЗУ 4 ГБ, увеличение до 8 ГБ стоит ещё 700 ₽. [Lenovo i3-2130](https://www.avito.ru/ulyanovsk/nastolnye_kompyutery/lenovo_i3_8gb_gt430-1gb_ssd-120_7896733288) с 8 ГБ, SSD 120 и GT 430 занял место в десятке за 6 000 ₽. Данных для нового вывода о выгоде относительно сопоставимых предложений независимых продавцов нет.\n\n**Цены комплектов.** За [ПК из Челябинска](https://www.avito.ru/chelyabinsk/nastolnye_kompyutery/pk_na_ssd_c_22_dlya_gta5_na_fullhd_1_8404657538) с i3-2100, 8 ГБ, SSD 120 и HDD 160 просят 8 000 ₽ вместе с монитором 22″ и периферией. В прежнем заголовке упоминался монитор 24″ за 9 000 ₽. [FX-6300 за 6 990 ₽](https://www.avito.ru/nizhniy_novgorod/nastolnye_kompyutery/kompyuter_amd_8546876256) тоже продаётся с монитором. У [Xeon за 3 900 ₽](https://www.avito.ru/lyubertsy/nastolnye_kompyutery/super_xeon_x3430_16_gb_ssd_120gb_8533793221) в комплекте монитор и периферия, а обозначения CPU расходятся. Цены отдельных системников неизвестны.\n\n**Что нужно уточнить.** В [HP за 14 399 ₽](https://www.avito.ru/biysk/nastolnye_kompyutery/ryzen_3_5300ggtx_1060ssdhdd_4622147522) продавец указывает Ryzen 3 5300G, 8 ГБ (2×4), SSD 120 и HDD 500. В заголовке стоит GTX 1060, в описании и параметрах указана P106-100 с выводом через встроенную графику. Для платы [Erica3 87D6](https://support.hp.com/id-en/document/c06955259) HP указывает UDIMM, продавец пишет SO-DIMM. 5300G в перечне апгрейдов Erica3 отсутствует, при этом есть у [Erica6](https://support.hp.com/lv-en/document/c07093984). До фото платы и снимков CPU-Z и GPU-Z лот оставлен на проверку. У [Ryzen 3 3200G за 8 000 ₽](https://www.avito.ru/pokrov/nastolnye_kompyutery/domashniy_pk_8610371271) не указан накопитель. У [Xeon E5-2650 v2 за 8 000 ₽](https://www.avito.ru/habarovsk/nastolnye_kompyutery/sistemnyy_blok_8705753413) расходятся RX 550 и RX 560.\n\n**Следующий сбор.** [Системные блоки по всей России до 15 000 ₽](https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D?f=ASgBAgECAUS02xKMqY0DAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9). Закрыть меню сортировки, взять [задание](scan.txt) и нажать «Заполнить». Web Hands получит шаги выбора «По дате» и повторного открытия меню. Перед «Сохранить выдачу» проверить галочку у «По дате», все регионы и верхнюю цену 15 000 ₽. Команда проверена на макете, на Авито пока не подтверждена. Одним заданием собрать 200 уникальных ID с автоматическим перелистыванием. Разовый старт со страницы 3 пропускает первые две страницы новой сортировки. Дальше каждый новый замер начинать со страницы 1. В базе перед запуском 666 ID. Результат ещё не поступил.",
+  "notes": "**27 декабря 2026, 09:01:13 UTC+5.** Закрыта очередь `38fd389a-288a-44c7-9081-492adaab75a1` по выдаче `a2622568-24f5-481b-9373-951c2c317918`. Все 30 ссылок совпали по ID и порядку. Прочитано 28 карточек, из них 27 впервые и одна повторно. Цены всех 28 совпали с последними наблюдениями. Два ранее отобранных системника недоступны. Итого за день по двум очередям 53 прочитанных карточки и 7 недоступных, без пропусков. Реестр вырос со 123 до 150 подробных карточек, число уникальных объявлений осталось 666. Добавлены цены десяти новых конфигураций и одно повторное наблюдение.\n\n**История цен.** [AMD A6-7400K](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_amd_a6_i_16_gb_4191780588) с 16 ГБ и HDD 500 ГБ за 3 800 ₽ стал самым дешёвым полным ПК в выборке. Прежний минимум был 5 000 ₽. Разница 1 200 ₽ (24%) относится к разным конфигурациям. [Athlon X4 840](https://www.avito.ru/angarsk/nastolnye_kompyutery/sistemnyy_blok_4yadra4_gb_ddr37770_1_gb320_gb_7990963102) стоит 4 999 ₽ за наличные и 5 999 ₽ переводом. Объём ОЗУ 4 ГБ, увеличение до 8 ГБ стоит ещё 700 ₽. [Lenovo i3-2130](https://www.avito.ru/ulyanovsk/nastolnye_kompyutery/lenovo_i3_8gb_gt430-1gb_ssd-120_7896733288) с 8 ГБ, SSD 120 и GT 430 занял место в десятке за 6 000 ₽. Данных для нового вывода о выгоде относительно сопоставимых предложений независимых продавцов нет.\n\n**Цены комплектов.** За [ПК из Челябинска](https://www.avito.ru/chelyabinsk/nastolnye_kompyutery/pk_na_ssd_c_22_dlya_gta5_na_fullhd_1_8404657538) с i3-2100, 8 ГБ, SSD 120 и HDD 160 просят 8 000 ₽ вместе с монитором 22″ и периферией. В прежнем заголовке упоминался монитор 24″ за 9 000 ₽. [FX-6300 за 6 990 ₽](https://www.avito.ru/nizhniy_novgorod/nastolnye_kompyutery/kompyuter_amd_8546876256) тоже продаётся с монитором. У [Xeon за 3 900 ₽](https://www.avito.ru/lyubertsy/nastolnye_kompyutery/super_xeon_x3430_16_gb_ssd_120gb_8533793221) в комплекте монитор и периферия, а обозначения CPU расходятся. Цены отдельных системников неизвестны.\n\n**Что нужно уточнить.** В [HP за 14 399 ₽](https://www.avito.ru/biysk/nastolnye_kompyutery/ryzen_3_5300ggtx_1060ssdhdd_4622147522) продавец указывает Ryzen 3 5300G, 8 ГБ (2×4), SSD 120 и HDD 500. В заголовке стоит GTX 1060, в описании и параметрах указана P106-100 с выводом через встроенную графику. Для платы [Erica3 87D6](https://support.hp.com/id-en/document/c06955259) HP указывает UDIMM, продавец пишет SO-DIMM. 5300G в перечне апгрейдов Erica3 отсутствует, при этом есть у [Erica6](https://support.hp.com/lv-en/document/c07093984). До фото платы и снимков CPU-Z и GPU-Z лот оставлен на проверку. У [Ryzen 3 3200G за 8 000 ₽](https://www.avito.ru/pokrov/nastolnye_kompyutery/domashniy_pk_8610371271) не указан накопитель. У [Xeon E5-2650 v2 за 8 000 ₽](https://www.avito.ru/habarovsk/nastolnye_kompyutery/sistemnyy_blok_8705753413) расходятся RX 550 и RX 560.\n\n**Следующий сбор.** [Системные блоки по всей России до 15 000 ₽](https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D?f=ASgBAgECAUS02xKMqY0DAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9). Взять [задание](scan.txt) в Web Hands 3.3.8 и нажать «Заполнить». После подтверждения «По дате» и цены нажать «Сохранить выдачу». В 3.3.7 прежнее задание остановилось на первом шаге `sort/title` с `CHANGED`. Эта диагностика не добавила ни одного ID. Новая команда проверена на макете, на Авито пока не подтверждена. Одним заданием собрать 200 уникальных ID с автоматическим перелистыванием. Разовый старт со страницы 3 пропускает первые две страницы новой сортировки. Дальше каждый новый замер начинать со страницы 1. В базе перед запуском 666 ID. Результат ещё не поступил.",
   "last_full_check_receipt": "38fd389a-288a-44c7-9081-492adaab75a1",
   "last_full_check_at": "2026-12-27T04:01:13.306Z",
   "work_min_price": 8000,
@@ -1824,39 +1824,49 @@
     "clean_category_url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D",
     "source_catalog": "подбор авито расширение/WEB_HANDS_КАТАЛОГ_ФИЛЬТРОВ_СИСТЕМНЫЕ_БЛОКИ.md",
     "command_file": "scan.txt",
-    "issued_for_version": "3.3.7",
+    "issued_for_version": "3.3.8",
     "start": 3,
     "previous_matching_report": "22",
     "previous_matching_report_receipt": "a2622568-24f5-481b-9373-951c2c317918",
     "baseline_unique": 666,
     "baseline_details": 150,
     "local_check": {
-      "archive": "WebHands-Avito-3.3.7.zip",
-      "sha256": "6847f90ff2bb933d2afcae36f95cedc9f54293a9021a1fbb1536ceb9d0e9a623",
+      "archive": "WebHands-Avito-3.3.8.zip",
+      "sha256": "71381f750d24afec228bf1a0571b410e58002ab9d9785557b9c2a4fb6cc9a8a3",
       "parsed": {
         "type": "form",
-        "category": "",
+        "category": "Системные блоки",
         "quantity": 200,
         "start": 3,
         "paginate": true,
         "minimum": false,
         "kind": "search",
-        "steps": [
-          "sort/title",
-          "По дате",
-          "wait 2000 ms",
-          "sort/title"
-        ]
+        "sortDate": true,
+        "hi": 15000
       },
       "live_verified": false,
-      "scenario": "Макет кнопок и выдачи. Переходы 3–7, 200 уникальных ID, 4 повтора. Сброс сортировки или цены в адресе на странице 4 останавливает проход после 50 ID. При бездействии пункта требуется проверка галочки."
+      "scenario": "Макеты Chromium и Qt WebEngine. Из 48 сценариев по дате 3 собрали тестовые партии с переходами 3–7, в 45 случаях сработали защитные остановки. Новый проход требует подтверждённого выбора в открытом меню и совпадения адреса на каждой странице.",
+      "review_file": "web-hands-3.3.8-reviews.json"
     },
-    "note": "Разовый старт со страницы 3. Открытая выдача по всей России до 15 000 ₽, меню сортировки закрыто. В задании нажать «Заполнить». Проверить галочку «По дате», категорию, регион и цену до сохранения. Собрать 200 уникальных ID, включая знакомые. Следующий самостоятельный замер со страницы 1.",
+    "note": "Разовый старт со страницы 3. Открытая выдача по всей России до 15 000 ₽. Команда с явными категорией, ценой и сортировкой по дате. После «Заполнить» и подтверждения цены и порядка нажать «Сохранить выдачу». Собрать 200 уникальных ID, включая знакомые. Следующий самостоятельный замер со страницы 1.",
     "sorted_by": "newest_first",
     "sort_verified": false,
     "price_filter_source": "open_results",
     "history_exclusion": false,
-    "purpose": "one_time_page_3"
+    "purpose": "one_time_page_3",
+    "previous_diagnostic": {
+      "version": "3.3.7",
+      "stage": "fill",
+      "step": 1,
+      "marker": "sort/title",
+      "reason": "CHANGED",
+      "operation": "click",
+      "attempts": 1,
+      "elapsedMs": 90,
+      "receipt": null,
+      "accepted": 0,
+      "sort_verified": false
+    }
   },
   "current_queue": {
     "status": "completed",

@@ -6,7 +6,7 @@ DAY = '2026-12-26'
 
 class TestSystemUnitMonitoring(unittest.TestCase):
     def setUp(self):
-        self.state = dict(category='Системные блоки', scan_count=200, timezone='Asia/Qyzylorda',
+        self.state = dict(category='Системные блоки', scan_count=200, max_price=15000, timezone='Asia/Qyzylorda',
                           monitoring=dict(since_receipt='base', default_start=1),
                           next_scan=dict(status='issued', start=3))
         self.reports = [
@@ -31,22 +31,25 @@ class TestSystemUnitMonitoring(unittest.TestCase):
         self.assertIn('Со страницы: 1', scan_command(self.state))
         self.assertIn('Цена до: 50', scan_command(dict(category='Другое', scan_count=5, max_price=50)))
 
-    def test_sort_is_an_action_before_collection(self):
+    def test_date_command_verifies_price_and_order(self):
         self.state['monitoring'].update(source='AVITO_UI', sort='newest_first')
         expected = """WEB_HANDS_V3
 Режим: AVITO_UI
-Шаги:
-Нажми "data-marker='sort/title'"
-Нажми "По дате"
-Подожди 2 секунды
-Нажми "data-marker='sort/title'"
-Собери до 200 видимых объявлений
+Категория: Системные блоки
+Сортировка: По дате
+Цена до: 15000
+Количество: 200
 Со страницы: 3
 Листать страницы: да
 END_WEB_HANDS"""
         self.assertEqual(scan_command(self.state), expected)
         self.state['next_scan']['status'] = 'completed'
         self.assertEqual(scan_command(self.state), expected.replace('Со страницы: 3', 'Со страницы: 1'))
+
+    def test_no_fallback_to_default_order(self):
+        self.state['monitoring'].update(source='AVITO_UI', sort='default')
+        with self.assertRaises(ValueError):
+            scan_command(self.state)
 
     def test_against_all_previous_ids_without_double_count(self):
         self.assertEqual(self.output(), '')
