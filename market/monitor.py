@@ -1,6 +1,7 @@
 """Пересчёт по сохранённым отчётам. Без доступа к сайтам или аккаунтам."""
 import argparse
 import json
+import re
 from datetime import datetime, date
 from pathlib import Path
 from statistics import median
@@ -126,6 +127,14 @@ def scan_command(s):
     # The priced reader removes known IDs before reaching the limit.
     # The date command verifies the current filtered tab without rebuilding the query.
     task = s.get('next_scan', {})
+    if task.get('status') == 'awaiting_sort_form':
+        form = task.get('sort_form', {})
+        excluded = form.get('exclude')
+        if (form.get('key') != 'sort' or not isinstance(excluded, list) or not excluded
+                or not all(isinstance(k, str) and re.fullmatch(r'params\[[0-9]+\]', k) for k in excluded)):
+            raise ValueError('Сверить список исключаемых полей с каталогом до осмотра сортировки')
+        return '\n'.join(['WEB_HANDS_V3', 'Режим: INSPECT_FILTERS', f"Категория: {s['category']}",
+                          'Исключить: ' + '; '.join(excluded), 'END_WEB_HANDS'])
     start = s['monitoring']['default_start']
     if task.get('status') == 'issued':
         start = task.get('start', start)
@@ -225,7 +234,7 @@ def report(s, data, result, day):
              '', *sample_lines(s, data.get('reports', []), day), s.get('notes',''), '',
              f"Проверено за день по очереди **{n-remain} из {n}**. Последний полный обход — {end}.",
              '', ('[Проверить оставшиеся карточки](check.txt) · ' if remain else '') +
-             '[Новые предложения](scan.txt) · [Правила расчёта](../README.md) · [Журнал](state.json)',
+             '[Текущее задание](scan.txt) · [Правила расчёта](../README.md) · [Журнал](state.json)',
              '', '## Покупка с доставкой', '']
     if result['buy']:
         lines += ['| № | Системник | Цена | Продавцов для сравнения | Медиана | Разница после затрат |',

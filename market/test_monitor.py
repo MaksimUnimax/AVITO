@@ -46,6 +46,25 @@ END_WEB_HANDS"""
         self.state['next_scan']['status'] = 'completed'
         self.assertEqual(scan_command(self.state), expected.replace('Со страницы: 3', 'Со страницы: 1'))
 
+    def test_missing_sort_must_inspect_before_scanning(self):
+        self.state['monitoring'].update(source='AVITO_UI', sort='newest_first')
+        task = self.state['next_scan']
+        task.update(status='awaiting_sort_form',
+                    sort_form=dict(key='sort', exclude=['params[160625]', 'params[160635]']))
+        expected = """WEB_HANDS_V3
+Режим: INSPECT_FILTERS
+Категория: Системные блоки
+Исключить: params[160625]; params[160635]
+END_WEB_HANDS"""
+        self.assertEqual(scan_command(self.state), expected)
+        self.assertEqual(task['start'], 3)
+        task['sort_form']['exclude'].append('sort')
+        with self.assertRaises(ValueError):
+            scan_command(self.state)
+        task['sort_form']['exclude'] = []
+        with self.assertRaises(ValueError):
+            scan_command(self.state)
+
     def test_no_fallback_to_default_order(self):
         self.state['monitoring'].update(source='AVITO_UI', sort='default')
         with self.assertRaises(ValueError):
