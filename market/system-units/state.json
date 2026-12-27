@@ -1718,7 +1718,7 @@
   ],
   "scan_count": 200,
   "registry": "../подбор авито расширение/WORK_РЕЕСТР_ОБЪЯВЛЕНИЙ.json",
-  "notes": "**27 декабря 2026, 09:01:13 UTC+5.** Закрыта очередь `38fd389a-288a-44c7-9081-492adaab75a1` по выдаче `a2622568-24f5-481b-9373-951c2c317918`. Все 30 ссылок совпали по ID и порядку. Прочитано 28 карточек, из них 27 впервые и одна повторно. Цены всех 28 совпали с последними наблюдениями. Два ранее отобранных системника недоступны. Итого за день по двум очередям 53 прочитанных карточки и 7 недоступных, без пропусков. Реестр вырос со 123 до 150 подробных карточек, число уникальных объявлений осталось 666. Добавлены цены десяти новых конфигураций и одно повторное наблюдение.\n\n**История цен.** [AMD A6-7400K](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_amd_a6_i_16_gb_4191780588) с 16 ГБ и HDD 500 ГБ за 3 800 ₽ стал самым дешёвым полным ПК в выборке. Прежний минимум был 5 000 ₽. Разница 1 200 ₽ (24%) относится к разным конфигурациям. [Athlon X4 840](https://www.avito.ru/angarsk/nastolnye_kompyutery/sistemnyy_blok_4yadra4_gb_ddr37770_1_gb320_gb_7990963102) стоит 4 999 ₽ за наличные и 5 999 ₽ переводом. Объём ОЗУ 4 ГБ, увеличение до 8 ГБ стоит ещё 700 ₽. [Lenovo i3-2130](https://www.avito.ru/ulyanovsk/nastolnye_kompyutery/lenovo_i3_8gb_gt430-1gb_ssd-120_7896733288) с 8 ГБ, SSD 120 и GT 430 занял место в десятке за 6 000 ₽. Данных для нового вывода о выгоде относительно сопоставимых предложений независимых продавцов нет.\n\n**Цены комплектов.** За [ПК из Челябинска](https://www.avito.ru/chelyabinsk/nastolnye_kompyutery/pk_na_ssd_c_22_dlya_gta5_na_fullhd_1_8404657538) с i3-2100, 8 ГБ, SSD 120 и HDD 160 просят 8 000 ₽ вместе с монитором 22″ и периферией. В прежнем заголовке упоминался монитор 24″ за 9 000 ₽. [FX-6300 за 6 990 ₽](https://www.avito.ru/nizhniy_novgorod/nastolnye_kompyutery/kompyuter_amd_8546876256) тоже продаётся с монитором. У [Xeon за 3 900 ₽](https://www.avito.ru/lyubertsy/nastolnye_kompyutery/super_xeon_x3430_16_gb_ssd_120gb_8533793221) в комплекте монитор и периферия, а обозначения CPU расходятся. Цены отдельных системников неизвестны.\n\n**Что нужно уточнить.** В [HP за 14 399 ₽](https://www.avito.ru/biysk/nastolnye_kompyutery/ryzen_3_5300ggtx_1060ssdhdd_4622147522) продавец указывает Ryzen 3 5300G, 8 ГБ (2×4), SSD 120 и HDD 500. В заголовке стоит GTX 1060, в описании и параметрах указана P106-100 с выводом через встроенную графику. Для платы [Erica3 87D6](https://support.hp.com/id-en/document/c06955259) HP указывает UDIMM, продавец пишет SO-DIMM. 5300G в перечне апгрейдов Erica3 отсутствует, при этом есть у [Erica6](https://support.hp.com/lv-en/document/c07093984). До фото платы и снимков CPU-Z и GPU-Z лот оставлен на проверку. У [Ryzen 3 3200G за 8 000 ₽](https://www.avito.ru/pokrov/nastolnye_kompyutery/domashniy_pk_8610371271) не указан накопитель. У [Xeon E5-2650 v2 за 8 000 ₽](https://www.avito.ru/habarovsk/nastolnye_kompyutery/sistemnyy_blok_8705753413) расходятся RX 550 и RX 560.\n\n**Следующий сбор.** [Системные блоки по всей России до 15 000 ₽](https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D?f=ASgBAgECAUS02xKMqY0DAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9). В 3.3.7 первый шаг `sort/title` остановлен с `CHANGED`. В 3.3.8 на этапе заполнения получен `MISSING` за 31 проверку. Выбор порядка не подтверждён, объявлений нет. [Осмотр 249d7803](sort-249d7803.json) раскрыл все пять вариантов. Активен «По умолчанию» (101), «По дате» (104) выключен. В осмотре нет объявлений. [Локальные проверки 3.3.9](web-hands-3.3.9-reviews.json) прошли. На Авито за 8 696 мс получено 37 проверок, в последнем снимке `NOT_VISIBLE`. Применение порядка не подтверждено. В [журнале](state.json) сохранена диагностика. Задание с автоматическим полным осмотром отозвано. **27 декабря в 12:37:40 UTC+5** получен [выборочный осмотр ee2f530c](sort-ee2f530c.json). Из 488 элементов ни один не относится к сортировке. Выгружены 439 вариантов из четырёх списков. Три исключения моделей соблюдены. В поле цены указано 15 000 ₽. Состояние «По дате» неизвестно. Для этой партии старый осмотр 249d7803 не подтверждает текущий порядок. После этого осмотра выдача задания была приостановлена. [Разбор](web-hands-3.3.10-rules.md#осмотр-ee2f530c). [Три технических проверки](web-hands-3.3.10-reviews.json) и [контроль правил](web-hands-3.3.10-rules.md) относятся к стенду. На Авито для текущего задания принято 0 из 200, доля новых не рассчитывается. Старт следующего прохода остаётся с третьей страницы, цель 200 уникальных ID. Далее самостоятельные замеры с первой. База не изменилась, 666 ID. В 3.3.11 [одно задание](scan.txt) включает осмотр с тремя исключениями и последующий выбор даты. [Проверка 3.3.11](web-hands-3.3.11-rules.md) выполнена локально. Живой результат ещё не получен.",
+  "notes": "**27 декабря 2026, 09:01:13 UTC+5.** Закрыта очередь `38fd389a-288a-44c7-9081-492adaab75a1` по выдаче `a2622568-24f5-481b-9373-951c2c317918`. Все 30 ссылок совпали по ID и порядку. Прочитано 28 карточек, из них 27 впервые и одна повторно. Цены всех 28 совпали с последними наблюдениями. Два ранее отобранных системника недоступны. Итого за день по двум очередям 53 прочитанных карточки и 7 недоступных, без пропусков. Реестр вырос со 123 до 150 подробных карточек, число уникальных объявлений осталось 666. Добавлены цены десяти новых конфигураций и одно повторное наблюдение.\n\n**История цен.** [AMD A6-7400K](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_amd_a6_i_16_gb_4191780588) с 16 ГБ и HDD 500 ГБ за 3 800 ₽ стал самым дешёвым полным ПК в выборке. Прежний минимум был 5 000 ₽. Разница 1 200 ₽ (24%) относится к разным конфигурациям. [Athlon X4 840](https://www.avito.ru/angarsk/nastolnye_kompyutery/sistemnyy_blok_4yadra4_gb_ddr37770_1_gb320_gb_7990963102) стоит 4 999 ₽ за наличные и 5 999 ₽ переводом. Объём ОЗУ 4 ГБ, увеличение до 8 ГБ стоит ещё 700 ₽. [Lenovo i3-2130](https://www.avito.ru/ulyanovsk/nastolnye_kompyutery/lenovo_i3_8gb_gt430-1gb_ssd-120_7896733288) с 8 ГБ, SSD 120 и GT 430 занял место в десятке за 6 000 ₽. Данных для нового вывода о выгоде относительно сопоставимых предложений независимых продавцов нет.\n\n**Цены комплектов.** За [ПК из Челябинска](https://www.avito.ru/chelyabinsk/nastolnye_kompyutery/pk_na_ssd_c_22_dlya_gta5_na_fullhd_1_8404657538) с i3-2100, 8 ГБ, SSD 120 и HDD 160 просят 8 000 ₽ вместе с монитором 22″ и периферией. В прежнем заголовке упоминался монитор 24″ за 9 000 ₽. [FX-6300 за 6 990 ₽](https://www.avito.ru/nizhniy_novgorod/nastolnye_kompyutery/kompyuter_amd_8546876256) тоже продаётся с монитором. У [Xeon за 3 900 ₽](https://www.avito.ru/lyubertsy/nastolnye_kompyutery/super_xeon_x3430_16_gb_ssd_120gb_8533793221) в комплекте монитор и периферия, а обозначения CPU расходятся. Цены отдельных системников неизвестны.\n\n**Что нужно уточнить.** В [HP за 14 399 ₽](https://www.avito.ru/biysk/nastolnye_kompyutery/ryzen_3_5300ggtx_1060ssdhdd_4622147522) продавец указывает Ryzen 3 5300G, 8 ГБ (2×4), SSD 120 и HDD 500. В заголовке стоит GTX 1060, в описании и параметрах указана P106-100 с выводом через встроенную графику. Для платы [Erica3 87D6](https://support.hp.com/id-en/document/c06955259) HP указывает UDIMM, продавец пишет SO-DIMM. 5300G в перечне апгрейдов Erica3 отсутствует, при этом есть у [Erica6](https://support.hp.com/lv-en/document/c07093984). До фото платы и снимков CPU-Z и GPU-Z лот оставлен на проверку. У [Ryzen 3 3200G за 8 000 ₽](https://www.avito.ru/pokrov/nastolnye_kompyutery/domashniy_pk_8610371271) не указан накопитель. У [Xeon E5-2650 v2 за 8 000 ₽](https://www.avito.ru/habarovsk/nastolnye_kompyutery/sistemnyy_blok_8705753413) расходятся RX 550 и RX 560.\n\n**Следующий сбор.** [Системные блоки по всей России до 15 000 ₽](https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D?f=ASgBAgECAUS02xKMqY0DAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9). В 3.3.7 первый шаг `sort/title` остановлен с `CHANGED`. В 3.3.8 на этапе заполнения получен `MISSING` за 31 проверку. Выбор порядка не подтверждён, объявлений нет. [Осмотр 249d7803](sort-249d7803.json) раскрыл все пять вариантов. Активен «По умолчанию» (101), «По дате» (104) выключен. В осмотре нет объявлений. [Локальные проверки 3.3.9](web-hands-3.3.9-reviews.json) прошли. На Авито за 8 696 мс получено 37 проверок, в последнем снимке `NOT_VISIBLE`. Применение порядка не подтверждено. В [журнале](state.json) сохранена диагностика. Задание с автоматическим полным осмотром отозвано. **27 декабря в 12:37:40 UTC+5** получен [выборочный осмотр ee2f530c](sort-ee2f530c.json). Из 488 элементов ни один не относится к сортировке. Выгружены 439 вариантов из четырёх списков. Три исключения моделей соблюдены. В поле цены указано 15 000 ₽. Состояние «По дате» неизвестно. Для этой партии старый осмотр 249d7803 не подтверждает текущий порядок. После этого осмотра выдача задания была приостановлена. [Разбор](web-hands-3.3.10-rules.md#осмотр-ee2f530c). [Три технических проверки](web-hands-3.3.10-reviews.json) и [контроль правил](web-hands-3.3.10-rules.md) относятся к стенду. На Авито для текущего задания принято 0 из 200, доля новых не рассчитывается. Старт следующего прохода остаётся с третьей страницы, цель 200 уникальных ID. Далее самостоятельные замеры с первой. База не изменилась, 666 ID. В 3.3.11 [одно задание](https://github.com/MaksimUnimax/AVITO/blob/7d4150c8c99bc208299d511c4004b883eca9c551/market/system-units/scan.txt) включает осмотр с тремя исключениями и последующий выбор даты. [Проверка 3.3.11](web-hands-3.3.11-rules.md) выполнена локально.\n\n**Проверка 3.3.11 на Авито, 27 декабря.** В [диагностике 14e628a0](state.json) оба видимых элемента `sort/title` получили `LINK`. Это общий код для нескольких признаков ссылки у элемента или его предка. Конкретный признак для каждого неизвестен. Зафиксировано шесть наблюдений, попыток открытия и выбора не было. Состояние «По дате» неизвестно. В сводке осмотра три исключения моделей и четыре полностью прочитанных списка (15, 132, 145 и 147 вариантов). Полный отчёт фильтров ещё не получен. Принято 0 из 200, база 666 ID не изменилась. [Прежнее задание](https://github.com/MaksimUnimax/AVITO/blob/7d4150c8c99bc208299d511c4004b883eca9c551/market/system-units/scan.txt) отозвано до выяснения причины. Старт остаётся с третьей страницы.",
   "last_full_check_receipt": "38fd389a-288a-44c7-9081-492adaab75a1",
   "last_full_check_at": "2026-12-27T04:01:13.306Z",
   "work_min_price": 8000,
@@ -1806,7 +1806,7 @@
   ],
   "work_notes": "Все десять карточек WORK прочитаны 27 декабря. Недоступны прежние №7 [i3-8100 с GT 1030 из Мытищ](https://www.avito.ru/mytischi/nastolnye_kompyutery/kompyuter_i3_8100_8gb_ddr4_256gb_ssd_gt1030_8613252153) и №8 [i5-7500 из Братска](https://www.avito.ru/bratsk/nastolnye_kompyutery/sistemnik_i5-75008gbssd128gbhdd500gb_8500617025). Причина неизвестна. Новые №7 и №8 имеют сопоставимые по [PassMark](https://www.cpubenchmark.net/compare/2910vs3103/Intel-i5-7500-vs-Intel-i3-8100) процессоры и по 8 ГБ памяти. У HP SSD 240 ГБ против 128 ГБ у i3-8100 при цене на 10 ₽ ниже. Первые шесть мест прежние. Эталон i7-8700 с 16 ГБ, SSD 480 и HDD 500 за 13 499 ₽ остаётся в архиве.",
   "next_scan": {
-    "status": "inline_inspection",
+    "status": "blocked_sort_title",
     "issued_on": "2026-12-27",
     "mode": "AVITO_UI",
     "region": "Вся Россия",
@@ -1830,66 +1830,13 @@
     "previous_matching_report_receipt": "a2622568-24f5-481b-9373-951c2c317918",
     "baseline_unique": 666,
     "baseline_details": 150,
-    "note": "Нужна новая квитанция выборочного осмотра в том же документе до выбора даты. Три списка моделей остаются закрытыми. Сайт ещё не проверен.",
+    "note": "В 3.3.11 два видимых элемента sort/title отклонены с LINK. Пункты меню и активный порядок не подтверждены. Команду не повторять. Сначала различить причину отказа для каждого элемента. Разовый старт со страницы 3 сохранён.",
     "sorted_by": "newest_first",
     "sort_verified": false,
     "price_filter_source": "open_results",
     "history_exclusion": false,
     "purpose": "one_time_page_3",
     "previous_diagnostic": {
-      "category": "Системные блоки",
-      "fields": [],
-      "message": "Форма или кнопка сортировки не готова.",
-      "readiness": {
-        "attempts": 31,
-        "code": "MISSING",
-        "documentState": "complete",
-        "elapsedMs": 8652,
-        "marker": "sort/title",
-        "operation": "snapshot",
-        "submissions": 0,
-        "submitAttempts": 0,
-        "tabState": "complete",
-        "writeAttempts": 0,
-        "writes": 0
-      },
-      "reason": "SORT",
-      "requestedMarkers": [
-        "price-to/input",
-        "sort/title"
-      ],
-      "samples": [],
-      "sortProof": "UNCONFIRMED",
-      "stage": "fill",
-      "version": "3.3.8"
-    },
-    "sort_form": {
-      "status": "inspected",
-      "mode": "INSPECT_FILTERS",
-      "list_receipt": "e6a7de9c-1fb4-460f-8b3c-c681052623bf",
-      "incomplete_receipt": "130d8362-44f0-4dec-a52a-3a1c53e9fce3",
-      "key": "sort",
-      "exclude": [
-        "params[160625]",
-        "params[160635]",
-        "params[163309]",
-        "params[166689]",
-        "params[119056]",
-        "params[159587]",
-        "params[159578]"
-      ],
-      "expected_label": "По дате",
-      "receipt": "249d7803-471e-4682-a413-aa55a5bbcc0c",
-      "file": "sort-249d7803.json",
-      "when": "2026-12-27T05:16:16.254Z",
-      "marker": "sort/custom-option(104)",
-      "optionCount": 5,
-      "checked": false,
-      "selection": "sort/custom-option(101)",
-      "complete": true,
-      "scope": "targeted"
-    },
-    "diagnostic": {
       "category": "Системные блоки",
       "fields": [],
       "message": "Форма или кнопка сортировки не готова.",
@@ -1922,6 +1869,152 @@
       "sortProof": "UNCONFIRMED",
       "stage": "fill",
       "version": "3.3.9"
+    },
+    "sort_form": {
+      "status": "inspected",
+      "mode": "INSPECT_FILTERS",
+      "list_receipt": "e6a7de9c-1fb4-460f-8b3c-c681052623bf",
+      "incomplete_receipt": "130d8362-44f0-4dec-a52a-3a1c53e9fce3",
+      "key": "sort",
+      "exclude": [
+        "params[160625]",
+        "params[160635]",
+        "params[163309]",
+        "params[166689]",
+        "params[119056]",
+        "params[159587]",
+        "params[159578]"
+      ],
+      "expected_label": "По дате",
+      "receipt": "249d7803-471e-4682-a413-aa55a5bbcc0c",
+      "file": "sort-249d7803.json",
+      "when": "2026-12-27T05:16:16.254Z",
+      "marker": "sort/custom-option(104)",
+      "optionCount": 5,
+      "checked": false,
+      "selection": "sort/custom-option(101)",
+      "complete": true,
+      "scope": "targeted"
+    },
+    "diagnostic": {
+      "catalogCheck": {
+        "complete": false,
+        "controls": 488,
+        "excluded": [
+          {
+            "key": "params[160635]",
+            "label": "Модель процессора"
+          },
+          {
+            "key": "params[166689]",
+            "label": "Видеокарта"
+          },
+          {
+            "key": "params[159578]",
+            "label": "Модель материнской платы"
+          }
+        ],
+        "fields": [
+          {
+            "complete": true,
+            "kind": "multiselect",
+            "label": "Производитель процессора",
+            "marker": "params[160625]/multiselect-outline-input/input",
+            "optionCount": 15,
+            "reason": ""
+          },
+          {
+            "complete": true,
+            "kind": "multiselect",
+            "label": "Объем оперативной памяти",
+            "marker": "params[163309]/multiselect-outline-input/input",
+            "optionCount": 132,
+            "reason": ""
+          },
+          {
+            "complete": true,
+            "kind": "multiselect",
+            "label": "Производитель видеокарты",
+            "marker": "params[119056]/multiselect-outline-input/input",
+            "optionCount": 145,
+            "reason": ""
+          },
+          {
+            "complete": true,
+            "kind": "multiselect",
+            "label": "Производитель материнской платы",
+            "marker": "params[159587]/multiselect-outline-input/input",
+            "optionCount": 147,
+            "reason": ""
+          }
+        ],
+        "indexed": 23,
+        "initialChecked": "",
+        "issues": [
+          {
+            "key": "sort",
+            "label": "Сортировка",
+            "reason": "LINK"
+          }
+        ],
+        "receipt": "14e628a0-0701-48b9-be06-d5c7a3decdcf",
+        "sortInfo": {
+          "candidates": 2,
+          "cause": "LINK",
+          "count": 0,
+          "initial": "LINK",
+          "rejected": {
+            "LINK": 2
+          },
+          "title": "LINK"
+        }
+      },
+      "category": "Системные блоки",
+      "fields": [],
+      "message": "Осмотр не подтвердил сортировку. LINK",
+      "readiness": {
+        "attempts": 1,
+        "code": "READY",
+        "documentState": "",
+        "elapsedMs": 235,
+        "operation": "catalogSnapshot",
+        "submissions": 0,
+        "submitAttempts": 0,
+        "tabState": "complete",
+        "writeAttempts": 0,
+        "writes": 0
+      },
+      "reason": "SORT",
+      "requestedMarkers": [
+        "price-to/input",
+        "sort/title",
+        "sort/custom-option(104)"
+      ],
+      "samples": [],
+      "sortCheck": {
+        "actions": {
+          "choiceAttempts": 0,
+          "chosen": 0,
+          "openAttempts": 0,
+          "opened": 0
+        },
+        "candidates": 2,
+        "cause": "LINK",
+        "causes": {
+          "LINK": 6
+        },
+        "count": 0,
+        "initial": "LINK",
+        "operation": "catalogSnapshot",
+        "orderParam": "MISSING",
+        "rejected": {
+          "LINK": 2
+        },
+        "title": "LINK"
+      },
+      "sortProof": "UNCONFIRMED",
+      "stage": "fill",
+      "version": "3.3.11"
     },
     "diagnostics": [
       {
@@ -1997,19 +2090,145 @@
         "sortProof": "UNCONFIRMED",
         "stage": "fill",
         "version": "3.3.9"
+      },
+      {
+        "catalogCheck": {
+          "complete": false,
+          "controls": 488,
+          "excluded": [
+            {
+              "key": "params[160635]",
+              "label": "Модель процессора"
+            },
+            {
+              "key": "params[166689]",
+              "label": "Видеокарта"
+            },
+            {
+              "key": "params[159578]",
+              "label": "Модель материнской платы"
+            }
+          ],
+          "fields": [
+            {
+              "complete": true,
+              "kind": "multiselect",
+              "label": "Производитель процессора",
+              "marker": "params[160625]/multiselect-outline-input/input",
+              "optionCount": 15,
+              "reason": ""
+            },
+            {
+              "complete": true,
+              "kind": "multiselect",
+              "label": "Объем оперативной памяти",
+              "marker": "params[163309]/multiselect-outline-input/input",
+              "optionCount": 132,
+              "reason": ""
+            },
+            {
+              "complete": true,
+              "kind": "multiselect",
+              "label": "Производитель видеокарты",
+              "marker": "params[119056]/multiselect-outline-input/input",
+              "optionCount": 145,
+              "reason": ""
+            },
+            {
+              "complete": true,
+              "kind": "multiselect",
+              "label": "Производитель материнской платы",
+              "marker": "params[159587]/multiselect-outline-input/input",
+              "optionCount": 147,
+              "reason": ""
+            }
+          ],
+          "indexed": 23,
+          "initialChecked": "",
+          "issues": [
+            {
+              "key": "sort",
+              "label": "Сортировка",
+              "reason": "LINK"
+            }
+          ],
+          "receipt": "14e628a0-0701-48b9-be06-d5c7a3decdcf",
+          "sortInfo": {
+            "candidates": 2,
+            "cause": "LINK",
+            "count": 0,
+            "initial": "LINK",
+            "rejected": {
+              "LINK": 2
+            },
+            "title": "LINK"
+          }
+        },
+        "category": "Системные блоки",
+        "fields": [],
+        "message": "Осмотр не подтвердил сортировку. LINK",
+        "readiness": {
+          "attempts": 1,
+          "code": "READY",
+          "documentState": "",
+          "elapsedMs": 235,
+          "operation": "catalogSnapshot",
+          "submissions": 0,
+          "submitAttempts": 0,
+          "tabState": "complete",
+          "writeAttempts": 0,
+          "writes": 0
+        },
+        "reason": "SORT",
+        "requestedMarkers": [
+          "price-to/input",
+          "sort/title",
+          "sort/custom-option(104)"
+        ],
+        "samples": [],
+        "sortCheck": {
+          "actions": {
+            "choiceAttempts": 0,
+            "chosen": 0,
+            "openAttempts": 0,
+            "opened": 0
+          },
+          "candidates": 2,
+          "cause": "LINK",
+          "causes": {
+            "LINK": 6
+          },
+          "count": 0,
+          "initial": "LINK",
+          "operation": "catalogSnapshot",
+          "orderParam": "MISSING",
+          "rejected": {
+            "LINK": 2
+          },
+          "title": "LINK"
+        },
+        "sortProof": "UNCONFIRMED",
+        "stage": "fill",
+        "version": "3.3.11"
       }
     ],
     "inspection": {
       "mode": "AVITO_UI",
       "scope": "targeted",
       "before_selection": true,
-      "receipt": null,
+      "receipt": "14e628a0-0701-48b9-be06-d5c7a3decdcf",
       "exclude": [
         "params[160635]",
         "params[166689]",
         "params[159578]"
       ],
-      "partial_optional_allowed": true
+      "partial_optional_allowed": true,
+      "reported_complete": false,
+      "sort_verified": false,
+      "accepted_listings": 0,
+      "command_sha256": "de12cb37b36825dfe785b18dd21d6e5a33dae82f98e03435539a25c8a15dafa0",
+      "source": "catalogCheck",
+      "full_receipt_received": false
     },
     "previous_full_scan_check": {
       "archive": "WebHands-Avito-3.3.10.zip",
