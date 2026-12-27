@@ -120,7 +120,7 @@ def rub(value):
     return 'н/д' if value is None else f'{value:,.0f} ₽'.replace(',', ' ')
 
 
-def check_sort_menu(form, receipt):
+def check_sort_menu(form, receipt, exclude=()):
     """Match the inspected menu to the set of options supported by Web Hands 3.3.10."""
     catalog = receipt.get('catalog', {})
     fields = [f for f in catalog.get('fields', []) if f.get('kind') == 'sort']
@@ -136,6 +136,30 @@ def check_sort_menu(form, receipt):
                and all(isinstance(issue, dict) and issue.get('key') and issue.get('reason')
                        and issue['key'] not in ('sort', 'sort/title', 'limit')
                        for issue in catalog['issues']))
+    if exclude:
+        # A targeted snapshot can see both a marked label and its nested input.
+        # Only fold a second, complete set that agrees in every non-marker field.
+        echoes = [row for row in choices if row.get('marker') == '']
+        if echoes:
+            marked = [row for row in choices if row.get('marker')]
+            if (len(echoes) != len(expected) or len(marked) != len(expected)
+                    or any(type(row.get('checked')) is not bool or row.get('disabled') is not False
+                           for row in echoes)
+                    or any(echoes.count(dict(row, marker='')) != 1 for row in marked)):
+                raise ValueError('Не совпадают подписи или отметки вложенных флажков сортировки')
+            choices = marked
+        # 3.3.10 reports optional omissions in individual fields in targeted mode.
+        skipped = [row.get('key') for row in catalog.get('excluded', [])]
+        rows = controls + catalog.get('fields', [])
+        if (catalog.get('scope') != 'targeted' or len(skipped) != len(exclude)
+                or set(skipped) != set(exclude)
+                or any(row.get('marker', '').split('/')[0] in exclude
+                       or row.get('key') in exclude or row.get('catalogKey') in exclude for row in rows)):
+            raise ValueError('Квитанция не соответствует указанным исключениям')
+        missing = [row for row in catalog.get('fields', []) if row.get('complete') is not True]
+        partial = (catalog.get('complete') is False and receipt.get('complete') is False
+                   and bool(missing) and all(row.get('marker') and row.get('reason')
+                       and row['marker'] not in ('sort', 'sort/title') for row in missing))
     # Opening another control may close an already inspected sort menu.
     # Require the full index and five independent option records in that case.
     walked = (catalog.get('scope') == 'all' and catalog.get('excluded') == []
@@ -170,9 +194,18 @@ def scan_command(s):
     task = s.get('next_scan', {})
     if task.get('status') == 'blocked_sort_title':
         return ''
-    if task.get('status') == 'awaiting_sort_form':
-        # A previous targeted receipt is evidence, never today's exclusions.
+    # Use the owner's selection for this category, never exclusions from an old receipt.
+    exclude = s['monitoring'].get('inspection_exclude', [])
+    if (not isinstance(exclude, list)
+            or any(not isinstance(key, str) or not re.fullmatch(r'params\[[0-9]+\]', key) for key in exclude)
+            or len(exclude) != len(set(exclude))):
+        raise ValueError('Проверить ключи исключений по перечню фильтров')
+    inspection = task.get('inspection', {})
+    if inspection.get('scope') == 'targeted' and (not exclude or inspection.get('exclude') != exclude):
+        raise ValueError('Исключения текущего задания расходятся с настройками мониторинга')
+    if task.get('status') == 'awaiting_sort_form' or (exclude and task.get('status') != 'issued'):
         return '\n'.join(['WEB_HANDS_V3', 'Режим: INSPECT_FILTERS', f"Категория: {s['category']}",
+                          *(['Исключить: ' + '; '.join(exclude)] if exclude else []),
                           'END_WEB_HANDS'])
     start = s['monitoring']['default_start']
     if task.get('status') == 'issued':
@@ -185,10 +218,14 @@ def scan_command(s):
         if s['category'] != 'Системные блоки' or not re.fullmatch(r'sort-[a-f0-9]{8}\.json', filename):
             raise ValueError('Требуется квитанция открытого меню системных блоков')
         path = Path(__file__).parent / 'system-units' / filename
-        marker = check_sort_menu(form, json.loads(path.read_text(encoding='utf-8')))
+        if exclude and inspection.get('receipt') != form.get('receipt'):
+            raise ValueError('Нужна квитанция выборочного осмотра для текущего задания')
+        marker = check_sort_menu(form, json.loads(path.read_text(encoding='utf-8')), exclude)
+        # AVITO_UI cannot take exclusions. Its optional full scan would reopen every skipped list.
         return '\n'.join([
             'WEB_HANDS_V3', 'Режим: AVITO_UI', f"Категория: {s['category']}",
-            'Сортировка: По дате', f'Маркер сортировки: {marker}', 'Проверить меню: да',
+            'Сортировка: По дате', f'Маркер сортировки: {marker}',
+            *([] if exclude else ['Проверить меню: да']),
             f"Цена до: {s['max_price']}", f"Количество: {s['scan_count']}",
             f"Со страницы: {start}", 'Листать страницы: да', 'END_WEB_HANDS'])
     return (f"WEB_HANDS_V3\nРежим: COLLECT_RESULTS\nКатегория: {s['category']}\n"

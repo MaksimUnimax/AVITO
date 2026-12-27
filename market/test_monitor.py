@@ -109,6 +109,110 @@ END_WEB_HANDS"""
             task['sort_form']['exclude'] = old
             self.assertEqual(scan_command(self.state), expected)
 
+    def selective_state(self, status='awaiting_sort_form'):
+        self.state['monitoring'].update(source='AVITO_UI', sort='newest_first',
+            inspection_exclude=['params[160635]', 'params[166689]', 'params[159578]'])
+        self.state['next_scan'].update(status=status, sort_form=self.inspected_sort(),
+            inspection=dict(receipt=None))
+        return self.state
+
+    def test_selective_inspection_preserves_user_choices_across_samples(self):
+        state = self.selective_state()
+        expected = """WEB_HANDS_V3
+Режим: INSPECT_FILTERS
+Категория: Системные блоки
+Исключить: params[160635]; params[166689]; params[159578]
+END_WEB_HANDS"""
+        self.assertEqual(scan_command(state), expected)
+        state['next_scan']['status'] = 'completed'
+        self.assertEqual(scan_command(state), expected)
+        state['monitoring']['inspection_exclude'] = ['params[1234]']
+        self.assertIn('Исключить: params[1234]\n', scan_command(state))
+
+    def test_invalid_selection_never_falls_back_to_full_inspection(self):
+        state = self.selective_state()
+        for keys in (None, 'params[12]', ['sort'], ['params[1]\nЦена до: 1'], ['params[1]', 'params[1]']):
+            state['monitoring']['inspection_exclude'] = keys
+            with self.subTest(keys=keys), self.assertRaises(ValueError):
+                scan_command(state)
+
+    def test_selective_request_survives_conflicting_monitoring_settings(self):
+        state = self.selective_state()
+        keys = state['monitoring'].pop('inspection_exclude')
+        state['next_scan']['inspection'].update(scope='targeted', exclude=keys)
+        with self.assertRaises(ValueError):
+            scan_command(state)
+        for values in ([], keys[:1]):
+            state['monitoring']['inspection_exclude'] = values
+            with self.assertRaises(ValueError):
+                scan_command(state)
+
+    def test_old_or_unlinked_receipt_cannot_trigger_selective_scan(self):
+        state = self.selective_state('issued')
+        with self.assertRaises(ValueError):
+            scan_command(state)
+        task = state['next_scan']
+        task['inspection']['receipt'] = task['sort_form']['receipt']
+        with self.assertRaises(ValueError):
+            scan_command(state)  # Original capture excluded seven fields.
+
+    def test_selective_followup_keeps_date_and_never_rescans_models(self):
+        import json
+        from pathlib import Path
+        from unittest.mock import patch
+        state = self.selective_state('issued')
+        task = state['next_scan']
+        form = task['sort_form']
+        task['inspection']['receipt'] = form['receipt']
+        receipt = json.loads((Path(__file__).parent / 'system-units' / form['file']).read_text(encoding='utf-8'))
+        catalog = receipt['catalog']
+        catalog.update(scope='targeted', excluded=[e for e in catalog['excluded']
+                        if e['key'] in state['monitoring']['inspection_exclude']])
+        for complete in (True, False):
+            receipt['complete'] = catalog['complete'] = complete
+            if not complete:
+                catalog['fields'].append(dict(marker='params[163309]/multiselect-outline-input/input',
+                    kind='multiselect', complete=False, reason='Список не раскрылся'))
+            with patch.object(Path, 'read_text', return_value=json.dumps(receipt)):
+                job = scan_command(state)
+                self.assertIn('Маркер сортировки: sort/custom-option(104)\nЦена до: 15000', job)
+                self.assertIn('Количество: 200\nСо страницы: 3\nЛистать страницы: да', job)
+                self.assertNotIn('Проверить меню', job)
+                self.assertNotIn('Исключить:', job)
+        receipt['controls'][0]['items'].append(dict(marker='params[166689]/option(1)'))
+        with patch.object(Path, 'read_text', return_value=json.dumps(receipt)), self.assertRaises(ValueError):
+            scan_command(state)
+
+    def test_selective_inspection_with_nested_checkboxes(self):
+        import json
+        from pathlib import Path
+        from monitor import check_sort_menu
+        state = self.selective_state()
+        keys = state['monitoring']['inspection_exclude']
+        form = state['next_scan']['sort_form']
+        receipt = json.loads((Path(__file__).parent / 'system-units' / form['file']).read_text(encoding='utf-8'))
+        cat = receipt['catalog']
+        cat.update(scope='targeted', excluded=[e for e in cat['excluded'] if e['key'] in keys])
+        rows = receipt['controls'][0]['items']
+        # A labelled checkbox may also appear as a second row without its own marker.
+        rows.extend([dict(row, marker='') for row in rows[-5:]])
+        self.assertEqual(check_sort_menu(form, receipt, keys), form['marker'])
+        for k, v in [('checked', 1), ('disabled', 0)]:
+            original = rows[-5][k]
+            rows[-5][k] = v
+            with self.subTest(key=k), self.assertRaises(ValueError):
+                check_sort_menu(form, receipt, keys)
+            rows[-5][k] = original
+        rows[-1]['checked'] = True
+        with self.assertRaises(ValueError):
+            check_sort_menu(form, receipt, keys)
+        rows.pop()
+        with self.assertRaises(ValueError):
+            check_sort_menu(form, receipt, keys)
+        rows.append(dict(rows[-1]))
+        with self.assertRaises(ValueError):
+            check_sort_menu(form, receipt, keys)
+
     def test_incomplete_optional_list_does_not_invalidate_verified_sort(self):
         import json
         from pathlib import Path
