@@ -33,7 +33,8 @@ def evaluate(s, registry, day):
         return stamp.astimezone(zone)
 
     def within(price):
-        return isinstance(price, (float, int)) and 0 < price <= s['max_price']
+        return (isinstance(price, (float, int)) and 0 < price <= s['max_price']
+                and price >= s.get('min_price', 0))
 
     details, latest, observations = {}, {}, {}
     for key, listing in registry.items():
@@ -99,7 +100,32 @@ def evaluate(s, registry, day):
         net = row['net_gap']
         return (0 if net is not None and net > 0 else 1 if net is None else 2,
                 -(net or row['gap'] or 0), row['price'], row['id'])
-    pending = [i for i in dict.fromkeys(s['ids']) if i not in done]
+    queue = list(dict.fromkeys(s['ids']))
+    batch = s.get('current_queue') or {}
+    if s.get('min_price'):
+        # A completed batch documents its own day. Keep it intact in the journal.
+        if (batch.get('status') == 'completed' and s.get('last_full_check')
+                and s['last_full_check'] < day and batch.get('ids') == s['ids']):
+            leaders = [o['id'] for o in s.get('work', [])]
+            direct = [c['id'] for c in s['checks'] if c.get('active') and c.get('verified')
+                      and c.get('direct') and c.get('resolved', True)
+                      and c['id'] in latest and c.get('receipt') == latest[c['id']]['receipt']
+                      and local(latest[c['id']]['timestamp']).date().isoformat() == s['last_full_check']]
+            queue = list(dict.fromkeys(direct + leaders))
+
+        def needs_read(key):
+            # Keep today's resolved rows in the denominator, even after a price change.
+            if key in done:
+                return True
+            for row in reversed(observations.get(key, [])):
+                if row.get('status') in ('Недоступно', 'Снято', 'Продано', 'В архиве'):
+                    return False
+                if row.get('stage') == 'detail' and row.get('status') != 'Прочитано':
+                    continue
+                return within(row.get('rubles'))
+            return False
+        queue = [k for k in queue if needs_read(k)]
+    pending = [i for i in queue if i not in done]
     # Порядок задаётся после сравнения конфигураций. Цены берём из проверенных карточек.
     work = {}
     for pc in s.get('work', []):
@@ -113,7 +139,7 @@ def evaluate(s, registry, day):
         work.setdefault(key, dict(pc, price=obs['rubles'], at=obs['timestamp']))
     return dict(history=sorted(lows.values(), key=lambda o: (o['price'], o['id']))[:s['limit']],
                 work=list(work.values())[:s['limit']],
-                buy=sorted(buy, key=rank)[:s['limit']], pending=pending,
+                buy=sorted(buy, key=rank)[:s['limit']], pending=pending, queue=queue,
                 prompt=bool(pending and s.get('last_prompt') != day))
 
 def rub(value):
@@ -188,6 +214,11 @@ def check_sort_menu(form, receipt, exclude=()):
 def scan_command(s):
     task = s.get('next_scan') or {}
     cfg = s.get('monitoring') or {}
+    # These legacy commands cannot verify a price floor together with newest first.
+    # Never silently replace a bounded search with an upper bound only.
+    if (task.get('status') == 'awaiting_verified_price_range_and_sort'
+            or s.get('min_price') or cfg.get('price_from') or task.get('price_from')):
+        return ''
     if task.get('status') == 'blocked_sort_title':
         return ''
     # Either part of the new configuration identifies a guarded job. A
@@ -312,12 +343,17 @@ def sample_lines(s, reports, day):
         else:
             counts = "Нет ID для расчёта доли."
         lines = [label, counts]
-        valid = (row.get('category') == s['category'] and row.get('requested') == s['scan_count']
+        same_range = (not s.get('min_price') or
+                      (row.get('price_from') == s['min_price'] and row.get('price_to') == s['max_price']))
+        valid = (same_range and row.get('category') == s['category'] and row.get('requested') == s['scan_count']
                  and row.get('sort_verified') is True and row.get('scope_verified') is True
                  and row.get('historySkipped') == 0 and not row.get('retained')
                  and not row.get('previousReceipt') and not row.get('minimum'))
         if not valid:
-            lines.append("Сбор вне серии. Проверить порядок, условия и исключение известных ID.")
+            if not same_range:
+                lines.append("Сбор вне серии. Границы цены отличаются или не подтверждены.")
+            else:
+                lines.append("Сбор вне серии. Проверить порядок, условия и исключение известных ID.")
         elif not row.get('complete') or total != s['scan_count']:
             lines.append("Неполная или нестандартная партия. Для динамики не используется.")
         elif start != policy['default_start']:
@@ -336,11 +372,12 @@ def report(s, data, result, day):
         return f"[{label}]({db[key]['url']})" if key in db else label + ' · ' + key
     def model(row):
         return link(row['id'], row['name']) + f" · {row['ram']} ГБ · {row['disk']}"
-    n = len(set(s['ids']))
+    n = len(result['queue'])
     remain = len(result['pending'])
     end = s.get('last_full_check') or 'ещё не было'
     entries = len({v['id'] for v in s['offers']})
-    lines = [f"# {s['category']} до {rub(s['max_price'])} · {day}",
+    floor = f"от {rub(s['min_price'])} " if s.get('min_price') else ''
+    lines = [f"# {s['category']} {floor}до {rub(s['max_price'])} · {day}",
              '', f"Срез на указанную дату, {s['timezone']}. "
              f"Уникальных объявлений в реестре — {len(db)}, "
              f"с подробными карточками — {sum(any(o['stage']=='detail' for o in r['observations']) for r in db.values())}. "
@@ -348,7 +385,8 @@ def report(s, data, result, day):
              '', *sample_lines(s, data.get('reports', []), day), s.get('notes',''), '',
              f"Проверено за день по очереди **{n-remain} из {n}**. Последний полный обход — {end}.",
              '', ('[Проверить оставшиеся карточки](check.txt) · ' if remain else '') +
-             ('Сбор приостановлен · ' if s.get('next_scan', {}).get('status') == 'blocked_sort_title'
+             ('Сбор приостановлен · ' if s.get('min_price') or s.get('next_scan', {}).get('status') in
+              ('blocked_sort_title', 'awaiting_verified_price_range_and_sort')
               else '[Текущее задание](scan.txt) · ') + '[Правила расчёта](../README.md) · [Журнал](state.json)',
              '', '## Покупка с доставкой', '']
     if result['buy']:
@@ -419,7 +457,7 @@ def main():
     day = args.day or datetime.now(ZoneInfo(s['timezone'])).date().isoformat()
     data = json.loads((args.registry or root/s['registry']).read_text(encoding='utf-8'))
     result = evaluate(s, data['listings'], day)
-    queue = command(data['listings'], result['pending'])
+    queue = command(data['listings'], result['pending'][:30])
     scan = scan_command(s)
     dashboard = report(s, data, result, day)
     if args.write:

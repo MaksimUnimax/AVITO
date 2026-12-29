@@ -23,6 +23,31 @@ class TestSystemUnitMonitoring(unittest.TestCase):
     def output(self):
         return ' '.join(sample_lines(self.state, self.reports, DAY))
 
+    def test_floor_cannot_be_dropped_by_old_commands(self):
+        self.state['min_price'] = 8000
+        self.assertEqual(scan_command(self.state), '')
+        self.state['next_scan'] = dict(status='awaiting_verified_price_range_and_sort',
+                                       price_from=8000, price_to=15000)
+        self.assertEqual(scan_command(self.state), '')
+        del self.state['min_price']
+        self.assertEqual(scan_command(self.state), '')
+        self.state['next_scan']['status'] = 'issued'
+        self.assertEqual(scan_command(self.state), '')
+
+    def test_compare_only_verified_matching_price_ranges(self):
+        self.state['min_price'] = 8000
+        self.batch('old', list(range(200)), price_from=0, price_to=15000)
+        self.assertIn('вне серии', self.output())
+        self.batch('missing', list(range(400,600)))
+        self.assertIn('вне серии', self.output())
+        self.batch('first', list(range(500,700)), price_from=8000, price_to=15000)
+        self.assertIn('100 из 200', self.output())
+        self.assertNotIn('п. п.', self.output())
+        self.batch('wrong', list(range(700,900)), price_from=8000, price_to=16000)
+        self.assertIn('вне серии', self.output())
+        self.batch('next', list(range(900,1100)), price_from=8000, price_to=15000)
+        self.assertIn('+50,0 п. п.', self.output())
+
     def test_exact_paged_sample_without_history_filter(self):
         self.assertEqual(scan_command(self.state), '\n'.join([
             'WEB_HANDS_V3', 'Режим: COLLECT_RESULTS', 'Категория: Системные блоки',
@@ -383,6 +408,39 @@ class TestMarket(unittest.TestCase):
 
     def run_day(self, day=DAY):
         return evaluate(self.s, self.r, day)
+
+    def test_inclusive_range_for_history_work_and_delivery(self):
+        self.s.update(min_price=8000, work_min_price=8000, work=self.s['offers'])
+        for item, price in zip(self.s['offers'], (7999, 8000, 15000, 15001)):
+            item['price'] = self.r[item['id']]['observations'][0]['rubles'] = price
+        self.s['archive'] = [dict(id='102', price=4500)]
+        result = self.run_day()
+        for name in ('history', 'work'):
+            self.assertEqual([x['price'] for x in result[name]], [8000, 15000])
+        self.assertEqual(result['buy'], [])
+        self.assertEqual(self.s['archive'][0]['price'], 4500)
+
+    def test_completed_queue_is_not_replayed_next_day(self):
+        ids = ['101', '102', '103', '104']
+        self.s.update(min_price=8000, ids=ids, work_min_price=8000, work=self.s['offers'][1:],
+                      current_queue=dict(status='completed', ids=ids), last_full_check=DAY)
+        for key in ids[1:]:
+            self.s['checks'].append(dict(id=key, receipt=key, active=key != '104', direct=False))
+        self.r['103']['observations'][0]['rubles'] = self.s['offers'][2]['price'] = 7999
+        self.r['104']['observations'][0]['status'] = 'Недоступно'
+        self.assertEqual(self.run_day()['pending'], [])
+        next_day = self.run_day('2026-12-27')
+        self.assertEqual(next_day['pending'], ['101', '102'])
+        self.assertEqual(self.s['ids'], ids)
+        self.assertFalse(next_day['buy'])
+
+    def test_pending_price_floor_and_partial_read(self):
+        self.s.update(min_price=8000, ids=['101', '102', '103', '104'])
+        self.check['resolved'] = False
+        for key, price in [('102', 7999), ('103', 15001), ('104', 15000)]:
+            self.r[key]['observations'].append(dict(timestamp=DAY+'T11:10:00Z',
+                stage='filtered', receipt='f', status='Выдача', rubles=price))
+        self.assertEqual(self.run_day()['pending'], ['101', '104'])
 
     def test_available_and_margin(self):
         result = self.run_day()

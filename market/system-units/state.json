@@ -5,70 +5,40 @@
   "limit": 10,
   "comparable_days": 30,
   "min_other_sellers": 3,
-  "last_prompt": "2026-12-27",
-  "last_full_check": "2026-12-27",
+  "last_prompt": "2026-12-29",
+  "last_full_check": "2026-12-29",
   "registry_at_start": "2026-12-26T04:40:54.582Z",
   "ids": [
-    "8497441196",
-    "8548213623",
-    "8613398312",
-    "8587785334",
-    "8551015442",
-    "8685283849",
-    "8565076209",
-    "7325967645",
     "8376298908",
-    "4286068028",
     "8645482650",
-    "8591229913",
     "8415504948",
-    "8526046680",
-    "8542061284",
-    "8272409252",
-    "7608579196",
-    "8488460705",
-    "3046164600",
-    "8685719759",
-    "8565122535",
-    "8601517796",
-    "8598892707",
-    "8522761904",
-    "8133282565",
-    "8330110190",
-    "8649228542",
-    "8619080149",
-    "8551055285",
-    "8496919445",
-    "4622147522",
-    "8551197503",
-    "8404657538",
     "8371997689",
-    "8613252153",
-    "8500617025",
-    "8639375059",
+    "8526046680",
+    "8587785334",
+    "8551197503",
     "8456249641",
-    "8642271629",
-    "8456527328",
-    "7859361226",
-    "8643167891",
-    "7934359022",
-    "8610371271",
-    "8611650354",
-    "8466022397",
-    "8705753413",
-    "8703011946",
-    "8298524839",
-    "4191780588",
-    "8533793221",
-    "8327339159",
-    "7990963102",
-    "8536156451",
-    "8612980281",
-    "8672697543",
-    "7896733288",
-    "8296987872",
-    "8546876256",
-    "7997587920"
+    "8497441196",
+    "8551015442",
+    "8659204934",
+    "8618641248",
+    "8684960980",
+    "8631102285",
+    "8529565222",
+    "8702832845",
+    "8497899756",
+    "8704823096",
+    "8500281580",
+    "8568714518",
+    "8580527050",
+    "8568311038",
+    "8550579811",
+    "8550186345",
+    "8598748509",
+    "8641958380",
+    "8644847217",
+    "8526098923",
+    "8703210776",
+    "8488109674"
   ],
   "checks": [
     {
@@ -914,6 +884,336 @@
       "costs": null,
       "resolved": true,
       "note": "Ретро-ПК. 4 000 ₽ может относиться к комплекту с монитором либо только диску. Продавец называет характеристики примерными. Базовый ПК не установлен."
+    },
+    {
+      "id": "8376298908",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Новый по описанию. Уточнить модель платы и расширение до 16 ГБ. ОС по договорённости."
+    },
+    {
+      "id": "8645482650",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": false,
+      "verified": false,
+      "direct": false,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Недоступен, причина не указана."
+    },
+    {
+      "id": "8415504948",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Заявлен оригинальный БП 90 Вт. До лимита на расширение ОЗУ остаётся 1 000 ₽."
+    },
+    {
+      "id": "8371997689",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Вновь прочитан. SSD M.2, интерфейс не уточнён. До лимита 551 ₽."
+    },
+    {
+      "id": "8526046680",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Проверить БП, диски и цену расширения до 16 ГБ. До лимита 1 000 ₽."
+    },
+    {
+      "id": "8587785334",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": false,
+      "verified": false,
+      "direct": false,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Недоступен, причина не указана."
+    },
+    {
+      "id": "8551197503",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Samsung SSD. Царапины на крышке, проверка 14 дней, отправку согласовать."
+    },
+    {
+      "id": "8456249641",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Заявлены новый SSD и БП 500 Вт, есть Wi-Fi. Уточнить модель БП."
+    },
+    {
+      "id": "8497441196",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": false,
+      "verified": false,
+      "direct": false,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Недоступен, причина не указана."
+    },
+    {
+      "id": "8551015442",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Цена снизилась на 49 ₽. В описании доставка по полной оплате."
+    },
+    {
+      "id": "8659204934",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Не хватает видеокарты, памяти и накопителя."
+    },
+    {
+      "id": "8618641248",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Продаются плата, процессор и память."
+    },
+    {
+      "id": "8684960980",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Не указана готовая система охлаждения, отсутствует видеокарта. Комплектность не подтверждена."
+    },
+    {
+      "id": "8631102285",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Монитор включён. Заявлена исправность. Почтой России не отправляет."
+    },
+    {
+      "id": "8529565222",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Диск не указан. В параметрах HD 6870 1 ГБ, в описании HD 6800 4 ГБ."
+    },
+    {
+      "id": "8702832845",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Полный ПК, скромный диск и высокая цена для этого CPU."
+    },
+    {
+      "id": "8497899756",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Три диска. Суммарные 820 ГБ соответствуют примерно 764 ГиБ. Проверить SMART."
+    },
+    {
+      "id": "8704823096",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Память 2×4 ГБ. Уточнить состояние дисков и БП."
+    },
+    {
+      "id": "8500281580",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Нет подтверждения диска. В описании R5, в параметрах R7 240."
+    },
+    {
+      "id": "8568714518",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": false,
+      "evidence": "Без доставки!",
+      "costs": null,
+      "resolved": true,
+      "note": "В описании i5-9400F, в параметрах i5-9400. Только осмотр на месте, продавец прямо исключает доставку."
+    },
+    {
+      "id": "8580527050",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Без памяти и диска 12 000 ₽. За 8 ГБ и SSD 256 нужно 18 000 ₽ всего. Несогласованные названия процессоров."
+    },
+    {
+      "id": "8568311038",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Без памяти и диска 11 000 ₽. 8 ГБ + HDD 320 дают 15 000 ₽, с SSD 256 получается 17 000 ₽. Полная цена отдельного готового лота не подтверждена."
+    },
+    {
+      "id": "8550579811",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Вместо системника в описании CD-RW."
+    },
+    {
+      "id": "8550186345",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Накопитель не подтверждён."
+    },
+    {
+      "id": "8598748509",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Последствия неудачной перепайки BIOS, неполный комплект."
+    },
+    {
+      "id": "8641958380",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Только наличными. Внешний БП, следы эксплуатации."
+    },
+    {
+      "id": "8644847217",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Нужна проверка исправности и состава перед покупкой."
+    },
+    {
+      "id": "8526098923",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Первая конфигурация из нескольких в объявлении. Сверить наличие."
+    },
+    {
+      "id": "8703210776",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Накопитель нужно добавить."
+    },
+    {
+      "id": "8488109674",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "active": true,
+      "verified": false,
+      "direct": null,
+      "evidence": null,
+      "costs": null,
+      "resolved": true,
+      "note": "Продавец заявляет проверку SMART. Уточнить способ подключения NVMe."
     }
   ],
   "announced": [
@@ -1714,13 +2014,193 @@
       "receipt": "38fd389a-288a-44c7-9081-492adaab75a1",
       "at": "2026-12-27T04:00:46.510Z",
       "seller": "seller-7608579196"
+    },
+    {
+      "id": "8376298908",
+      "name": "i3-10100",
+      "ram": 8,
+      "disk": "NVMe 256",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "comment": "Новый по описанию. Уточнить модель платы и расширение до 16 ГБ. ОС по договорённости.",
+      "price": 13000,
+      "at": "2026-12-29T06:54:27.841Z",
+      "group": "new-i3-10100-8-ssd256",
+      "seller": "seller-8376298908"
+    },
+    {
+      "id": "8415504948",
+      "name": "Dell OptiPlex 5060 i5-8500T",
+      "ram": 8,
+      "disk": "NVMe 256",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "comment": "Заявлен оригинальный БП 90 Вт. До лимита на расширение ОЗУ остаётся 1 000 ₽.",
+      "price": 14000,
+      "at": "2026-12-29T06:54:44.124Z",
+      "group": null,
+      "seller": "seller-8415504948"
+    },
+    {
+      "id": "8371997689",
+      "name": "i3-10100",
+      "ram": 8,
+      "disk": "M.2 256",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "comment": "Вновь прочитан. SSD M.2, интерфейс не уточнён. До лимита 551 ₽.",
+      "price": 14449,
+      "at": "2026-12-29T06:54:55.411Z",
+      "group": "new-i3-10100-8-ssd256",
+      "seller": "seller-8371997689"
+    },
+    {
+      "id": "8526046680",
+      "name": "Legion T530 Ryzen 5 2400G + RX 570",
+      "ram": 8,
+      "disk": "SSD 128 + HDD 932",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "comment": "Проверить БП, диски и цену расширения до 16 ГБ. До лимита 1 000 ₽.",
+      "price": 14000,
+      "at": "2026-12-29T06:55:03.777Z",
+      "group": null,
+      "seller": "seller-8526046680"
+    },
+    {
+      "id": "8551197503",
+      "name": "HP ProDesk 400 G4 SFF i5-7500",
+      "ram": 8,
+      "disk": "SSD 240",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "comment": "Samsung SSD. Царапины на крышке, проверка 14 дней, отправку согласовать.",
+      "price": 9990,
+      "at": "2026-12-29T06:55:23.197Z",
+      "group": null,
+      "seller": "seller-8551197503"
+    },
+    {
+      "id": "8456249641",
+      "name": "i3-8100",
+      "ram": 8,
+      "disk": "SSD 128",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "comment": "Заявлены новый SSD и БП 500 Вт, есть Wi-Fi. Уточнить модель БП.",
+      "price": 10000,
+      "at": "2026-12-29T06:55:32.976Z",
+      "group": null,
+      "seller": "seller-8456249641"
+    },
+    {
+      "id": "8551015442",
+      "name": "i5-6400T + GTX 560",
+      "ram": 32,
+      "disk": "SSD 120 + HDD 250",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "comment": "Цена снизилась на 49 ₽. Уточнить условия отправки.",
+      "price": 8950,
+      "at": "2026-12-29T06:55:50.189Z",
+      "group": null,
+      "seller": "seller-8551015442"
+    },
+    {
+      "id": "8631102285",
+      "name": "i5-6500",
+      "ram": 8,
+      "disk": "SSD 512 + HDD 512",
+      "comment": "Монитор включён. Заявлена исправность. Почтой России не отправляет.",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "price": 8000,
+      "at": "2026-12-29T06:56:28.650Z",
+      "group": null,
+      "seller": null
+    },
+    {
+      "id": "8702832845",
+      "name": "i5-4570 + GTX 1050 Ti",
+      "ram": 16,
+      "disk": "SSD 120",
+      "comment": "Полный ПК, скромный диск и высокая цена для этого CPU.",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "price": 14900,
+      "at": "2026-12-29T06:56:47.118Z",
+      "group": null,
+      "seller": null
+    },
+    {
+      "id": "8497899756",
+      "name": "Ryzen 3 3200G",
+      "ram": 16,
+      "disk": "SSD 120 + HDD 500 + 200",
+      "comment": "Три диска. Суммарные 820 ГБ соответствуют примерно 764 ГиБ. Проверить SMART.",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "price": 15000,
+      "at": "2026-12-29T06:56:55.216Z",
+      "group": null,
+      "seller": null
+    },
+    {
+      "id": "8704823096",
+      "name": "Acer i3-8100 + GT 210",
+      "ram": 8,
+      "disk": "SSD 120 + HDD 1000",
+      "comment": "Память 2×4 ГБ. Уточнить состояние дисков и БП.",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "price": 8500,
+      "at": "2026-12-29T06:57:08.583Z",
+      "group": null,
+      "seller": null
+    },
+    {
+      "id": "8641958380",
+      "name": "Intel Atom 330",
+      "ram": 4,
+      "disk": "SATA 160",
+      "comment": "Только наличными. Внешний БП, следы эксплуатации.",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "price": 2200,
+      "at": "2026-12-29T06:58:29.470Z",
+      "group": null,
+      "seller": null
+    },
+    {
+      "id": "8644847217",
+      "name": "Lenovo Edge72 i5-3475S",
+      "ram": 3,
+      "disk": "SSD 180",
+      "comment": "Нужна проверка исправности и состава перед покупкой.",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "price": 2750,
+      "at": "2026-12-29T06:58:38.606Z",
+      "group": null,
+      "seller": null
+    },
+    {
+      "id": "8526098923",
+      "name": "i3-3220 + GT 230",
+      "ram": 8,
+      "disk": "HDD 500",
+      "comment": "Первая конфигурация из нескольких в объявлении. Сверить наличие.",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "price": 3200,
+      "at": "2026-12-29T06:58:46.777Z",
+      "group": null,
+      "seller": null
+    },
+    {
+      "id": "8488109674",
+      "name": "i5-4670",
+      "ram": 16,
+      "disk": "NVMe 128 + HDD 500",
+      "comment": "Продавец заявляет проверку SMART. Уточнить способ подключения NVMe.",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "price": 5500,
+      "at": "2026-12-29T06:59:06.129Z",
+      "group": null,
+      "seller": null
     }
   ],
   "scan_count": 200,
   "registry": "../подбор авито расширение/WORK_РЕЕСТР_ОБЪЯВЛЕНИЙ.json",
-  "notes": "**27 декабря 2026, 09:01:13 UTC+5.** Закрыта очередь `38fd389a-288a-44c7-9081-492adaab75a1` по выдаче `a2622568-24f5-481b-9373-951c2c317918`. Все 30 ссылок совпали по ID и порядку. Прочитано 28 карточек, из них 27 впервые и одна повторно. Цены всех 28 совпали с последними наблюдениями. Два ранее отобранных системника недоступны. Итого за день по двум очередям 53 прочитанных карточки и 7 недоступных, без пропусков. Реестр вырос со 123 до 150 подробных карточек, число уникальных объявлений осталось 666. Добавлены цены десяти новых конфигураций и одно повторное наблюдение.\n\n**История цен.** [AMD A6-7400K](https://www.avito.ru/sankt-peterburg/nastolnye_kompyutery/kompyuter_amd_a6_i_16_gb_4191780588) с 16 ГБ и HDD 500 ГБ за 3 800 ₽ стал самым дешёвым полным ПК в выборке. Прежний минимум был 5 000 ₽. Разница 1 200 ₽ (24%) относится к разным конфигурациям. [Athlon X4 840](https://www.avito.ru/angarsk/nastolnye_kompyutery/sistemnyy_blok_4yadra4_gb_ddr37770_1_gb320_gb_7990963102) стоит 4 999 ₽ за наличные и 5 999 ₽ переводом. Объём ОЗУ 4 ГБ, увеличение до 8 ГБ стоит ещё 700 ₽. [Lenovo i3-2130](https://www.avito.ru/ulyanovsk/nastolnye_kompyutery/lenovo_i3_8gb_gt430-1gb_ssd-120_7896733288) с 8 ГБ, SSD 120 и GT 430 занял место в десятке за 6 000 ₽. Данных для нового вывода о выгоде относительно сопоставимых предложений независимых продавцов нет.\n\n**Цены комплектов.** За [ПК из Челябинска](https://www.avito.ru/chelyabinsk/nastolnye_kompyutery/pk_na_ssd_c_22_dlya_gta5_na_fullhd_1_8404657538) с i3-2100, 8 ГБ, SSD 120 и HDD 160 просят 8 000 ₽ вместе с монитором 22″ и периферией. В прежнем заголовке упоминался монитор 24″ за 9 000 ₽. [FX-6300 за 6 990 ₽](https://www.avito.ru/nizhniy_novgorod/nastolnye_kompyutery/kompyuter_amd_8546876256) тоже продаётся с монитором. У [Xeon за 3 900 ₽](https://www.avito.ru/lyubertsy/nastolnye_kompyutery/super_xeon_x3430_16_gb_ssd_120gb_8533793221) в комплекте монитор и периферия, а обозначения CPU расходятся. Цены отдельных системников неизвестны.\n\n**Что нужно уточнить.** В [HP за 14 399 ₽](https://www.avito.ru/biysk/nastolnye_kompyutery/ryzen_3_5300ggtx_1060ssdhdd_4622147522) продавец указывает Ryzen 3 5300G, 8 ГБ (2×4), SSD 120 и HDD 500. В заголовке стоит GTX 1060, в описании и параметрах указана P106-100 с выводом через встроенную графику. Для платы [Erica3 87D6](https://support.hp.com/id-en/document/c06955259) HP указывает UDIMM, продавец пишет SO-DIMM. 5300G в перечне апгрейдов Erica3 отсутствует, при этом есть у [Erica6](https://support.hp.com/lv-en/document/c07093984). До фото платы и снимков CPU-Z и GPU-Z лот оставлен на проверку. У [Ryzen 3 3200G за 8 000 ₽](https://www.avito.ru/pokrov/nastolnye_kompyutery/domashniy_pk_8610371271) не указан накопитель. У [Xeon E5-2650 v2 за 8 000 ₽](https://www.avito.ru/habarovsk/nastolnye_kompyutery/sistemnyy_blok_8705753413) расходятся RX 550 и RX 560.\n\n**Следующий сбор.** [Системные блоки по всей России до 15 000 ₽](https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D?f=ASgBAgECAUS02xKMqY0DAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9). В 3.3.7 первый шаг `sort/title` остановлен с `CHANGED`. В 3.3.8 на этапе заполнения получен `MISSING` за 31 проверку. Выбор порядка не подтверждён, объявлений нет. [Осмотр 249d7803](sort-249d7803.json) раскрыл все пять вариантов. Активен «По умолчанию» (101), «По дате» (104) выключен. В осмотре нет объявлений. [Локальные проверки 3.3.9](web-hands-3.3.9-reviews.json) прошли. На Авито за 8 696 мс получено 37 проверок, в последнем снимке `NOT_VISIBLE`. Применение порядка не подтверждено. В [журнале](state.json) сохранена диагностика. Задание с автоматическим полным осмотром отозвано. **27 декабря в 12:37:40 UTC+5** получен [выборочный осмотр ee2f530c](sort-ee2f530c.json). Из 488 элементов ни один не относится к сортировке. Выгружены 439 вариантов из четырёх списков. Три исключения моделей соблюдены. В поле цены указано 15 000 ₽. Состояние «По дате» неизвестно. Для этой партии старый осмотр 249d7803 не подтверждает текущий порядок. После этого осмотра выдача задания была приостановлена. [Разбор](web-hands-3.3.10-rules.md#осмотр-ee2f530c). [Три технических проверки](web-hands-3.3.10-reviews.json) и [контроль правил](web-hands-3.3.10-rules.md) относятся к стенду. На Авито для текущего задания принято 0 из 200, доля новых не рассчитывается. Старт следующего прохода остаётся с третьей страницы, цель 200 уникальных ID. Далее самостоятельные замеры с первой. База не изменилась, 666 ID. В 3.3.11 [одно задание](https://github.com/MaksimUnimax/AVITO/blob/7d4150c8c99bc208299d511c4004b883eca9c551/market/system-units/scan.txt) включает осмотр с тремя исключениями и последующий выбор даты. [Проверка 3.3.11](web-hands-3.3.11-rules.md) выполнена локально.\n\n**Проверка 3.3.11 на Авито, 27 декабря.** В [диагностике 14e628a0](state.json) оба видимых элемента `sort/title` получили `LINK`. Это общий код для нескольких признаков ссылки у элемента или его предка. Конкретный признак для каждого неизвестен. Зафиксировано шесть наблюдений, попыток открытия и выбора не было. Состояние «По дате» неизвестно. В сводке осмотра три исключения моделей и четыре полностью прочитанных списка (15, 132, 145 и 147 вариантов). Полный отчёт фильтров ещё не получен. Принято 0 из 200, база 666 ID не изменилась. [Прежнее задание](https://github.com/MaksimUnimax/AVITO/blob/7d4150c8c99bc208299d511c4004b883eca9c551/market/system-units/scan.txt) отозвано до выяснения причины. Старт остаётся с третьей страницы.",
-  "last_full_check_receipt": "38fd389a-288a-44c7-9081-492adaab75a1",
-  "last_full_check_at": "2026-12-27T04:01:13.306Z",
+  "notes": "**29 декабря.** В разовом проходе с третьей страницы до шестой просмотрена 231 строка, 31 исключена по цене, дублей нет. Подтверждена сортировка по дате. В задании был только верхний предел 15 000 ₽. Из 200 объявлений 114 дешевле 8 000 ₽, в том числе четыре бесплатных. В новый диапазон попали 86 (43%). Новый замер с двумя границами ещё не проводился.\n\n29 декабря 2026 г., 11:59 UTC+5. Проверены все 30 ID в исходном порядке. Прочитано 27 карточек — 20 впервые и 7 повторно. Ещё три недоступны. Цену 8 000–15 000 ₽ показали 19 карточек, восемь дешевле оставлены в истории. Кнопка прямой покупки с доставкой не подтверждена ни для одного объявления. У i5-6400T цена снизилась с 8 999 до 8 950 ₽. У i3-3220 зафиксирована смена цены с 3 500 до 3 200 ₽, в объявлении несколько комплектаций. Это наблюдение вне нового диапазона. Осталось 0. [Итог по каждому ID](queue-2026-12-29.md). Реестр вырос с 666 до 866 ID, число подробных карточек со 150 до 170.\n\n**Следующий проход.** Очередь закрыта 30/30. Версия 3.3.17 в режиме «По дате» отклоняет строку «Цена от». Не выдавать команду с одним верхним пределом. Следующий замер с первой страницы при совместном подтверждении обеих границ и сортировки.",
+  "last_full_check_receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+  "last_full_check_at": "2026-12-29T06:59:06.182Z",
   "work_min_price": 8000,
   "work": [
     {
@@ -1728,23 +2208,15 @@
       "name": "i3-10100",
       "ram": 8,
       "disk": "NVMe 256",
-      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
       "comment": "Новый по описанию. Уточнить модель платы и расширение до 16 ГБ. ОС по договорённости."
-    },
-    {
-      "id": "8645482650",
-      "name": "i7-6700 + GTX 650",
-      "ram": 16,
-      "disk": "SSD 250 + HDD 500",
-      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
-      "comment": "Уже 16 ГБ DDR3. Проверить SMART обоих дисков и модель БП 500 Вт."
     },
     {
       "id": "8415504948",
       "name": "Dell OptiPlex 5060 i5-8500T",
       "ram": 8,
       "disk": "NVMe 256",
-      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
       "comment": "Заявлен оригинальный БП 90 Вт. До лимита на расширение ОЗУ остаётся 1 000 ₽."
     },
     {
@@ -1752,7 +2224,7 @@
       "name": "i3-10100",
       "ram": 8,
       "disk": "M.2 256",
-      "receipt": "38fd389a-288a-44c7-9081-492adaab75a1",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
       "comment": "Вновь прочитан. SSD M.2, интерфейс не уточнён. До лимита 551 ₽."
     },
     {
@@ -1760,873 +2232,246 @@
       "name": "Legion T530 Ryzen 5 2400G + RX 570",
       "ram": 8,
       "disk": "SSD 128 + HDD 932",
-      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
       "comment": "Проверить БП, диски и цену расширения до 16 ГБ. До лимита 1 000 ₽."
     },
     {
-      "id": "8587785334",
-      "name": "HP 280 G2 MT i5-6600K",
-      "ram": 8,
-      "disk": "SSD 480 + HDD 1000",
-      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
-      "comment": "В описании и параметрах разные номера платы. Память 2×4 ГБ, проверить слоты и диски."
+      "id": "8497899756",
+      "name": "Ryzen 3 3200G",
+      "ram": 16,
+      "disk": "SSD 120 + HDD 500 + 200",
+      "comment": "Три диска. Суммарные 820 ГБ соответствуют примерно 764 ГиБ. Проверить SMART.",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67"
     },
     {
       "id": "8551197503",
       "name": "HP ProDesk 400 G4 SFF i5-7500",
       "ram": 8,
       "disk": "SSD 240",
-      "receipt": "38fd389a-288a-44c7-9081-492adaab75a1",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
       "comment": "Samsung SSD. Царапины на крышке, проверка 14 дней, отправку согласовать."
+    },
+    {
+      "id": "8704823096",
+      "name": "Acer i3-8100 + GT 210",
+      "ram": 8,
+      "disk": "SSD 120 + HDD 1000",
+      "comment": "Память 2×4 ГБ. Уточнить состояние дисков и БП.",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67"
     },
     {
       "id": "8456249641",
       "name": "i3-8100",
       "ram": 8,
       "disk": "SSD 128",
-      "receipt": "38fd389a-288a-44c7-9081-492adaab75a1",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
       "comment": "Заявлены новый SSD и БП 500 Вт, есть Wi-Fi. Уточнить модель БП."
     },
     {
-      "id": "8497441196",
-      "name": "HP ProDesk 600 G2 i5-6500",
-      "ram": 16,
-      "disk": "SSD 256",
-      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
-      "comment": "Два экземпляра с царапинами. Цена за один. Согласовать состояние и отправку."
+      "id": "8631102285",
+      "name": "i5-6500",
+      "ram": 8,
+      "disk": "SSD 512 + HDD 512",
+      "comment": "Монитор включён. Заявлена исправность. Почтой России не отправляет.",
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67"
     },
     {
       "id": "8551015442",
       "name": "i5-6400T + GTX 560",
       "ram": 32,
       "disk": "SSD 120 + HDD 250",
-      "receipt": "2c6a1152-7730-4c6b-bcf7-259823cce99c",
-      "comment": "Много памяти при небольшом SSD. Уточнить условия полной оплаты и отправки."
+      "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+      "comment": "Цена снизилась на 49 ₽. Уточнить условия отправки."
     }
   ],
-  "work_notes": "Все десять карточек WORK прочитаны 27 декабря. Недоступны прежние №7 [i3-8100 с GT 1030 из Мытищ](https://www.avito.ru/mytischi/nastolnye_kompyutery/kompyuter_i3_8100_8gb_ddr4_256gb_ssd_gt1030_8613252153) и №8 [i5-7500 из Братска](https://www.avito.ru/bratsk/nastolnye_kompyutery/sistemnik_i5-75008gbssd128gbhdd500gb_8500617025). Причина неизвестна. Новые №7 и №8 имеют сопоставимые по [PassMark](https://www.cpubenchmark.net/compare/2910vs3103/Intel-i5-7500-vs-Intel-i3-8100) процессоры и по 8 ГБ памяти. У HP SSD 240 ГБ против 128 ГБ у i3-8100 при цене на 10 ₽ ниже. Первые шесть мест прежние. Эталон i7-8700 с 16 ГБ, SSD 480 и HDD 500 за 13 499 ₽ остаётся в архиве.",
+  "work_notes": "Выбыли прежние № 2, 6 и 9. Вошли Ryzen 3 3200G, Acer i3-8100 и i5-6500 с монитором. Эти места отражают сравнительный отбор по характеристикам, прямую покупку нужно подтвердить отдельно. Эталон в архиве — Lenovo IdeaCentre i7-8700, 16 ГБ, SSD 480 ГБ и HDD 500 ГБ за 13 499 ₽. Замена не подтверждена.",
   "next_scan": {
-    "status": "blocked_sort_title",
-    "issued_on": "2026-12-27",
+    "status": "awaiting_verified_price_range_and_sort",
+    "start": 1,
+    "category": "Системные блоки",
     "mode": "AVITO_UI",
     "region": "Вся Россия",
-    "category": "Системные блоки",
     "price_to": 15000,
-    "price_from": null,
-    "ram": null,
-    "query": null,
-    "brand": null,
-    "condition": "любое",
     "target": 200,
-    "quantity_mode": "exact",
+    "history_exclusion": false,
     "paginate": true,
-    "source_url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D?f=ASgBAgECAUS02xKMqY0DAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9",
-    "clean_category_url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D",
-    "source_catalog": "подбор авито расширение/WEB_HANDS_КАТАЛОГ_ФИЛЬТРОВ_СИСТЕМНЫЕ_БЛОКИ.md",
-    "command_file": "scan.txt",
-    "issued_for_version": "3.3.11",
-    "start": 3,
-    "previous_matching_report": "22",
-    "previous_matching_report_receipt": "a2622568-24f5-481b-9373-951c2c317918",
-    "baseline_unique": 666,
-    "baseline_details": 150,
-    "note": "В 3.3.11 два видимых элемента sort/title отклонены с LINK. Пункты меню и активный порядок не подтверждены. Команду не повторять. Сначала различить причину отказа для каждого элемента. Разовый старт со страницы 3 сохранён.",
     "sorted_by": "newest_first",
     "sort_verified": false,
-    "price_filter_source": "open_results",
-    "history_exclusion": false,
-    "purpose": "one_time_page_3",
-    "previous_diagnostic": {
-      "category": "Системные блоки",
-      "fields": [],
-      "message": "Форма или кнопка сортировки не готова.",
-      "readiness": {
-        "attempts": 37,
-        "code": "MISSING",
-        "documentState": "complete",
-        "elapsedMs": 8696,
-        "marker": "sort/title",
-        "operation": "snapshot",
-        "submissions": 0,
-        "submitAttempts": 0,
-        "tabState": "complete",
-        "writeAttempts": 0,
-        "writes": 0
-      },
-      "reason": "SORT",
-      "requestedMarkers": [
-        "price-to/input",
-        "sort/title",
-        "sort/custom-option(104)"
-      ],
-      "samples": [],
-      "sortCheck": {
-        "count": 0,
-        "operation": "snapshot",
-        "orderParam": "MISSING",
-        "title": "NOT_VISIBLE"
-      },
-      "sortProof": "UNCONFIRMED",
-      "stage": "fill",
-      "version": "3.3.9"
-    },
-    "sort_form": {
-      "status": "inspected",
-      "mode": "INSPECT_FILTERS",
-      "list_receipt": "e6a7de9c-1fb4-460f-8b3c-c681052623bf",
-      "incomplete_receipt": "130d8362-44f0-4dec-a52a-3a1c53e9fce3",
-      "key": "sort",
-      "exclude": [
-        "params[160625]",
-        "params[160635]",
-        "params[163309]",
-        "params[166689]",
-        "params[119056]",
-        "params[159587]",
-        "params[159578]"
-      ],
-      "expected_label": "По дате",
-      "receipt": "249d7803-471e-4682-a413-aa55a5bbcc0c",
-      "file": "sort-249d7803.json",
-      "when": "2026-12-27T05:16:16.254Z",
-      "marker": "sort/custom-option(104)",
-      "optionCount": 5,
-      "checked": false,
-      "selection": "sort/custom-option(101)",
-      "complete": true,
-      "scope": "targeted"
-    },
-    "diagnostic": {
-      "catalogCheck": {
-        "complete": false,
-        "controls": 488,
-        "excluded": [
-          {
-            "key": "params[160635]",
-            "label": "Модель процессора"
-          },
-          {
-            "key": "params[166689]",
-            "label": "Видеокарта"
-          },
-          {
-            "key": "params[159578]",
-            "label": "Модель материнской платы"
-          }
-        ],
-        "fields": [
-          {
-            "complete": true,
-            "kind": "multiselect",
-            "label": "Производитель процессора",
-            "marker": "params[160625]/multiselect-outline-input/input",
-            "optionCount": 15,
-            "reason": ""
-          },
-          {
-            "complete": true,
-            "kind": "multiselect",
-            "label": "Объем оперативной памяти",
-            "marker": "params[163309]/multiselect-outline-input/input",
-            "optionCount": 132,
-            "reason": ""
-          },
-          {
-            "complete": true,
-            "kind": "multiselect",
-            "label": "Производитель видеокарты",
-            "marker": "params[119056]/multiselect-outline-input/input",
-            "optionCount": 145,
-            "reason": ""
-          },
-          {
-            "complete": true,
-            "kind": "multiselect",
-            "label": "Производитель материнской платы",
-            "marker": "params[159587]/multiselect-outline-input/input",
-            "optionCount": 147,
-            "reason": ""
-          }
-        ],
-        "indexed": 23,
-        "initialChecked": "",
-        "issues": [
-          {
-            "key": "sort",
-            "label": "Сортировка",
-            "reason": "LINK"
-          }
-        ],
-        "receipt": "14e628a0-0701-48b9-be06-d5c7a3decdcf",
-        "sortInfo": {
-          "candidates": 2,
-          "cause": "LINK",
-          "count": 0,
-          "initial": "LINK",
-          "rejected": {
-            "LINK": 2
-          },
-          "title": "LINK"
-        }
-      },
-      "category": "Системные блоки",
-      "fields": [],
-      "message": "Осмотр не подтвердил сортировку. LINK",
-      "readiness": {
-        "attempts": 1,
-        "code": "READY",
-        "documentState": "",
-        "elapsedMs": 235,
-        "operation": "catalogSnapshot",
-        "submissions": 0,
-        "submitAttempts": 0,
-        "tabState": "complete",
-        "writeAttempts": 0,
-        "writes": 0
-      },
-      "reason": "SORT",
-      "requestedMarkers": [
-        "price-to/input",
-        "sort/title",
-        "sort/custom-option(104)"
-      ],
-      "samples": [],
-      "sortCheck": {
-        "actions": {
-          "choiceAttempts": 0,
-          "chosen": 0,
-          "openAttempts": 0,
-          "opened": 0
-        },
-        "candidates": 2,
-        "cause": "LINK",
-        "causes": {
-          "LINK": 6
-        },
-        "count": 0,
-        "initial": "LINK",
-        "operation": "catalogSnapshot",
-        "orderParam": "MISSING",
-        "rejected": {
-          "LINK": 2
-        },
-        "title": "LINK"
-      },
-      "sortProof": "UNCONFIRMED",
-      "stage": "fill",
-      "version": "3.3.11"
-    },
-    "diagnostics": [
-      {
-        "version": "3.3.7",
-        "stage": "fill",
-        "step": 1,
-        "marker": "sort/title",
-        "reason": "CHANGED",
-        "operation": "click",
-        "attempts": 1,
-        "elapsedMs": 90,
-        "receipt": null,
-        "accepted": 0,
-        "sort_verified": false
-      },
-      {
-        "category": "Системные блоки",
-        "fields": [],
-        "message": "Форма или кнопка сортировки не готова.",
-        "readiness": {
-          "attempts": 31,
-          "code": "MISSING",
-          "documentState": "complete",
-          "elapsedMs": 8652,
-          "marker": "sort/title",
-          "operation": "snapshot",
-          "submissions": 0,
-          "submitAttempts": 0,
-          "tabState": "complete",
-          "writeAttempts": 0,
-          "writes": 0
-        },
-        "reason": "SORT",
-        "requestedMarkers": [
-          "price-to/input",
-          "sort/title"
-        ],
-        "samples": [],
-        "sortProof": "UNCONFIRMED",
-        "stage": "fill",
-        "version": "3.3.8"
-      },
-      {
-        "category": "Системные блоки",
-        "fields": [],
-        "message": "Форма или кнопка сортировки не готова.",
-        "readiness": {
-          "attempts": 37,
-          "code": "MISSING",
-          "documentState": "complete",
-          "elapsedMs": 8696,
-          "marker": "sort/title",
-          "operation": "snapshot",
-          "submissions": 0,
-          "submitAttempts": 0,
-          "tabState": "complete",
-          "writeAttempts": 0,
-          "writes": 0
-        },
-        "reason": "SORT",
-        "requestedMarkers": [
-          "price-to/input",
-          "sort/title",
-          "sort/custom-option(104)"
-        ],
-        "samples": [],
-        "sortCheck": {
-          "count": 0,
-          "operation": "snapshot",
-          "orderParam": "MISSING",
-          "title": "NOT_VISIBLE"
-        },
-        "sortProof": "UNCONFIRMED",
-        "stage": "fill",
-        "version": "3.3.9"
-      },
-      {
-        "catalogCheck": {
-          "complete": false,
-          "controls": 488,
-          "excluded": [
-            {
-              "key": "params[160635]",
-              "label": "Модель процессора"
-            },
-            {
-              "key": "params[166689]",
-              "label": "Видеокарта"
-            },
-            {
-              "key": "params[159578]",
-              "label": "Модель материнской платы"
-            }
-          ],
-          "fields": [
-            {
-              "complete": true,
-              "kind": "multiselect",
-              "label": "Производитель процессора",
-              "marker": "params[160625]/multiselect-outline-input/input",
-              "optionCount": 15,
-              "reason": ""
-            },
-            {
-              "complete": true,
-              "kind": "multiselect",
-              "label": "Объем оперативной памяти",
-              "marker": "params[163309]/multiselect-outline-input/input",
-              "optionCount": 132,
-              "reason": ""
-            },
-            {
-              "complete": true,
-              "kind": "multiselect",
-              "label": "Производитель видеокарты",
-              "marker": "params[119056]/multiselect-outline-input/input",
-              "optionCount": 145,
-              "reason": ""
-            },
-            {
-              "complete": true,
-              "kind": "multiselect",
-              "label": "Производитель материнской платы",
-              "marker": "params[159587]/multiselect-outline-input/input",
-              "optionCount": 147,
-              "reason": ""
-            }
-          ],
-          "indexed": 23,
-          "initialChecked": "",
-          "issues": [
-            {
-              "key": "sort",
-              "label": "Сортировка",
-              "reason": "LINK"
-            }
-          ],
-          "receipt": "14e628a0-0701-48b9-be06-d5c7a3decdcf",
-          "sortInfo": {
-            "candidates": 2,
-            "cause": "LINK",
-            "count": 0,
-            "initial": "LINK",
-            "rejected": {
-              "LINK": 2
-            },
-            "title": "LINK"
-          }
-        },
-        "category": "Системные блоки",
-        "fields": [],
-        "message": "Осмотр не подтвердил сортировку. LINK",
-        "readiness": {
-          "attempts": 1,
-          "code": "READY",
-          "documentState": "",
-          "elapsedMs": 235,
-          "operation": "catalogSnapshot",
-          "submissions": 0,
-          "submitAttempts": 0,
-          "tabState": "complete",
-          "writeAttempts": 0,
-          "writes": 0
-        },
-        "reason": "SORT",
-        "requestedMarkers": [
-          "price-to/input",
-          "sort/title",
-          "sort/custom-option(104)"
-        ],
-        "samples": [],
-        "sortCheck": {
-          "actions": {
-            "choiceAttempts": 0,
-            "chosen": 0,
-            "openAttempts": 0,
-            "opened": 0
-          },
-          "candidates": 2,
-          "cause": "LINK",
-          "causes": {
-            "LINK": 6
-          },
-          "count": 0,
-          "initial": "LINK",
-          "operation": "catalogSnapshot",
-          "orderParam": "MISSING",
-          "rejected": {
-            "LINK": 2
-          },
-          "title": "LINK"
-        },
-        "sortProof": "UNCONFIRMED",
-        "stage": "fill",
-        "version": "3.3.11"
-      }
-    ],
-    "inspection": {
-      "mode": "AVITO_UI",
-      "scope": "targeted",
-      "before_selection": true,
-      "receipt": "14e628a0-0701-48b9-be06-d5c7a3decdcf",
-      "exclude": [
-        "params[160635]",
-        "params[166689]",
-        "params[159578]"
-      ],
-      "partial_optional_allowed": true,
-      "reported_complete": false,
-      "sort_verified": false,
-      "accepted_listings": 0,
-      "command_sha256": "de12cb37b36825dfe785b18dd21d6e5a33dae82f98e03435539a25c8a15dafa0",
-      "source": "catalogCheck",
-      "full_receipt_received": false
-    },
-    "previous_full_scan_check": {
-      "archive": "WebHands-Avito-3.3.10.zip",
-      "sha256": "0dad78879798bfdb2c72af303ec6b7087a96578aee98639f0a78205909868780",
-      "parsed": {
-        "type": "form",
-        "category": "Системные блоки",
-        "quantity": 200,
-        "start": 3,
-        "paginate": true,
-        "minimum": false,
-        "kind": "search",
-        "sortDate": true,
-        "hi": 15000,
-        "sortMarker": "sort/custom-option(104)",
-        "fullCatalog": true
-      },
-      "live_verified": false,
-      "scenario": "Локальный прогон в Chromium и Qt WebEngine, 79 форм, 64 перехода, 17 прежних сценариев, 48 по дате, 58 по осмотру и 47 новых. Нет живой квитанции по 3.3.10.",
-      "review_file": "web-hands-3.3.10-reviews.json",
-      "rules_file": "web-hands-3.3.10-rules.md"
-    },
-    "local_check": {
-      "version": "3.3.11",
-      "live_verified": false,
-      "file": "web-hands-3.3.11-reviews.json"
-    },
-    "previous_targeted": {
-      "inspection": {
-        "scope": "targeted",
-        "exclude": [
-          "params[160635]",
-          "params[166689]",
-          "params[159578]"
-        ],
-        "before_selection": true,
-        "receipt": "ee2f530c-1cb5-445d-a607-0696df1facbd",
-        "partial_optional_allowed": true,
-        "mode": "INSPECT_FILTERS",
-        "when": "2026-12-27T07:37:40.625Z",
-        "file": "sort-ee2f530c.json",
-        "source_sha256": "118cbe9c3df57830923b177b20581ee94956f02afe8105ae1abe57157fac3471",
-        "command_sha256": "398c16d4df5af653fb5ad1623886ab79fc6d5ddc45d1dc726fc9f6a4bc858974",
-        "reported_complete": true,
-        "sort_verified": false,
-        "sort_controls": 0,
-        "sort_fields": 0,
-        "controls": 488,
-        "option_counts": {
-          "params[160625]": 15,
-          "params[163309]": 132,
-          "params[119056]": 145,
-          "params[159587]": 147
-        },
-        "price_to_input": "15 000",
-        "accepted_listings": 0,
-        "reason": "В отчёте нет поля сортировки и вариантов порядка. Причина отсутствия на сайте неизвестна."
-      },
-      "local_check": {
-        "archive": "WebHands-Avito-3.3.10.zip",
-        "sha256": "0dad78879798bfdb2c72af303ec6b7087a96578aee98639f0a78205909868780",
-        "live_verified": false,
-        "review_file": "web-hands-3.3.10-reviews.json",
-        "rules_file": "web-hands-3.3.10-rules.md",
-        "inspection_sha256": "398c16d4df5af653fb5ad1623886ab79fc6d5ddc45d1dc726fc9f6a4bc858974",
-        "scenario": "Без изменений архивов 3.3.10. На стенде в Chromium проверены выборочный осмотр, доставка его отчёта в чат и отдельная команда с маркером 104 без полного обхода. Ни один из трёх списков моделей не открывался. Результат на сайте не подтверждён."
-      },
-      "status": "blocked_sort_title",
-      "note": "Выборочный осмотр ee2f530c принят как диагностика. Сортировка не обнаружена в отчёте. Не повторять прежнюю команду. Цель остаётся прежней, разовый старт со страницы 3.",
-      "issued_for_version": "3.3.10"
-    }
+    "note": "Очередь закрыта 30/30. Версия 3.3.17 в режиме «По дате» отклоняет строку «Цена от». Не выдавать команду с одним верхним пределом. Следующий замер с первой страницы при совместном подтверждении обеих границ и сортировки.",
+    "price_from": 8000,
+    "command_file": null,
+    "issued_for_version": null
   },
   "current_queue": {
     "status": "completed",
-    "issued_on": "2026-12-27",
-    "based_on": "a2622568-24f5-481b-9373-951c2c317918",
-    "command_file": "check.txt",
+    "issued_on": "2026-12-29",
+    "based_on": "d933e26c-166c-4f42-9b34-489e86a2e5ec",
+    "command_file": null,
     "count": 30,
     "ids": [
-      "4622147522",
-      "8551197503",
-      "8404657538",
+      "8376298908",
+      "8645482650",
+      "8415504948",
       "8371997689",
-      "8613252153",
-      "8500617025",
-      "8639375059",
+      "8526046680",
+      "8587785334",
+      "8551197503",
       "8456249641",
-      "8642271629",
-      "8456527328",
-      "7859361226",
-      "8643167891",
-      "7934359022",
-      "8610371271",
-      "8611650354",
-      "8466022397",
-      "8705753413",
-      "8703011946",
-      "8298524839",
-      "4191780588",
-      "8533793221",
-      "8327339159",
-      "7990963102",
-      "8536156451",
-      "8612980281",
-      "8672697543",
-      "7896733288",
-      "8296987872",
-      "8546876256",
-      "7997587920"
+      "8497441196",
+      "8551015442",
+      "8659204934",
+      "8618641248",
+      "8684960980",
+      "8631102285",
+      "8529565222",
+      "8702832845",
+      "8497899756",
+      "8704823096",
+      "8500281580",
+      "8568714518",
+      "8580527050",
+      "8568311038",
+      "8550579811",
+      "8550186345",
+      "8598748509",
+      "8641958380",
+      "8644847217",
+      "8526098923",
+      "8703210776",
+      "8488109674"
     ],
     "daily_revalidate_ids": [
+      "8376298908",
+      "8645482650",
+      "8415504948",
       "8371997689",
+      "8526046680",
+      "8587785334",
+      "8551197503",
+      "8456249641",
+      "8497441196",
+      "8551015442"
+    ],
+    "selected_ids": [
+      "8659204934",
+      "8618641248",
+      "8684960980",
+      "8631102285",
+      "8529565222",
+      "8702832845",
+      "8497899756",
+      "8704823096",
+      "8500281580",
+      "8568714518",
+      "8580527050",
+      "8568311038",
+      "8550579811",
+      "8550186345",
+      "8598748509",
+      "8641958380",
+      "8644847217",
+      "8526098923",
+      "8703210776",
+      "8488109674"
+    ],
+    "selected_reasons": {
+      "8659204934": "i3-12100F. Проверить графику и наличие полного ПК за 15 000 ₽.",
+      "8618641248": "Спорное название процессора «Ryzen 6 3600X». Проверить точную модель, графику, накопитель, БП и комплектность.",
+      "8684960980": "i7-7700K. Уточнить, целый ли ПК, объём памяти и состояние.",
+      "8631102285": "i5-6500 с двумя дисками за 8 000 ₽. Сверить диски, память и итоговую цену.",
+      "8529565222": "i3-9100F за 8 000 ₽. Уточнить наличие видеокарты, ОЗУ и SSD.",
+      "8702832845": "i5 и 16 ГБ с SSD. Нужны поколение CPU и точный состав.",
+      "8497899756": "Ryzen 3 3200G и 16 ГБ. Сверить диски, плату и состояние.",
+      "8704823096": "i3-8100 за 8 500 ₽. Сравнить память и диск с текущим i3-8100.",
+      "8500281580": "Lenovo Ryzen. Сверить процессор, ОЗУ, SSD и состояние.",
+      "8568714518": "i5 с 16 ГБ и монитором. Уточнить модель и цену комплекта.",
+      "8580527050": "HP i5-7500T. Выяснить базовый объём ОЗУ и накопитель за 12 000 ₽.",
+      "8568311038": "Lenovo i5-6600T. Проверить память, SSD и БП.",
+      "8550579811": "Заявлен рабочий системник за 760 ₽. Уточнить цену, состояние и комплектность.",
+      "8550186345": "Acer AX3812 за 1 000 ₽. Проверить, целый ли компьютер, работает ли он.",
+      "8598748509": "Lenovo M715s за 1 700 ₽. Сверить, что входит в комплект, и наличие диска.",
+      "8641958380": "4/160 за 2 200 ₽. Уточнить CPU и комплектность.",
+      "8644847217": "ThinkCentre Edge72 за 2 750 ₽. Проверить платформу, диск и память.",
+      "8526098923": "i3 с 8 ГБ и диском 500 ГБ за 3 500 ₽. Уточнить модель CPU и цену.",
+      "8703210776": "HP i5-4570 за 4 500 ₽. Уточнить диск, ОЗУ и комплектность.",
+      "8488109674": "i5-4670 и 16 ГБ за 5 500 ₽. Проверить заявленные накопители и итоговую цену."
+    },
+    "unavailable_excluded": [
       "8613252153",
       "8500617025"
     ],
-    "selected_ids": [
-      "4622147522",
-      "8551197503",
-      "8404657538",
-      "8639375059",
-      "8456249641",
-      "8642271629",
-      "8456527328",
-      "7859361226",
-      "8643167891",
-      "7934359022",
-      "8610371271",
-      "8611650354",
-      "8466022397",
-      "8705753413",
-      "8703011946",
-      "8298524839",
-      "4191780588",
-      "8533793221",
-      "8327339159",
-      "7990963102",
-      "8536156451",
-      "8612980281",
-      "8672697543",
-      "7896733288",
-      "8296987872",
-      "8546876256",
-      "7997587920"
-    ],
-    "selected_reasons": {
-      "4191780588": "AMD A6 с заявленными 16 ГБ за 3 800 ₽. Для истории цен проверить точную модель и комплектность.",
-      "8672697543": "Codegen за 6 000 ₽. Уточнить CPU, объём памяти и состояние SSD 120.",
-      "8546876256": "Цена AMD выросла с 6 900 до 6 990 ₽. Проверить процессор и комплект на границе рыночной десятки.",
-      "8612980281": "i5-3570, GTX 750, 8 ГБ и 1 ТБ за 6 500 ₽. Проверить состояние и цену готового системника.",
-      "8643167891": "ПК с RX 470 за 10 000 ₽. Ключевыми остаются CPU, память, диски и состояние.",
-      "4622147522": "Ryzen 3 5300G, GTX 1060, SSD и HDD за 14 399 ₽. Проверить CPU, ОЗУ, размеры дисков, состояние и итоговую цену. До лимита 601 ₽.",
-      "8327339159": "Компьютер за 4 500 ₽. Возможный минимум рынка, данных о комплекте нет.",
-      "7934359022": "ПК для работы и игр за 12 000 ₽. В заголовке нет конфигурации.",
-      "7859361226": "i5 с 8 ГБ и GTX 660 за 12 500 ₽. Проверить поколение CPU и наличие SSD.",
-      "8642271629": "Xeon за 14 000 ₽. Нужны точная модель, память, диск и сведения о состоянии.",
-      "8610371271": "Домашний ПК за 8 000 ₽. Проверить готовность к работе и характеристики на нижней границе WORK.",
-      "8536156451": "i5-4590, 8 ГБ, 500 ГБ за 5 999 ₽. Проверить накопитель и полный комплект.",
-      "7990963102": "Четыре ядра, 4 ГБ, HD 7770, 320 ГБ за 4 999 ₽. Подтвердить CPU, тип накопителя и состояние.",
-      "8611650354": "Игровой ПК за 11 500 ₽. Нет данных о процессоре и памяти.",
-      "8456249641": "i3-8100, 8 ГБ DDR4 и SSD 128 за 10 000 ₽. Проверить платформу, возможность расширения и цену готового ПК.",
-      "8466022397": "Системник в сборе за 11 300 ₽. Проверить CPU, RAM, SSD и комплектность.",
-      "8456527328": "i5 за 10 500 ₽. Поколение, ОЗУ и SSD не раскрыты.",
-      "8296987872": "ПК для учёбы за 6 500 ₽. Может войти в рыночную десятку, неизвестен состав.",
-      "7997587920": "Ретро-ПК за 4 000 ₽. Проверить, продают ли целый работающий ПК за указанную сумму. Только история цен.",
-      "8533793221": "Xeon X3430, 16 ГБ, SSD 120 за 3 900 ₽. Проверить готовность ПК и наличие видеовыхода. Только рынок.",
-      "8705753413": "Системный блок за 8 000 ₽. Проверить конфигурацию и работоспособность.",
-      "8551197503": "HP ProDesk i5-7500, 8/240 за 9 990 ₽. Сопоставить тип диска, плату, состояние и комплект с позицией WORK №8.",
-      "8404657538": "Цена 9 000 → 8 000 ₽. Тот же ID, в заголовке теперь 22″ вместо 24″. Проверить состав набора, CPU, память, диск и отдельную цену ПК.",
-      "8703011946": "DEXP за 13 207 ₽. Уточнить процессор, ОЗУ, накопители и комплектацию.",
-      "7896733288": "Lenovo i3, 8 ГБ, GT 430, SSD 120 за 6 000 ₽. Проверить поколение и комплектность.",
-      "8298524839": "Игровой ПК за 11 050 ₽. Неизвестны CPU, память и накопители.",
-      "8639375059": "i3-8100, 8 ГБ и 1 ТБ за 9 500 ₽. Проверить тип накопителя, наличие SSD и итоговую цену.",
-      "8371997689": "WORK №4 из резерва за 25.12. Обновить наличие, цену, комплектацию и прямую доставку.",
-      "8613252153": "WORK №7 из резерва за 25.12. Обновить наличие, цену, комплектацию и прямую доставку.",
-      "8500617025": "WORK №8 из резерва за 25.12. Обновить наличие, цену, комплектацию и прямую доставку."
-    },
-    "deferred": [
-      {
-        "id": "8502766725",
-        "title": "Компьютер без блока питания",
-        "price": 3000,
-        "reason": "Заявлено отсутствие блока питания. Не подходит как готовый ПК."
-      },
-      {
-        "id": "3102758277",
-        "title": "Компьютер + Монитор i3 /8 GB / SSD",
-        "price": 10000,
-        "reason": "Набор с монитором. Уточнить поколение i3 и отдельную цену позднее."
-      },
-      {
-        "id": "8703269682",
-        "title": "Игровой пк на i3-6100 и GTX 960, 8гб DDR4",
-        "price": 12500,
-        "reason": "i3-6100 с 8 ГБ за 12 500 ₽ не превосходит текущих лидеров."
-      },
-      {
-        "id": "7934337187",
-        "title": "Компьютер AMD с монитором Samsung",
-        "price": 6500,
-        "reason": "Комплект с монитором без отдельной цены системного блока в заголовке."
-      },
-      {
-        "id": "8485710566",
-        "title": "Пк для пвз и учебы (i3\\8\\256 ssd)",
-        "price": 15000,
-        "reason": "i3 без поколения, 8/256 за весь бюджет. Резерв."
-      },
-      {
-        "id": "3190058247",
-        "title": "Компьютер Системный блок бу intel",
-        "price": 7823,
-        "reason": "Выше порога рыночной десятки и ниже WORK, CPU не указан."
-      },
-      {
-        "id": "8316748590",
-        "title": "Компьютер FX4300, SSD 240 гб, Windows 10",
-        "price": 10000,
-        "reason": "FX-4300 за 10 000 ₽ уступает действующим кандидатам по критериям WORK."
-      },
-      {
-        "id": "8358517397",
-        "title": "Пк Lenovo M920S SFF i5-8500 под сборку / Доставка",
-        "price": 10000,
-        "reason": "По прежней карточке отдельно нужны память и диск. Цена осталась прежней."
-      },
-      {
-        "id": "4240838590",
-        "title": "Компьютер, i5-2400, ssd",
-        "price": 7990,
-        "reason": "Ниже WORK и дороже десятой цены рынка."
-      },
-      {
-        "id": "8563742908",
-        "title": "Системный блок Intel Core i5-6400 с видеокартой",
-        "price": 10200,
-        "reason": "i5-6400 за 10 200 ₽. Резерв на фоне HP i5-6500 с 16 ГБ за 8 690 ₽."
-      },
-      {
-        "id": "8568316702",
-        "title": "Компьютер, полный комплект",
-        "price": 12000,
-        "reason": "Нужно установить точный состав набора и цену одного системника."
-      },
-      {
-        "id": "8581365777",
-        "title": "Системный блок с монитором",
-        "price": 10000,
-        "reason": "Неизвестны цена отдельно от монитора и конфигурация."
-      },
-      {
-        "id": "8527260246",
-        "title": "Комьютер x4 8ram R7-250 ssd hdd",
-        "price": 7500,
-        "reason": "7 500 ₽ вне рабочего диапазона и выше цены входа в рыночную десятку."
-      },
-      {
-        "id": "8519167427",
-        "title": "Мини пк HP ProDesk 400 G3 Mini Pentium 6 пок",
-        "price": 13695,
-        "reason": "Pentium за 13 695 ₽. Низкий приоритет для WORK."
-      },
-      {
-        "id": "8385898209",
-        "title": "Пк для учёбы и работы",
-        "price": 7500,
-        "reason": "7 500 ₽ вне рабочего диапазона и выше цены входа в рыночную десятку."
-      },
-      {
-        "id": "8504123729",
-        "title": "Системный блок intel i5-4460\\Gt 620\\DDR3 8GB\\SSD",
-        "price": 15000,
-        "reason": "i5-4460 с 8 ГБ по верхней границе бюджета. Низкий приоритет."
-      },
-      {
-        "id": "8565232407",
-        "title": "Hp elitedesk 800 G4 95 w mini",
-        "price": 14000,
-        "reason": "По прежней карточке нет RAM и диска. Цена 14 000 ₽ сохранилась."
-      },
-      {
-        "id": "8704809514",
-        "title": "Системный блок i5/8GB/SSD+HDD/GT1030",
-        "price": 7500,
-        "reason": "i5 с 8 ГБ за 7 500 ₽. Ниже WORK и выше цены входа в рыночную десятку. Сохранить в резерве."
-      },
-      {
-        "id": "8528184801",
-        "title": "Ретро пк Pentium III 1200",
-        "price": 7667,
-        "reason": "Ретро Pentium III за 7 667 ₽ вне обоих отборов."
-      },
-      {
-        "id": "8051612822",
-        "title": "Продам компьютер",
-        "price": 7000,
-        "reason": "7 000 ₽ вне WORK и на 10 ₽ выше десятой цены рынка. Резерв."
-      },
-      {
-        "id": "8566411523",
-        "title": "Компьютер на базе xeon E3-1245",
-        "price": 10000,
-        "reason": "Xeon E3-1245 за 10 000 ₽. Сверить версию процессора при следующей проверке резерва."
-      },
-      {
-        "id": "8471016472",
-        "title": "Компактный пк hp ProDesk 400 G4 miniPC",
-        "price": 12903,
-        "reason": "Ранее проверен i3-8100T 8/256. Цена по выдаче прежняя, 12 903 ₽. Остаётся в резерве."
-      },
-      {
-        "id": "8412155365",
-        "title": "Офис, игры FX 4300 x4, 8Gb, GT 710, 500Gb",
-        "price": 8499,
-        "reason": "FX-4300 за 8 499 ₽. Низкий приоритет по CPU и накопителю."
-      }
-    ],
-    "unavailable_excluded": [],
-    "read": 28,
+    "read": 27,
     "pending": 0,
+    "resolved": 30,
     "local_check": {
-      "archive": "WebHands-Avito-3.3.7.zip",
-      "sha256": "6847f90ff2bb933d2afcae36f95cedc9f54293a9021a1fbb1536ceb9d0e9a623",
+      "archive": "WebHands-Avito-3.3.17.zip",
+      "sha256": "0c02fd18ea57014c917639ec770cbb5672c05b95aa9979dcc251d686c7f01674",
       "type": "queue",
       "parsed_count": 30,
       "unique": 30,
       "order_matches": true,
       "live_verified": false
     },
-    "dashboard_validation": {
-      "day": "2026-12-27",
-      "pending": 0,
-      "market_top_count": 10,
-      "work_top_count": 10,
-      "buy_count": 0
-    },
-    "receipt": "38fd389a-288a-44c7-9081-492adaab75a1",
-    "reported_when": "2026-12-27T04:01:13.306Z",
-    "resolved": 30,
+    "receipt": "297092dd-c80d-4fb0-ad26-8894019edb67",
+    "reported_when": "2026-12-29T06:59:06.182Z",
     "first_detail_ids": [
-      "4622147522",
-      "8551197503",
-      "8404657538",
-      "8639375059",
-      "8456249641",
-      "8642271629",
-      "8456527328",
-      "7859361226",
-      "8643167891",
-      "7934359022",
-      "8610371271",
-      "8611650354",
-      "8466022397",
-      "8705753413",
-      "8703011946",
-      "8298524839",
-      "4191780588",
-      "8533793221",
-      "8327339159",
-      "7990963102",
-      "8536156451",
-      "8612980281",
-      "8672697543",
-      "7896733288",
-      "8296987872",
-      "8546876256",
-      "7997587920"
+      "8659204934",
+      "8618641248",
+      "8684960980",
+      "8631102285",
+      "8529565222",
+      "8702832845",
+      "8497899756",
+      "8704823096",
+      "8500281580",
+      "8568714518",
+      "8580527050",
+      "8568311038",
+      "8550579811",
+      "8550186345",
+      "8598748509",
+      "8641958380",
+      "8644847217",
+      "8526098923",
+      "8703210776",
+      "8488109674"
     ],
     "repeat_read_ids": [
-      "8371997689"
+      "8376298908",
+      "8415504948",
+      "8371997689",
+      "8526046680",
+      "8551197503",
+      "8456249641",
+      "8551015442"
     ],
     "unavailable_ids": [
-      "8613252153",
-      "8500617025"
+      "8645482650",
+      "8587785334",
+      "8497441196"
     ],
     "direct_confirmed": 0,
     "order_matches": true,
     "offer_ids": [
-      "8551197503",
+      "8376298908",
+      "8415504948",
       "8371997689",
-      "8639375059",
+      "8526046680",
+      "8551197503",
       "8456249641",
-      "8456527328",
-      "7859361226",
-      "8643167891",
-      "8298524839",
-      "4191780588",
-      "7990963102",
-      "7896733288"
+      "8551015442",
+      "8631102285",
+      "8702832845",
+      "8497899756",
+      "8704823096",
+      "8641958380",
+      "8644847217",
+      "8526098923",
+      "8488109674"
     ],
-    "live_verified": true,
-    "verification_scope": "Отчёт завершён. Все адреса, статусы и 28 цен сверены. Наличие кнопки покупки и версия расширения в отчёте не подтверждены.",
-    "issued_dashboard_validation": {
-      "day": "2026-12-27",
-      "pending": 30,
-      "market_top_count": 10,
-      "work_top_count": 10,
-      "buy_count": 0
-    }
+    "verification_scope": "Отчёт Web Hands. Подтверждение прямой покупки отсутствует.",
+    "verified_scope": "Прочитано 27. Недоступны 3. Прямая покупка не подтверждена.",
+    "results_file": "queue-2026-12-29.md"
   },
   "scan_history": [
     {
@@ -2840,6 +2685,530 @@
         "live_verified": false
       },
       "note": "Заменено до запуска по указанию владельца 27.12.2026. Старое задание на 50 не использовать."
+    },
+    {
+      "status": "blocked_sort_title",
+      "issued_on": "2026-12-27",
+      "mode": "AVITO_UI",
+      "region": "Вся Россия",
+      "category": "Системные блоки",
+      "price_to": 15000,
+      "price_from": null,
+      "ram": null,
+      "query": null,
+      "brand": null,
+      "condition": "любое",
+      "target": 200,
+      "quantity_mode": "exact",
+      "paginate": true,
+      "source_url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D?f=ASgBAgECAUS02xKMqY0DAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9",
+      "clean_category_url": "https://www.avito.ru/all/nastolnye_kompyutery/sistemnye_bloki-ASgBAgICAUS02xKMqY0D",
+      "source_catalog": "подбор авито расширение/WEB_HANDS_КАТАЛОГ_ФИЛЬТРОВ_СИСТЕМНЫЕ_БЛОКИ.md",
+      "command_file": "scan.txt",
+      "issued_for_version": "3.3.11",
+      "start": 3,
+      "previous_matching_report": "22",
+      "previous_matching_report_receipt": "a2622568-24f5-481b-9373-951c2c317918",
+      "baseline_unique": 666,
+      "baseline_details": 150,
+      "note": "В 3.3.11 два видимых элемента sort/title отклонены с LINK. Пункты меню и активный порядок не подтверждены. Команду не повторять. Сначала различить причину отказа для каждого элемента. Разовый старт со страницы 3 сохранён.",
+      "sorted_by": "newest_first",
+      "sort_verified": false,
+      "price_filter_source": "open_results",
+      "history_exclusion": false,
+      "purpose": "one_time_page_3",
+      "previous_diagnostic": {
+        "category": "Системные блоки",
+        "fields": [],
+        "message": "Форма или кнопка сортировки не готова.",
+        "readiness": {
+          "attempts": 37,
+          "code": "MISSING",
+          "documentState": "complete",
+          "elapsedMs": 8696,
+          "marker": "sort/title",
+          "operation": "snapshot",
+          "submissions": 0,
+          "submitAttempts": 0,
+          "tabState": "complete",
+          "writeAttempts": 0,
+          "writes": 0
+        },
+        "reason": "SORT",
+        "requestedMarkers": [
+          "price-to/input",
+          "sort/title",
+          "sort/custom-option(104)"
+        ],
+        "samples": [],
+        "sortCheck": {
+          "count": 0,
+          "operation": "snapshot",
+          "orderParam": "MISSING",
+          "title": "NOT_VISIBLE"
+        },
+        "sortProof": "UNCONFIRMED",
+        "stage": "fill",
+        "version": "3.3.9"
+      },
+      "sort_form": {
+        "status": "inspected",
+        "mode": "INSPECT_FILTERS",
+        "list_receipt": "e6a7de9c-1fb4-460f-8b3c-c681052623bf",
+        "incomplete_receipt": "130d8362-44f0-4dec-a52a-3a1c53e9fce3",
+        "key": "sort",
+        "exclude": [
+          "params[160625]",
+          "params[160635]",
+          "params[163309]",
+          "params[166689]",
+          "params[119056]",
+          "params[159587]",
+          "params[159578]"
+        ],
+        "expected_label": "По дате",
+        "receipt": "249d7803-471e-4682-a413-aa55a5bbcc0c",
+        "file": "sort-249d7803.json",
+        "when": "2026-12-27T05:16:16.254Z",
+        "marker": "sort/custom-option(104)",
+        "optionCount": 5,
+        "checked": false,
+        "selection": "sort/custom-option(101)",
+        "complete": true,
+        "scope": "targeted"
+      },
+      "diagnostic": {
+        "catalogCheck": {
+          "complete": false,
+          "controls": 488,
+          "excluded": [
+            {
+              "key": "params[160635]",
+              "label": "Модель процессора"
+            },
+            {
+              "key": "params[166689]",
+              "label": "Видеокарта"
+            },
+            {
+              "key": "params[159578]",
+              "label": "Модель материнской платы"
+            }
+          ],
+          "fields": [
+            {
+              "complete": true,
+              "kind": "multiselect",
+              "label": "Производитель процессора",
+              "marker": "params[160625]/multiselect-outline-input/input",
+              "optionCount": 15,
+              "reason": ""
+            },
+            {
+              "complete": true,
+              "kind": "multiselect",
+              "label": "Объем оперативной памяти",
+              "marker": "params[163309]/multiselect-outline-input/input",
+              "optionCount": 132,
+              "reason": ""
+            },
+            {
+              "complete": true,
+              "kind": "multiselect",
+              "label": "Производитель видеокарты",
+              "marker": "params[119056]/multiselect-outline-input/input",
+              "optionCount": 145,
+              "reason": ""
+            },
+            {
+              "complete": true,
+              "kind": "multiselect",
+              "label": "Производитель материнской платы",
+              "marker": "params[159587]/multiselect-outline-input/input",
+              "optionCount": 147,
+              "reason": ""
+            }
+          ],
+          "indexed": 23,
+          "initialChecked": "",
+          "issues": [
+            {
+              "key": "sort",
+              "label": "Сортировка",
+              "reason": "LINK"
+            }
+          ],
+          "receipt": "14e628a0-0701-48b9-be06-d5c7a3decdcf",
+          "sortInfo": {
+            "candidates": 2,
+            "cause": "LINK",
+            "count": 0,
+            "initial": "LINK",
+            "rejected": {
+              "LINK": 2
+            },
+            "title": "LINK"
+          }
+        },
+        "category": "Системные блоки",
+        "fields": [],
+        "message": "Осмотр не подтвердил сортировку. LINK",
+        "readiness": {
+          "attempts": 1,
+          "code": "READY",
+          "documentState": "",
+          "elapsedMs": 235,
+          "operation": "catalogSnapshot",
+          "submissions": 0,
+          "submitAttempts": 0,
+          "tabState": "complete",
+          "writeAttempts": 0,
+          "writes": 0
+        },
+        "reason": "SORT",
+        "requestedMarkers": [
+          "price-to/input",
+          "sort/title",
+          "sort/custom-option(104)"
+        ],
+        "samples": [],
+        "sortCheck": {
+          "actions": {
+            "choiceAttempts": 0,
+            "chosen": 0,
+            "openAttempts": 0,
+            "opened": 0
+          },
+          "candidates": 2,
+          "cause": "LINK",
+          "causes": {
+            "LINK": 6
+          },
+          "count": 0,
+          "initial": "LINK",
+          "operation": "catalogSnapshot",
+          "orderParam": "MISSING",
+          "rejected": {
+            "LINK": 2
+          },
+          "title": "LINK"
+        },
+        "sortProof": "UNCONFIRMED",
+        "stage": "fill",
+        "version": "3.3.11"
+      },
+      "diagnostics": [
+        {
+          "version": "3.3.7",
+          "stage": "fill",
+          "step": 1,
+          "marker": "sort/title",
+          "reason": "CHANGED",
+          "operation": "click",
+          "attempts": 1,
+          "elapsedMs": 90,
+          "receipt": null,
+          "accepted": 0,
+          "sort_verified": false
+        },
+        {
+          "category": "Системные блоки",
+          "fields": [],
+          "message": "Форма или кнопка сортировки не готова.",
+          "readiness": {
+            "attempts": 31,
+            "code": "MISSING",
+            "documentState": "complete",
+            "elapsedMs": 8652,
+            "marker": "sort/title",
+            "operation": "snapshot",
+            "submissions": 0,
+            "submitAttempts": 0,
+            "tabState": "complete",
+            "writeAttempts": 0,
+            "writes": 0
+          },
+          "reason": "SORT",
+          "requestedMarkers": [
+            "price-to/input",
+            "sort/title"
+          ],
+          "samples": [],
+          "sortProof": "UNCONFIRMED",
+          "stage": "fill",
+          "version": "3.3.8"
+        },
+        {
+          "category": "Системные блоки",
+          "fields": [],
+          "message": "Форма или кнопка сортировки не готова.",
+          "readiness": {
+            "attempts": 37,
+            "code": "MISSING",
+            "documentState": "complete",
+            "elapsedMs": 8696,
+            "marker": "sort/title",
+            "operation": "snapshot",
+            "submissions": 0,
+            "submitAttempts": 0,
+            "tabState": "complete",
+            "writeAttempts": 0,
+            "writes": 0
+          },
+          "reason": "SORT",
+          "requestedMarkers": [
+            "price-to/input",
+            "sort/title",
+            "sort/custom-option(104)"
+          ],
+          "samples": [],
+          "sortCheck": {
+            "count": 0,
+            "operation": "snapshot",
+            "orderParam": "MISSING",
+            "title": "NOT_VISIBLE"
+          },
+          "sortProof": "UNCONFIRMED",
+          "stage": "fill",
+          "version": "3.3.9"
+        },
+        {
+          "catalogCheck": {
+            "complete": false,
+            "controls": 488,
+            "excluded": [
+              {
+                "key": "params[160635]",
+                "label": "Модель процессора"
+              },
+              {
+                "key": "params[166689]",
+                "label": "Видеокарта"
+              },
+              {
+                "key": "params[159578]",
+                "label": "Модель материнской платы"
+              }
+            ],
+            "fields": [
+              {
+                "complete": true,
+                "kind": "multiselect",
+                "label": "Производитель процессора",
+                "marker": "params[160625]/multiselect-outline-input/input",
+                "optionCount": 15,
+                "reason": ""
+              },
+              {
+                "complete": true,
+                "kind": "multiselect",
+                "label": "Объем оперативной памяти",
+                "marker": "params[163309]/multiselect-outline-input/input",
+                "optionCount": 132,
+                "reason": ""
+              },
+              {
+                "complete": true,
+                "kind": "multiselect",
+                "label": "Производитель видеокарты",
+                "marker": "params[119056]/multiselect-outline-input/input",
+                "optionCount": 145,
+                "reason": ""
+              },
+              {
+                "complete": true,
+                "kind": "multiselect",
+                "label": "Производитель материнской платы",
+                "marker": "params[159587]/multiselect-outline-input/input",
+                "optionCount": 147,
+                "reason": ""
+              }
+            ],
+            "indexed": 23,
+            "initialChecked": "",
+            "issues": [
+              {
+                "key": "sort",
+                "label": "Сортировка",
+                "reason": "LINK"
+              }
+            ],
+            "receipt": "14e628a0-0701-48b9-be06-d5c7a3decdcf",
+            "sortInfo": {
+              "candidates": 2,
+              "cause": "LINK",
+              "count": 0,
+              "initial": "LINK",
+              "rejected": {
+                "LINK": 2
+              },
+              "title": "LINK"
+            }
+          },
+          "category": "Системные блоки",
+          "fields": [],
+          "message": "Осмотр не подтвердил сортировку. LINK",
+          "readiness": {
+            "attempts": 1,
+            "code": "READY",
+            "documentState": "",
+            "elapsedMs": 235,
+            "operation": "catalogSnapshot",
+            "submissions": 0,
+            "submitAttempts": 0,
+            "tabState": "complete",
+            "writeAttempts": 0,
+            "writes": 0
+          },
+          "reason": "SORT",
+          "requestedMarkers": [
+            "price-to/input",
+            "sort/title",
+            "sort/custom-option(104)"
+          ],
+          "samples": [],
+          "sortCheck": {
+            "actions": {
+              "choiceAttempts": 0,
+              "chosen": 0,
+              "openAttempts": 0,
+              "opened": 0
+            },
+            "candidates": 2,
+            "cause": "LINK",
+            "causes": {
+              "LINK": 6
+            },
+            "count": 0,
+            "initial": "LINK",
+            "operation": "catalogSnapshot",
+            "orderParam": "MISSING",
+            "rejected": {
+              "LINK": 2
+            },
+            "title": "LINK"
+          },
+          "sortProof": "UNCONFIRMED",
+          "stage": "fill",
+          "version": "3.3.11"
+        }
+      ],
+      "inspection": {
+        "mode": "AVITO_UI",
+        "scope": "targeted",
+        "before_selection": true,
+        "receipt": "14e628a0-0701-48b9-be06-d5c7a3decdcf",
+        "exclude": [
+          "params[160635]",
+          "params[166689]",
+          "params[159578]"
+        ],
+        "partial_optional_allowed": true,
+        "reported_complete": false,
+        "sort_verified": false,
+        "accepted_listings": 0,
+        "command_sha256": "de12cb37b36825dfe785b18dd21d6e5a33dae82f98e03435539a25c8a15dafa0",
+        "source": "catalogCheck",
+        "full_receipt_received": false
+      },
+      "previous_full_scan_check": {
+        "archive": "WebHands-Avito-3.3.10.zip",
+        "sha256": "0dad78879798bfdb2c72af303ec6b7087a96578aee98639f0a78205909868780",
+        "parsed": {
+          "type": "form",
+          "category": "Системные блоки",
+          "quantity": 200,
+          "start": 3,
+          "paginate": true,
+          "minimum": false,
+          "kind": "search",
+          "sortDate": true,
+          "hi": 15000,
+          "sortMarker": "sort/custom-option(104)",
+          "fullCatalog": true
+        },
+        "live_verified": false,
+        "scenario": "Локальный прогон в Chromium и Qt WebEngine, 79 форм, 64 перехода, 17 прежних сценариев, 48 по дате, 58 по осмотру и 47 новых. Нет живой квитанции по 3.3.10.",
+        "review_file": "web-hands-3.3.10-reviews.json",
+        "rules_file": "web-hands-3.3.10-rules.md"
+      },
+      "local_check": {
+        "version": "3.3.11",
+        "live_verified": false,
+        "file": "web-hands-3.3.11-reviews.json"
+      },
+      "previous_targeted": {
+        "inspection": {
+          "scope": "targeted",
+          "exclude": [
+            "params[160635]",
+            "params[166689]",
+            "params[159578]"
+          ],
+          "before_selection": true,
+          "receipt": "ee2f530c-1cb5-445d-a607-0696df1facbd",
+          "partial_optional_allowed": true,
+          "mode": "INSPECT_FILTERS",
+          "when": "2026-12-27T07:37:40.625Z",
+          "file": "sort-ee2f530c.json",
+          "source_sha256": "118cbe9c3df57830923b177b20581ee94956f02afe8105ae1abe57157fac3471",
+          "command_sha256": "398c16d4df5af653fb5ad1623886ab79fc6d5ddc45d1dc726fc9f6a4bc858974",
+          "reported_complete": true,
+          "sort_verified": false,
+          "sort_controls": 0,
+          "sort_fields": 0,
+          "controls": 488,
+          "option_counts": {
+            "params[160625]": 15,
+            "params[163309]": 132,
+            "params[119056]": 145,
+            "params[159587]": 147
+          },
+          "price_to_input": "15 000",
+          "accepted_listings": 0,
+          "reason": "В отчёте нет поля сортировки и вариантов порядка. Причина отсутствия на сайте неизвестна."
+        },
+        "local_check": {
+          "archive": "WebHands-Avito-3.3.10.zip",
+          "sha256": "0dad78879798bfdb2c72af303ec6b7087a96578aee98639f0a78205909868780",
+          "live_verified": false,
+          "review_file": "web-hands-3.3.10-reviews.json",
+          "rules_file": "web-hands-3.3.10-rules.md",
+          "inspection_sha256": "398c16d4df5af653fb5ad1623886ab79fc6d5ddc45d1dc726fc9f6a4bc858974",
+          "scenario": "Без изменений архивов 3.3.10. На стенде в Chromium проверены выборочный осмотр, доставка его отчёта в чат и отдельная команда с маркером 104 без полного обхода. Ни один из трёх списков моделей не открывался. Результат на сайте не подтверждён."
+        },
+        "status": "blocked_sort_title",
+        "note": "Выборочный осмотр ee2f530c принят как диагностика. Сортировка не обнаружена в отчёте. Не повторять прежнюю команду. Цель остаётся прежней, разовый старт со страницы 3.",
+        "issued_for_version": "3.3.10"
+      }
+    },
+    {
+      "status": "completed",
+      "receipt": "d933e26c-166c-4f42-9b34-489e86a2e5ec",
+      "reported_when": "2026-12-29T05:37:36.523Z",
+      "category": "Системные блоки",
+      "issued_for_version": "3.3.17",
+      "mode": "AVITO_UI",
+      "region": "Вся Россия",
+      "start": 3,
+      "price_to": 15000,
+      "last_page": 6,
+      "target": 200,
+      "sort_verified": true,
+      "scope_verified": true,
+      "purpose": "one_time_page_3",
+      "history_exclusion": false,
+      "baseline_unique": 666,
+      "baseline_details": 150,
+      "source_catalog": "148060dd-4752-4948-b0dd-bc0045cf07c0",
+      "inspection": "34e70437-d68f-4a95-b9c6-bd3d320c0fc3",
+      "new_ids": 200,
+      "known_ids": 0,
+      "price_from": 0,
+      "price_from_applied": false,
+      "within_8000_15000_count": 86,
+      "below_8000_count": 114,
+      "comparable": false
     }
   ],
   "queue_history": [
@@ -3108,6 +3477,333 @@
         "work_top_count": 10,
         "buy_count": 0
       }
+    },
+    {
+      "status": "completed",
+      "issued_on": "2026-12-27",
+      "based_on": "a2622568-24f5-481b-9373-951c2c317918",
+      "command_file": "check.txt",
+      "count": 30,
+      "ids": [
+        "4622147522",
+        "8551197503",
+        "8404657538",
+        "8371997689",
+        "8613252153",
+        "8500617025",
+        "8639375059",
+        "8456249641",
+        "8642271629",
+        "8456527328",
+        "7859361226",
+        "8643167891",
+        "7934359022",
+        "8610371271",
+        "8611650354",
+        "8466022397",
+        "8705753413",
+        "8703011946",
+        "8298524839",
+        "4191780588",
+        "8533793221",
+        "8327339159",
+        "7990963102",
+        "8536156451",
+        "8612980281",
+        "8672697543",
+        "7896733288",
+        "8296987872",
+        "8546876256",
+        "7997587920"
+      ],
+      "daily_revalidate_ids": [
+        "8371997689",
+        "8613252153",
+        "8500617025"
+      ],
+      "selected_ids": [
+        "4622147522",
+        "8551197503",
+        "8404657538",
+        "8639375059",
+        "8456249641",
+        "8642271629",
+        "8456527328",
+        "7859361226",
+        "8643167891",
+        "7934359022",
+        "8610371271",
+        "8611650354",
+        "8466022397",
+        "8705753413",
+        "8703011946",
+        "8298524839",
+        "4191780588",
+        "8533793221",
+        "8327339159",
+        "7990963102",
+        "8536156451",
+        "8612980281",
+        "8672697543",
+        "7896733288",
+        "8296987872",
+        "8546876256",
+        "7997587920"
+      ],
+      "selected_reasons": {
+        "4191780588": "AMD A6 с заявленными 16 ГБ за 3 800 ₽. Для истории цен проверить точную модель и комплектность.",
+        "8672697543": "Codegen за 6 000 ₽. Уточнить CPU, объём памяти и состояние SSD 120.",
+        "8546876256": "Цена AMD выросла с 6 900 до 6 990 ₽. Проверить процессор и комплект на границе рыночной десятки.",
+        "8612980281": "i5-3570, GTX 750, 8 ГБ и 1 ТБ за 6 500 ₽. Проверить состояние и цену готового системника.",
+        "8643167891": "ПК с RX 470 за 10 000 ₽. Ключевыми остаются CPU, память, диски и состояние.",
+        "4622147522": "Ryzen 3 5300G, GTX 1060, SSD и HDD за 14 399 ₽. Проверить CPU, ОЗУ, размеры дисков, состояние и итоговую цену. До лимита 601 ₽.",
+        "8327339159": "Компьютер за 4 500 ₽. Возможный минимум рынка, данных о комплекте нет.",
+        "7934359022": "ПК для работы и игр за 12 000 ₽. В заголовке нет конфигурации.",
+        "7859361226": "i5 с 8 ГБ и GTX 660 за 12 500 ₽. Проверить поколение CPU и наличие SSD.",
+        "8642271629": "Xeon за 14 000 ₽. Нужны точная модель, память, диск и сведения о состоянии.",
+        "8610371271": "Домашний ПК за 8 000 ₽. Проверить готовность к работе и характеристики на нижней границе WORK.",
+        "8536156451": "i5-4590, 8 ГБ, 500 ГБ за 5 999 ₽. Проверить накопитель и полный комплект.",
+        "7990963102": "Четыре ядра, 4 ГБ, HD 7770, 320 ГБ за 4 999 ₽. Подтвердить CPU, тип накопителя и состояние.",
+        "8611650354": "Игровой ПК за 11 500 ₽. Нет данных о процессоре и памяти.",
+        "8456249641": "i3-8100, 8 ГБ DDR4 и SSD 128 за 10 000 ₽. Проверить платформу, возможность расширения и цену готового ПК.",
+        "8466022397": "Системник в сборе за 11 300 ₽. Проверить CPU, RAM, SSD и комплектность.",
+        "8456527328": "i5 за 10 500 ₽. Поколение, ОЗУ и SSD не раскрыты.",
+        "8296987872": "ПК для учёбы за 6 500 ₽. Может войти в рыночную десятку, неизвестен состав.",
+        "7997587920": "Ретро-ПК за 4 000 ₽. Проверить, продают ли целый работающий ПК за указанную сумму. Только история цен.",
+        "8533793221": "Xeon X3430, 16 ГБ, SSD 120 за 3 900 ₽. Проверить готовность ПК и наличие видеовыхода. Только рынок.",
+        "8705753413": "Системный блок за 8 000 ₽. Проверить конфигурацию и работоспособность.",
+        "8551197503": "HP ProDesk i5-7500, 8/240 за 9 990 ₽. Сопоставить тип диска, плату, состояние и комплект с позицией WORK №8.",
+        "8404657538": "Цена 9 000 → 8 000 ₽. Тот же ID, в заголовке теперь 22″ вместо 24″. Проверить состав набора, CPU, память, диск и отдельную цену ПК.",
+        "8703011946": "DEXP за 13 207 ₽. Уточнить процессор, ОЗУ, накопители и комплектацию.",
+        "7896733288": "Lenovo i3, 8 ГБ, GT 430, SSD 120 за 6 000 ₽. Проверить поколение и комплектность.",
+        "8298524839": "Игровой ПК за 11 050 ₽. Неизвестны CPU, память и накопители.",
+        "8639375059": "i3-8100, 8 ГБ и 1 ТБ за 9 500 ₽. Проверить тип накопителя, наличие SSD и итоговую цену.",
+        "8371997689": "WORK №4 из резерва за 25.12. Обновить наличие, цену, комплектацию и прямую доставку.",
+        "8613252153": "WORK №7 из резерва за 25.12. Обновить наличие, цену, комплектацию и прямую доставку.",
+        "8500617025": "WORK №8 из резерва за 25.12. Обновить наличие, цену, комплектацию и прямую доставку."
+      },
+      "deferred": [
+        {
+          "id": "8502766725",
+          "title": "Компьютер без блока питания",
+          "price": 3000,
+          "reason": "Заявлено отсутствие блока питания. Не подходит как готовый ПК."
+        },
+        {
+          "id": "3102758277",
+          "title": "Компьютер + Монитор i3 /8 GB / SSD",
+          "price": 10000,
+          "reason": "Набор с монитором. Уточнить поколение i3 и отдельную цену позднее."
+        },
+        {
+          "id": "8703269682",
+          "title": "Игровой пк на i3-6100 и GTX 960, 8гб DDR4",
+          "price": 12500,
+          "reason": "i3-6100 с 8 ГБ за 12 500 ₽ не превосходит текущих лидеров."
+        },
+        {
+          "id": "7934337187",
+          "title": "Компьютер AMD с монитором Samsung",
+          "price": 6500,
+          "reason": "Комплект с монитором без отдельной цены системного блока в заголовке."
+        },
+        {
+          "id": "8485710566",
+          "title": "Пк для пвз и учебы (i3\\8\\256 ssd)",
+          "price": 15000,
+          "reason": "i3 без поколения, 8/256 за весь бюджет. Резерв."
+        },
+        {
+          "id": "3190058247",
+          "title": "Компьютер Системный блок бу intel",
+          "price": 7823,
+          "reason": "Выше порога рыночной десятки и ниже WORK, CPU не указан."
+        },
+        {
+          "id": "8316748590",
+          "title": "Компьютер FX4300, SSD 240 гб, Windows 10",
+          "price": 10000,
+          "reason": "FX-4300 за 10 000 ₽ уступает действующим кандидатам по критериям WORK."
+        },
+        {
+          "id": "8358517397",
+          "title": "Пк Lenovo M920S SFF i5-8500 под сборку / Доставка",
+          "price": 10000,
+          "reason": "По прежней карточке отдельно нужны память и диск. Цена осталась прежней."
+        },
+        {
+          "id": "4240838590",
+          "title": "Компьютер, i5-2400, ssd",
+          "price": 7990,
+          "reason": "Ниже WORK и дороже десятой цены рынка."
+        },
+        {
+          "id": "8563742908",
+          "title": "Системный блок Intel Core i5-6400 с видеокартой",
+          "price": 10200,
+          "reason": "i5-6400 за 10 200 ₽. Резерв на фоне HP i5-6500 с 16 ГБ за 8 690 ₽."
+        },
+        {
+          "id": "8568316702",
+          "title": "Компьютер, полный комплект",
+          "price": 12000,
+          "reason": "Нужно установить точный состав набора и цену одного системника."
+        },
+        {
+          "id": "8581365777",
+          "title": "Системный блок с монитором",
+          "price": 10000,
+          "reason": "Неизвестны цена отдельно от монитора и конфигурация."
+        },
+        {
+          "id": "8527260246",
+          "title": "Комьютер x4 8ram R7-250 ssd hdd",
+          "price": 7500,
+          "reason": "7 500 ₽ вне рабочего диапазона и выше цены входа в рыночную десятку."
+        },
+        {
+          "id": "8519167427",
+          "title": "Мини пк HP ProDesk 400 G3 Mini Pentium 6 пок",
+          "price": 13695,
+          "reason": "Pentium за 13 695 ₽. Низкий приоритет для WORK."
+        },
+        {
+          "id": "8385898209",
+          "title": "Пк для учёбы и работы",
+          "price": 7500,
+          "reason": "7 500 ₽ вне рабочего диапазона и выше цены входа в рыночную десятку."
+        },
+        {
+          "id": "8504123729",
+          "title": "Системный блок intel i5-4460\\Gt 620\\DDR3 8GB\\SSD",
+          "price": 15000,
+          "reason": "i5-4460 с 8 ГБ по верхней границе бюджета. Низкий приоритет."
+        },
+        {
+          "id": "8565232407",
+          "title": "Hp elitedesk 800 G4 95 w mini",
+          "price": 14000,
+          "reason": "По прежней карточке нет RAM и диска. Цена 14 000 ₽ сохранилась."
+        },
+        {
+          "id": "8704809514",
+          "title": "Системный блок i5/8GB/SSD+HDD/GT1030",
+          "price": 7500,
+          "reason": "i5 с 8 ГБ за 7 500 ₽. Ниже WORK и выше цены входа в рыночную десятку. Сохранить в резерве."
+        },
+        {
+          "id": "8528184801",
+          "title": "Ретро пк Pentium III 1200",
+          "price": 7667,
+          "reason": "Ретро Pentium III за 7 667 ₽ вне обоих отборов."
+        },
+        {
+          "id": "8051612822",
+          "title": "Продам компьютер",
+          "price": 7000,
+          "reason": "7 000 ₽ вне WORK и на 10 ₽ выше десятой цены рынка. Резерв."
+        },
+        {
+          "id": "8566411523",
+          "title": "Компьютер на базе xeon E3-1245",
+          "price": 10000,
+          "reason": "Xeon E3-1245 за 10 000 ₽. Сверить версию процессора при следующей проверке резерва."
+        },
+        {
+          "id": "8471016472",
+          "title": "Компактный пк hp ProDesk 400 G4 miniPC",
+          "price": 12903,
+          "reason": "Ранее проверен i3-8100T 8/256. Цена по выдаче прежняя, 12 903 ₽. Остаётся в резерве."
+        },
+        {
+          "id": "8412155365",
+          "title": "Офис, игры FX 4300 x4, 8Gb, GT 710, 500Gb",
+          "price": 8499,
+          "reason": "FX-4300 за 8 499 ₽. Низкий приоритет по CPU и накопителю."
+        }
+      ],
+      "unavailable_excluded": [],
+      "read": 28,
+      "pending": 0,
+      "local_check": {
+        "archive": "WebHands-Avito-3.3.7.zip",
+        "sha256": "6847f90ff2bb933d2afcae36f95cedc9f54293a9021a1fbb1536ceb9d0e9a623",
+        "type": "queue",
+        "parsed_count": 30,
+        "unique": 30,
+        "order_matches": true,
+        "live_verified": false
+      },
+      "dashboard_validation": {
+        "day": "2026-12-27",
+        "pending": 0,
+        "market_top_count": 10,
+        "work_top_count": 10,
+        "buy_count": 0
+      },
+      "receipt": "38fd389a-288a-44c7-9081-492adaab75a1",
+      "reported_when": "2026-12-27T04:01:13.306Z",
+      "resolved": 30,
+      "first_detail_ids": [
+        "4622147522",
+        "8551197503",
+        "8404657538",
+        "8639375059",
+        "8456249641",
+        "8642271629",
+        "8456527328",
+        "7859361226",
+        "8643167891",
+        "7934359022",
+        "8610371271",
+        "8611650354",
+        "8466022397",
+        "8705753413",
+        "8703011946",
+        "8298524839",
+        "4191780588",
+        "8533793221",
+        "8327339159",
+        "7990963102",
+        "8536156451",
+        "8612980281",
+        "8672697543",
+        "7896733288",
+        "8296987872",
+        "8546876256",
+        "7997587920"
+      ],
+      "repeat_read_ids": [
+        "8371997689"
+      ],
+      "unavailable_ids": [
+        "8613252153",
+        "8500617025"
+      ],
+      "direct_confirmed": 0,
+      "order_matches": true,
+      "offer_ids": [
+        "8551197503",
+        "8371997689",
+        "8639375059",
+        "8456249641",
+        "8456527328",
+        "7859361226",
+        "8643167891",
+        "8298524839",
+        "4191780588",
+        "7990963102",
+        "7896733288"
+      ],
+      "live_verified": true,
+      "verification_scope": "Отчёт завершён. Все адреса, статусы и 28 цен сверены. Наличие кнопки покупки и версия расширения в отчёте не подтверждены.",
+      "issued_dashboard_validation": {
+        "day": "2026-12-27",
+        "pending": 30,
+        "market_top_count": 10,
+        "work_top_count": 10,
+        "buy_count": 0
+      }
     }
   ],
   "monitoring": {
@@ -3118,13 +3814,31 @@
     "source": "AVITO_UI",
     "keep_known": true,
     "metric": "new_ids_vs_all_prior_receipts",
-    "scope": "Вся Россия, системные блоки до 15 000 ₽",
-    "date": "2026-12-27",
+    "scope": "Вся Россия, системные блоки от 8 000 до 15 000 ₽",
+    "date": "2026-12-29",
     "inspection_exclude": [
       "params[160635]",
       "params[166689]",
       "params[159578]"
     ],
-    "preflight": "inline_inspection"
+    "preflight": "verify_price_range_and_date",
+    "price_from": 8000,
+    "price_to": 15000
+  },
+  "min_price": 8000,
+  "price_rule": {
+    "from": 8000,
+    "to": 15000,
+    "inclusive": true,
+    "effective_day": "2026-12-29",
+    "scope": [
+      "scan",
+      "details",
+      "history_ranking",
+      "work",
+      "buy"
+    ],
+    "retain_prior_observations": true,
+    "history_policy": "min_observed_price_within_range_per_id"
   }
 }
