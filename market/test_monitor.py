@@ -509,20 +509,89 @@ class TestMarket(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.run_day()
 
-    def test_work_is_separate_from_price_and_delivery(self):
+    def test_system_unit_tops_never_admit_unconfirmed_lots(self):
+        self.s.update(category='Системные блоки', work_min_price=8000,
+                      work_candidates=self.s['offers'], work=[], min_price=8000)
+        for evidence in ('', None, 'Запросить доставку', 'Доставка от 100 ₽'):
+            self.check['evidence'] = evidence
+            result = self.run_day()
+            self.assertEqual(len(result['history']), 4)
+            self.assertEqual(result['market'], [])
+            self.assertEqual(result['work'], [])
+        self.check['direct_equivalent'] = True
+        for label in ('Запросить доставку', 'Доставка недоступна', 'Самовывоз', 'Написать', 'Купить'):
+            self.check['evidence'] = label
+            for name in ('market', 'work', 'buy'):
+                self.assertEqual(self.run_day()[name], [])
+        self.check['evidence'] = 'Заказать с доставкой'
+        self.assertEqual(len(self.run_day()['work']), 1)
+        self.check['evidence'] = 'Купить с доставкой'
+        for prop in ('active', 'direct', 'verified', 'resolved'):
+            self.check[prop] = False
+            result = self.run_day()
+            for group in ('buy','market','work'):
+                self.assertEqual(result[group], [])
+            self.check[prop] = True
+        self.check['receipt'] = 'not-the-current-detail'
+        self.assertEqual(self.run_day()['market'], [])
+
+    def test_system_unit_price_uses_today_and_drops_on_removal(self):
+        self.s.update(category='Системные блоки', work_min_price=8000,
+                      work_candidates=self.s['offers'], work=[], min_price=8000)
+        self.s['archive'] = [dict(id='101', price=7999)]
+        self.s['offers'][0]['price'] = self.r['101']['observations'][0]['rubles'] = 15000
+        self.s['archive'].append(dict(id='101', price=8000))
+        result = self.run_day()
+        self.assertEqual(result['history'][0]['price'], 8000)
+        for name in ('market', 'work', 'buy'):
+            self.assertEqual([x['price'] for x in result[name]], [15000])
+            self.assertEqual(self.run_day('2026-12-27')[name], [])
+        self.r['101']['observations'].append(dict(timestamp=DAY+'T11:10:00Z',
+            stage='detail', receipt='gone', status='Недоступно', rubles=None))
+        result = self.run_day()
+        self.assertTrue(result['history'])
+        for name in ('market','work','buy'):
+            self.assertEqual(result[name], [])
+
+    def test_work_must_match_verified_machine(self):
+        self.s['offers'][0].update(name='i3-10100', ram=8, disk='SSD 128')
+        self.s.update(category='Системные блоки', work_min_price=8000, min_price=8000)
+        for mismatch in (dict(name='i9-13900K'), dict(ram=64), dict(disk='SSD 512')):
+            self.s['work_candidates'] = [dict(self.s['offers'][0], **mismatch)]
+            result = self.run_day()
+            self.assertEqual(result['market'][0]['name'], 'i3-10100')
+            self.assertEqual(result['work'], [])
+
+    def test_two_rankings_order_confirmed_population_independently(self):
+        self.s.update(category='Системные блоки', work_min_price=8000, min_price=8000,
+                      work_candidates=list(reversed(self.s['offers'])), work=[], limit=1)
+        self.s['checks'].append(dict(self.check, id='102', receipt='102'))
+        result = self.run_day()
+        self.assertEqual([x['id'] for x in result['market']], ['101'])
+        self.assertEqual([x['id'] for x in result['work']], ['102'])
+        self.r['102']['observations'].append(dict(timestamp=DAY+'T11:10:00Z',
+            stage='filtered', receipt='changed', status='Выдача', rubles=12000))
+        self.assertEqual([x['id'] for x in self.run_day()['work']], ['101'])
+
+    def test_system_unit_report_has_no_unconfirmed_links(self):
         self.s.update(work=[dict(id=k, name='ПК '+k, receipt=k, ram=16, disk='SSD 256',
                             comment='Проверить БП') for k in ('103','102','101')],
                       work_min_price=8000, category='Системные блоки', announced=[])
         for entry in self.s['offers']:
-            entry.update(name=entry['id'],ram=8,disk='SSD 128')
+            entry.update(name='ПК '+entry['id'],ram=16,disk='SSD 256')
         result = self.run_day()
-        self.assertEqual([x['id'] for x in result['work']], ['103','102','101'])
+        self.assertEqual([x['id'] for x in result['work']], ['101'])
         self.assertEqual(result['history'][0]['id'], '101')
         self.assertEqual([x['id'] for x in result['buy']], ['101'])
         output = report(self.s, {'listings':self.r}, result, DAY)
         self.assertIn('ТОП-10 рынка по цене', output)
         self.assertIn('ТОП-10 для работы', output)
-        self.assertIn('[ПК 103](https://www.avito.ru/test/unit_103)', output)
+        self.assertNotIn('unit_103', output)
+        self.assertIn('[ПК 101](https://www.avito.ru/test/unit_101)', output)
+        self.check['direct'] = None
+        empty = report(self.s, {'listings':self.r}, self.run_day(), DAY)
+        self.assertNotIn('unit_', empty)
+        self.assertEqual(empty.count('**0 позиций.**'), 2)
         self.assertIn('Проверить БП', output)
 
     def test_work_excludes_unavailable_changed_and_duplicate_lots(self):

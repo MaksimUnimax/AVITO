@@ -75,11 +75,16 @@ def evaluate(s, registry, day):
                 continue
             done.add(key)
             checks[key] = result
+    units = s.get('category') == 'Системные блоки'
+    candidates = s.get('work_candidates', s.get('work', [])) if units else s.get('work', [])
     buy = []
     for key, check in checks.items():
         candidate = current.get(key)
-        if not (candidate and within(candidate['price']) and check.get('evidence')
-                and (check['evidence'] == 'Купить с доставкой' or check.get('direct_equivalent') is True)
+        label = ' '.join((check.get('evidence') or '').split())
+        equivalent = (check.get('direct_equivalent') is True and label and
+                      (not units or label in ('Заказать с доставкой', 'Оформить заказ с доставкой')))
+        if not (candidate and within(candidate['price'])
+                and (label == 'Купить с доставкой' or equivalent)
                 and all(check.get(f) is True for f in ('active', 'verified', 'direct'))):
             continue
         peers = {}
@@ -106,7 +111,7 @@ def evaluate(s, registry, day):
         # A completed batch documents its own day. Keep it intact in the journal.
         if (batch.get('status') == 'completed' and s.get('last_full_check')
                 and s['last_full_check'] < day and batch.get('ids') == s['ids']):
-            leaders = [o['id'] for o in s.get('work', [])]
+            leaders = [o['id'] for o in candidates]
             direct = [c['id'] for c in s['checks'] if c.get('active') and c.get('verified')
                       and c.get('direct') and c.get('resolved', True)
                       and c['id'] in latest and c.get('receipt') == latest[c['id']]['receipt']
@@ -127,17 +132,28 @@ def evaluate(s, registry, day):
         queue = [k for k in queue if needs_read(k)]
     pending = [i for i in queue if i not in done]
     # Порядок задаётся после сравнения конфигураций. Цены берём из проверенных карточек.
+    # Both live rankings use the entire orderable set before any sorting or cutoff.
+    # Historical minima are kept separately for analysis only.
+    orderable = {row['id']: row for row in buy}
+    market = buy if units else lows.values()
     work = {}
-    for pc in s.get('work', []):
+    for pc in candidates:
         key = pc['id']
         obs = latest.get(key)
+        if units:
+            offer = orderable.get(key)
+            if (not offer or offer['receipt'] != pc['receipt']
+                    or any(pc.get(k) != offer.get(k) for k in ('name', 'ram', 'disk'))):
+                continue
         if (not obs or obs['receipt'] != pc['receipt'] or obs.get('status') != 'Прочитано'
                 or not within(obs.get('rubles')) or obs['rubles'] < s['work_min_price']
                 or any(x.get('rubles') != obs['rubles'] for x in observations[key]
                        if local(x['timestamp']) > local(obs['timestamp']))):
             continue
         work.setdefault(key, dict(pc, price=obs['rubles'], at=obs['timestamp']))
-    return dict(history=sorted(lows.values(), key=lambda o: (o['price'], o['id']))[:s['limit']],
+    def by_price(rows):
+        return sorted(rows, key=lambda o: (o['price'], o['id']))[:s['limit']]
+    return dict(history=by_price(lows.values()), market=by_price(market),
                 work=list(work.values())[:s['limit']],
                 buy=sorted(buy, key=rank)[:s['limit']], pending=pending, queue=queue,
                 prompt=bool(pending and s.get('last_prompt') != day))
@@ -411,21 +427,28 @@ def report(s, data, result, day):
         lines.append(f"- {link(alert['id'], alert['name'])} за **{rub(alert['price'])}**. "
                      f"Ориентир {ref} · аналогов {count}. Разница {rub(gap)} "
                      f"({format(gap/base, '.1%').replace('.', ',')}). {alert['note']}")
+    units = s['category'] == 'Системные блоки'
     lines += ['', 'По одному или двум аналогам вывод предварительный. Разница в цене не равна прибыли.',
-              '', f"## ТОП-{s['limit']} рынка по цене", '',
-              'Минимальные цены предложений за базовый комплект по каждому ID. '
-              'Учитываются и снятые лоты. Порядок по цене, без оценки быстродействия. '
-              'Дата относится к наблюдению цены, наличие сейчас не подтверждает.', '',
-              '| № | Системник | Цена | Дата | Оговорка |', '|---:|---|---:|---|---|']
-    for i, item in enumerate(result['history'], 1):
+              '', f"## ТОП-{s['limit']} рынка по цене", '']
+    if units:
+        lines += ['Только доступные к заказу сегодня ПК с прямой доставкой, по текущей цене.', '']
+    else:
+        lines += ['Минимальные цены предложений за базовый комплект по каждому ID. '
+                  'Учитываются и снятые лоты. Порядок по цене, без оценки быстродействия. '
+                  'Дата относится к наблюдению цены, наличие сейчас не подтверждает.', '']
+    if result['market']:
+        lines += ['| № | Системник | Цена | Дата | Оговорка |', '|---:|---|---:|---|---|']
+    elif units:
+        lines.append('**0 позиций.** Возможность заказать с доставкой не подтверждена.')
+    for i, item in enumerate(result['market'], 1):
         when = (datetime.fromisoformat(item['at'].replace('Z','+00:00')).astimezone(
                 ZoneInfo(s['timezone'])).date() if item.get('at') else item.get('price_recorded_on') or 'н/д')
         lines.append(f"| {i} | {model(item)} | {rub(item['price'])} | {when} | "
                      f"{item.get('comment','Архив')} |")
-    if 'work' in s:
+    if 'work' in s or 'work_candidates' in s:
         lines += ['', f"## ТОП-{s['limit']} для работы", '',
-                  'Сначала оцениваем процессор, затем память, накопители и платформу с учётом цены. '
-                  'Позиция в списке не подтверждает возможность покупки с доставкой.', '']
+                  'Только доступные к заказу сегодня ПК с прямой доставкой, по пригодности для работы.'
+                  if units else 'Сначала оцениваем процессор, затем память, накопители и платформу с учётом цены.', '']
         if s.get('work_notes'):
             lines += [s['work_notes'], '']
         if result['work']:
@@ -436,8 +459,9 @@ def report(s, data, result, day):
                     ZoneInfo(s['timezone'])).date()
                 lines.append(f"| {i} | {model(pc)} | {rub(pc['price'])} | {when} | {pc['comment']} |")
         else:
-            lines.append('Подходящих проверенных конфигураций пока нет.')
-    if s['archive']:
+            lines.append('**0 позиций.** Проверенных конфигураций для заказа пока нет.' if units else
+                         'Подходящих проверенных конфигураций пока нет.')
+    if s['archive'] and not units:
         lines += ['', '### Снятые ориентиры', '']
         for a in s['archive']:
             lines.append(f"- {model(a)} за {rub(a['price'])}. Недоступен при проверке {a['unavailable_on']}.")
