@@ -573,6 +573,24 @@ class TestMarket(unittest.TestCase):
             stage='filtered', receipt='changed', status='Выдача', rubles=12000))
         self.assertEqual([x['id'] for x in self.run_day()['work']], ['101'])
 
+    def test_summary_separates_successful_reads_from_status_only(self):
+        self.s.update(category='Системные блоки', announced=[])
+        self.check['direct'] = None
+        # A later refusal does not erase the earlier read. Repeats count once.
+        old = self.r['102']['observations'][0]
+        self.r['102']['observations'].append(dict(old, receipt='later', status='Недоступно'))
+        self.r['103']['observations'].append(dict(old, receipt='again'))
+        for key in ('105', '106'):
+            self.r[key] = dict(observations=[dict(old, receipt=key, status='Недоступно')])
+        self.r['107'] = dict(observations=[dict(old, stage='filtered', status='Выдача')])
+        output = report(self.s, {'listings':self.r}, self.run_day(), DAY)
+        self.assertIn('Уникальных объявлений в реестре — 7, хотя бы раз прочитано карточек — 4.', output)
+        self.assertIn('Только статус недоступности без чтения карточки — 2.', output)
+        self.r['105']['observations'].append(dict(old, receipt='fresh'))
+        output = report(self.s, {'listings':self.r}, self.run_day(), DAY)
+        self.assertIn('хотя бы раз прочитано карточек — 5.', output)
+        self.assertIn('Только статус недоступности без чтения карточки — 1.', output)
+
     def test_system_unit_report_has_no_unconfirmed_links(self):
         self.s.update(work=[dict(id=k, name='ПК '+k, receipt=k, ram=16, disk='SSD 256',
                             comment='Проверить БП') for k in ('103','102','101')],

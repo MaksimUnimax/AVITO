@@ -393,10 +393,21 @@ def report(s, data, result, day):
     end = s.get('last_full_check') or 'ещё не было'
     entries = len({v['id'] for v in s['offers']})
     floor = f"от {rub(s['min_price'])} " if s.get('min_price') else ''
+    if s['category'] == 'Системные блоки':
+        statuses = [{o.get('status') for o in row['observations'] if o['stage'] == 'detail'}
+                    for row in db.values()]
+        read = sum('Прочитано' in seen for seen in statuses)
+        unavailable = sum(seen == {'Недоступно'} for seen in statuses)
+        details = f"хотя бы раз прочитано карточек — {read}. "
+        if unavailable:
+            details += f"Только статус недоступности без чтения карточки — {unavailable}. "
+    else:
+        count = sum(any(o['stage'] == 'detail' for o in row['observations']) for row in db.values())
+        details = f"с подробными карточками — {count}. "
     lines = [f"# {s['category']} {floor}до {rub(s['max_price'])} · {day}",
              '', f"Срез на указанную дату, {s['timezone']}. "
              f"Уникальных объявлений в реестре — {len(db)}, "
-             f"с подробными карточками — {sum(any(o['stage']=='detail' for o in r['observations']) for r in db.values())}. "
+             f"{details}"
              f"Для сравнения вручную отобрано конфигураций — {entries}.",
              '', *sample_lines(s, data.get('reports', []), day), s.get('notes',''), '',
              f"Проверено за день по очереди **{n-remain} из {n}**. Последний полный обход — {end}.",
